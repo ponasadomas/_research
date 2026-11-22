@@ -1,2842 +1,1075 @@
-# Baby development: what hurts, what does she want, and how does she say it?
+# baby-development: what hurts, and what do they want?
 
-**Written:** 2026-11-20 from `~/GitHub/_research/baby-development/evidence/2026-11/birth-to-48-months/counts.md` and the 26 sections in `~/GitHub/_research/baby-development/findings/2026-11/patterns/` (children under 2) and `patterns-2-3-years/` (children of 2 and 3).
+**Written:** 2026-11-22 from `evidence/2026-11/birth-to-48-months/` and the sections in `findings/2026-11/`.
 **Reviewed by the owner:** not yet
 
 ## Limits
 
-The niche is the development of a child from birth to 48 months. The posts are a random draw of 20,000 (seed 20261119, no keyword) from the 122,021 posts with text in twelve parenting subreddits, 1 April to 24 October 2026. Agents read each one and marked it yes (on the niche), near or no. The first reading wrongly stopped at 24 months and found 2,471 yes posts; on 2026-11-20 the 12,534 posts it had marked off, or near for age, were read again and gave 1,340 more: 3,811 yes, 8,476 near, 7,713 no. Each yes post has one main pattern out of 13. A pattern's count is out of the 3,811; a form's is out of its pattern's posts in one reading; a count under "Next to the niche" is out of the 8,476. "Parents" means whoever wrote the post.
+The posts come from Reddit, from twelve parenting subreddits: r/toddlers, r/NewParents, r/Parenting, r/beyondthebump, r/Mommit, r/daddit, r/beyondthebumpUK, r/ScienceBasedParenting, r/FirstTimeMom, r/sahm, r/Montessori and r/workingmoms. The pool was every post with text written there between 1 April and 24 October 2026: 122,021 posts. From that pool 20,000 posts were drawn at random, with no keyword (seed 20261119).
 
-- How common anything is among mothers or buyers: Reddit is not the market. People post more when things are bad, and many never buy.
-- How many people: a count is a number of posts, each tagged by one reader. First-round coders agreed on the main pattern for 21 of 30 shared posts, and readers' yes rates ran from 5.3% to 20.8%. Patterns or bands a few points apart are equal.
-- Whether a step at 24 months is real: "Under 2" is the first reading's 2,471 posts (46 give no age) and "At 2 and 3" is the second reading's 1,340 (1,317 about a child of 2 or 3, 19 about a younger child, 4 other). The readings had different readers and briefs, so a jump exactly at 24 months may be partly the reading. Percentages in a pattern's group are shares of these two sets.
-- How firm the forms are: they were named by different readers and joined by judgement three times (digests, sections, this page), separately for the two ages. A form's count is softer than a pattern's; compare kinds across ages, not exact numbers.
-- Children older than 48 months: 1,976 posts on the same subjects were marked near and not sorted into forms.
-- Whether the writer is a mother: 3,117 of the 3,811 do not say.
-- What the poster wrote later: 14,640 of the 20,000 posts were read the first time without the poster's own replies; the second reading kept no such list.
-- What others answered: every reply by someone other than the poster is unread.
-- The rest of the pool: 97,521 posts of the same subreddits are unread.
-- What things cost: 138 of 3,811 posts mention paying, mostly without a price. The sections' "bought or paid" tags, set by other readers, sum to 173 and do not reconcile with the 138.
-- How the four "across" counts of a group relate: they overlap, and "how they feel" counts any named feeling, pride and no worry included.
-- What a quote proves: diagnoses, causes and a doctor's words are the poster's account. Posts a section marks as AI-assisted, promotional, fictional or second-hand are marked here too.
-- Her vocabulary: no jargon glossary has been made for this niche.
+Agents called readers read all 20,000 posts and gave each one a mark:
+
+- yes, the post is on the niche, which is the development of a child from birth to 48 months: 3,811 posts
+- near, the post touches the niche but is not on it: 8,476 posts
+- no, the post is off the niche: 7,713 posts
+
+Each on-niche post was then given one main pattern, which is the one thing the post is mostly about, from a fixed list of twelve named patterns and a thirteenth, "None of these".
+
+A count on this page is a number of posts that one reader tagged in a certain way. It is always written with what it is out of. A post is not a person: one parent can write several posts.
+
+What this page cannot tell us, and what weakens it:
+
+- **Reddit is not the market.** Its users are mostly American, younger and English-speaking, and people post more when things are hard. A count here says how common something is among these posts. It never says how common it is among parents.
+- **Two readings meet at 24 months.** The first reading wrongly stopped at a child of 24 months. On 2026-11-20 the 12,534 posts it had marked as off the niche or as "over 24 months" were read again for a child from birth to 48 months. So the posts about children under 2 years and the posts about children of 2 and 3 years were read under two briefs by different readers. A jump in a number between "18 to 24 months" and "2 years" may partly come from that.
+- **Small differences mean nothing.** In a test, three coders gave the same main pattern to 21 of 30 shared posts. A difference of a few percentage points between two patterns, or between two ages, can come from the tagging alone.
+- **The six age bands are not equally wide.** The four bands under 2 years cover six months each. "2 years" and "3 years" cover twelve months each. So the number of posts at one age cannot be compared with the number at another age. The share of a pattern within one age can be compared with its share within another.
+- **Most writers do not say they are a mother.** This page therefore says "parents".
+- **Most posts of the first reading were read without the poster's own later replies** in the thread.
+- **Replies by other people have not been read at all.** This page knows what parents asked, and not what they were told.
+- **Still unread: 97,521 posts** from the same subreddits and the same months.
+- **A few posts in the counts are promotional, fictional or AI-assisted.** They were kept and counted like the others.
+- **The same text posted twice counts as two posts.** Some parents post one text in two subreddits, or twice in one, and each copy was read and counted on its own.
+- **Paying is counted only where a reader recorded it.** A post counts as naming something paid for only when its reader tagged it so.
+- **Posts about children older than 48 months were counted, and they were not read closely.**
+
+Each of the thirteen patterns has its own page, with everything found inside it. This page holds only what cuts across the patterns.
 
 ## What changes with the child's age
 
-For six age bands: the posts with each main pattern, and their share of the band's posts. 50 of the 3,811 posts give no usable age and are left out.
+### The leading subject changes between 12 and 24 months, from whether the child is normal to hard behaviour
 
-| Pattern | 0 to 6 months | 6 to 12 months | 12 to 18 months | 18 to 24 months | 2 years | 3 years |
-|---|---|---|---|---|---|---|
-| Posts | 611 | 739 | 577 | 517 | 825 | 492 |
-| Hard behaviour | 47 (8%) | 80 (11%) | 136 (24%) | 156 (30%) | 234 (28%) | 144 (29%) |
-| Is this normal | 181 (30%) | 197 (27%) | 136 (24%) | 82 (16%) | 107 (13%) | 60 (12%) |
-| What to get | 48 (8%) | 83 (11%) | 58 (10%) | 46 (9%) | 64 (8%) | 28 (6%) |
-| What to do all day | 71 (12%) | 70 (9%) | 40 (7%) | 35 (7%) | 51 (6%) | 28 (6%) |
-| Daycare, classes, other children | 5 (1%) | 27 (4%) | 29 (5%) | 35 (7%) | 87 (11%) | 52 (11%) |
-| Potty | 0 (0%) | 4 (1%) | 7 (1%) | 26 (5%) | 113 (14%) | 66 (13%) |
-| Am I harming | 57 (9%) | 61 (8%) | 35 (6%) | 19 (4%) | 22 (3%) | 15 (3%) |
-| Delight or pride | 38 (6%) | 46 (6%) | 25 (4%) | 18 (3%) | 43 (5%) | 36 (7%) |
-| Eating and drinking | 40 (7%) | 80 (11%) | 30 (5%) | 9 (2%) | 13 (2%) | 0 (0%) |
-| Prefers someone else | 37 (6%) | 31 (4%) | 32 (6%) | 28 (5%) | 27 (3%) | 12 (2%) |
-| Known delay or therapy | 29 (5%) | 21 (3%) | 26 (5%) | 30 (6%) | 17 (2%) | 17 (3%) |
-| Other people interfere | 18 (3%) | 19 (3%) | 11 (2%) | 13 (3%) | 17 (2%) | 10 (2%) |
-| None of these | 40 (7%) | 20 (3%) | 12 (2%) | 20 (4%) | 30 (4%) | 24 (5%) |
+**How many:** 3,760 of the 3,811 on-niche posts state the child's age within one of the six age bands used below (99%).
 
-### The younger the child, the more often the post asks "is this normal": three posts in ten in the first six months, one in eight at 3
+**By the child's age** (the share of all on-niche posts at that age whose main pattern is the one named at the top of the column; these are the six largest patterns):
 
-181 of 611 posts.
+| The child's age | On-niche posts at that age | Is this normal, or is something wrong with my child? | Hard behaviour | What should I get for this age? | What do I do with the child all day? | Classes, groups, other children, daycare as a place to grow | Potty readiness and learning |
+|---|---|---|---|---|---|---|---|
+| 0 to 6 months | 611 | 30% | 8% | 8% | 12% | 1% | 0% |
+| 6 to 12 months | 739 | 27% | 11% | 11% | 9% | 4% | 1% |
+| 12 to 18 months | 577 | 24% | 24% | 10% | 7% | 5% | 1% |
+| 18 to 24 months | 517 | 16% | 30% | 9% | 7% | 7% | 5% |
+| 2 years | 824 | 13% | 28% | 8% | 6% | 11% | 14% |
+| 3 years | 492 | 12% | 29% | 6% | 6% | 11% | 13% |
 
-That is the band 0 to 6 months. Then: 197 of 739, 136 of 577, 82 of 517, 107 of 825 at 2 years, 60 of 492 at 3.
+**What it looks like:**
 
-- "He just doesn’t have the strength to turn his head." [sr109-0075]
-- "Do most kids have this kind of level of sensory problems that they just grow out of?" [ar061-0038]
+- What parents write about changes with the child's age. The subject that leads for a baby is not the subject that leads for a child of 2 years.
+- The largest pattern at each age:
+  - 0 to 6 months: "Is this normal, or is something wrong with my child?"
+  - 6 to 12 months: "Is this normal, or is something wrong with my child?"
+  - 12 to 18 months: "Is this normal, or is something wrong with my child?" and "Hard behaviour", level
+  - 18 to 24 months: "Hard behaviour"
+  - 2 years: "Hard behaviour"
+  - 3 years: "Hard behaviour"
+- For a baby under 6 months, three on-niche posts in ten ask whether something the baby does, or does not do yet, is normal. In the same months "Hard behaviour" is a small pattern, about one post in twelve, and it includes crying that does not stop.
+- The turn comes between 12 and 24 months. At 12 to 18 months the two patterns are level, with 136 posts each out of 577. From 18 months "Hard behaviour" is ahead, with about three posts in ten, and it keeps that share at 2 years and at 3 years.
+- At 2 years two patterns arrive that hardly exist for a baby: "Potty readiness and learning" and "Classes, groups, other children, daycare as a place to grow". At 2 years and at 3 years each of the two is about as large as "Is this normal, or is something wrong with my child?".
+- Three smaller patterns also move with age, and each has its own finding below. "Learning to eat and drink as a skill" is at its highest at 6 to 12 months. "Am I harming the child's development by what I do?" and "What do I do with the child all day?" are both at their highest for the youngest babies.
+- Five patterns hardly move at all. They are in the last finding of this group.
 
-**But:** it does not vanish; at 2 and 3 it is asked about behaviour and named conditions.
+**In their words:**
 
-### Hard behaviour takes over at the first birthday: under one post in ten before 12 months, nearly three in ten from 12 months to 4 years
+- Just under 6 months: "My baby turns 6 months old tomorrow and I’m getting concerned after going through the CDC milestones app." [sr094-0079]
+- Almost 2 years: "How do you handle saying no, tantrums and discipline? My almost 2 year old is starting to get into this stage and I want to learn how to handle it as best as possible." [sr064-0083]
+- 33 months: "My son is 33 months and I feel so behind and lost on how to potty train- help!!" [ar026-0045]
 
-670 of 2,411 posts.
+**Do not read this as:** These are shares of posts, not shares of parents, and they do not say that a child of 2 years is harder than a baby. They say what parents who write here write about at each age. The main turn, from "Is this normal, or is something wrong with my child?" to "Hard behaviour", happens between 12 and 24 months, which is inside the first reading, so it does not come from the two readings meeting at 24 months. The arrival of "Potty readiness and learning" and of "Classes, groups, other children, daycare as a place to grow" lies exactly where the two readings meet, so part of the size of that step may come from the readers. Parents of babies and parents of toddlers also write in different subreddits (see the finding "Parents of babies and parents of toddlers write in different subreddits" under "Who writes"), so a difference between ages is partly a difference between places.
 
-That is posts about a child of 12 months or older. Under 12 months it is 127 of 1,350. At 12 to 18 months hard behaviour and "is this normal" are level, 136 posts each of 577.
+### "Is this normal, or is something wrong with my child?" falls from three posts in ten for a baby under 6 months to one post in eight at 3 years
 
-- "Now my baby is 15 months old, and the screaming is making me lose my mind." [sr046-0124]
+**How many:** 766 of the 3,811 on-niche posts (20%).
 
-**But:** in the first six months these are posts about crying and a baby who must be held: 40 of the 47 by a keyword scan of the readers' summaries.
+**By the child's age** (posts mainly about "Is this normal, or is something wrong with my child?", out of all on-niche posts at that age):
 
-### The potty appears at 18 months and is one post in seven at 2 and 3
+- 0 to 6 months: 181 of 611 posts (30%)
+- 6 to 12 months: 197 of 739 posts (27%)
+- 12 to 18 months: 136 of 577 posts (24%)
+- 18 to 24 months: 82 of 517 posts (16%)
+- 2 years: 107 of 824 posts (13%)
+- 3 years: 60 of 492 posts (12%)
 
-179 of 1,317 posts.
+**What it looks like:**
 
-At 18 to 24 months it is 26 of 517; before 18 months, 11 of 1,927.
+- The share is highest for the youngest babies and lower at every age after that.
+- The largest single step down is between 12 to 18 months and 18 to 24 months. Both of those ages were read in the first reading, so this step does not come from the two readings meeting at 24 months.
+- What the question is about changes as well. For a baby it is about first skills and the body, such as not rolling yet or the shape of the head. For a child of 2 or 3 years it is about behaviour and about the child among other people, such as new fears, not speaking at preschool, and whether to have the child assessed.
+- The question does not go away. At 3 years it is still the main subject of 60 posts.
 
-- "My daughter is 22 months and nailing the pee in the potty at home thing 2 weeks in." [sr131-0101]
+**In their words:**
 
-**But:** nothing found against it.
+- 5 months: "My LO has 5 months and still does not roll either way. I'm starting to getting worried and thinking it is because his huge head 90 th percentile." [sr041-0028]
+- 28 months: "He is 28 months and passes all the catagories in his current age questionaire and is passing the next one up as well, but whenever I compare he just seems behind." [ar052-0020]
+- 3 and a half years: "I think I went wrong somewhere. My 3.5 year old girl has no patience. Is this normal or just my child?" [ar043-0131]
 
-### Daycare, preschool, classes and other children grow from almost nothing to one post in nine at 2 and 3
+**Do not read this as:** The fall does not show that parents of older children worry less about whether their child is developing normally. Each post has one main pattern. The pattern list puts a post about tantrums, hitting or refusing under "Hard behaviour" unless the parent asks whether the behaviour is a sign of a condition. So part of this fall may be the same worry being counted under "Hard behaviour" once the child's behaviour is what the parent writes about.
 
-139 of 1,317 posts.
+### "Hard behaviour" rises from one post in twelve for a baby under 6 months to three posts in ten from 18 months
 
-From birth: 5 of 611, 27 of 739, 29 of 577, 35 of 517.
+**How many:** 799 of the 3,811 on-niche posts (21%).
 
-- "The infant room is pretty much silent. There are no toys." [sr095-0039]
+**By the child's age** (posts mainly about "Hard behaviour", out of all on-niche posts at that age):
 
-**But:** part of the rise at 24 months may come from the change of reading.
+- 0 to 6 months: 47 of 611 posts (8%)
+- 6 to 12 months: 80 of 739 posts (11%)
+- 12 to 18 months: 136 of 577 posts (24%)
+- 18 to 24 months: 156 of 517 posts (30%)
+- 2 years: 234 of 824 posts (28%)
+- 3 years: 144 of 492 posts (29%)
 
-### Learning to eat and drink peaks at 6 to 12 months and is gone by 3
+**What it looks like:**
 
-80 of 739 posts.
+- The share more than doubles between 6 to 12 months and 12 to 18 months.
+- It reaches three posts in ten at 18 to 24 months and then stays level. The share at 2 years is no higher than the share at 18 to 24 months or at 3 years.
+- From 18 months through 3 years "Hard behaviour" is the largest pattern at every age.
+- What the words cover changes with age: in the first months a baby who cries for hours or cannot be put down, around 12 months the question whether a child this young can learn a limit at all, and at 2 and 3 years hitting, biting, meltdowns and a child who refuses whatever is asked.
 
-Before that 40 of 611; after, 30 of 577, 9 of 517, 13 of 825, 0 of 492.
+**In their words:**
 
-- "He loves his food but just will not chew and we’re having near-choking incidents almost every day now." [sr055-0030]
+- 10 weeks: "My boy is 10 weeks and has the most horrendous witching hours. Some nights it's just a quick cry and he's more easily settled. Other nights (like last night) he is absolutely inconsolable for hours and screams as if he's being tortured. It is so distressing." [sr090-0063]
+- 11 months: "I do not want to enable this behavior, but he’s 11 months old and realistically isn’t going to actually understand a correction. What should I do?" [sr090-0108]
+- 2 and a half years: "TLDR: 2.5 year old son broke my nose and constantly head-butts, hits, kicks, and bites when upset. What do I do outside of corporal punishment?" [ar037-0022]
 
-**But:** fights over meals stay, and are counted under hard behaviour.
+**Do not read this as:** The numbers do not say that three children in ten behave badly, or that children behave worse as they grow. They say that parents who write on this niche write mainly about behaviour far more often once the child is 12 months old than they do before that.
 
-### "What do I do all day" and "am I harming the child" are most common in the first six months and fall by half or more by 2
+### "Potty readiness and learning" goes from almost no posts before 18 months to one post in seven at 2 years
 
-128 of 611 posts.
+**How many:** 217 of the 3,811 on-niche posts (6%).
 
-That is 71 posts about the day and 57 about harm. At 2 and 3 the two together are 116 of 1,317.
+**By the child's age** (posts mainly about "Potty readiness and learning", out of all on-niche posts at that age):
 
-- "We dread tummy time and because of that we don’t do it as often as we should and it makes me feel horrible." [sr031-0064]
+- 0 to 6 months: 0 of 611 posts (0%)
+- 6 to 12 months: 4 of 739 posts (1%)
+- 12 to 18 months: 7 of 577 posts (1%)
+- 18 to 24 months: 26 of 517 posts (5%)
+- 2 years: 113 of 824 posts (14%)
+- 3 years: 66 of 492 posts (13%)
 
-**But:** nothing found against it.
+**What it looks like:**
 
-### Posts about a 2-year-old and posts about a 3-year-old spread over the patterns almost alike
+- Before the child is 18 months old there are 11 such posts in all.
+- At 18 to 24 months the subject begins, and the question is whether the child is ready and whether it is too early. At 2 and 3 years the posts are mostly about training that is under way or has stalled, and preschool gives some parents a date by which the child has to be trained.
+- At 2 years and at 3 years only "Hard behaviour" is clearly larger. "Potty readiness and learning" is level with "Is this normal, or is something wrong with my child?" in second place.
 
-1,317 of 3,811 posts.
+**In their words:**
 
-825 are about a 2-year-old and 492 about a 3-year-old. No pattern's share differs by more than about two points between them; eating and drinking has 13 posts at 2 and none at 3.
+- 18 to 24 months: "From what I've read online though, she's not showing most of the 'readiness' signs. She cant pull her pants up and down herself, doesn't communicate about peeing, isnt bothered by her diaper, etc." [sr019-0129]
+- 2 years and 9 months: "We’re on Day 1 of Block 1 using the Oh Crap potty training method with my 2 year 9 month old son, and I’m not sure if what we’re seeing is typical or a sign he’s not ready." [ar037-0029]
+- 3 years: "I’ve posted before about a potty training resistant three year-old girl that will be going to preschool in the fall. Needs to be completely independent at the bathroom." [ar067-0085]
 
-- "So I guess this is more so for solidarity purposes incase anyone else if dealing with a spicy chicken nugget of a 2/3 year old!" [ar054-0047]
+**Do not read this as:** The step from 5% to 14% lies exactly where the two readings meet, between "18 to 24 months" and "2 years", so part of its size may come from the readers and not from the parents. That the subject belongs to children of 2 and 3 years is not in doubt. The numbers show at what age parents write about potty learning. They do not show at what age children learn it.
 
-**But:** the sections sorted 2 and 3 together, so what is said inside a pattern at 2 and at 3 was not compared.
+### "Classes, groups, other children, daycare as a place to grow" rises from almost nothing for a young baby to one post in nine at 2 and 3 years
 
-## Hard behaviour
+**How many:** 238 of the 3,811 on-niche posts (6%).
 
-### One post in five is about hard behaviour: hitting, biting, screaming, meltdowns, refusing, fights over care
+**By the child's age** (posts mainly about "Classes, groups, other children, daycare as a place to grow", out of all on-niche posts at that age):
 
-799 of 3,811 posts.
+- 0 to 6 months: 5 of 611 posts (1%)
+- 6 to 12 months: 27 of 739 posts (4%)
+- 12 to 18 months: 29 of 577 posts (5%)
+- 18 to 24 months: 35 of 517 posts (7%)
+- 2 years: 87 of 824 posts (11%)
+- 3 years: 52 of 492 posts (11%)
 
-Under 2: 420 posts (17%). At 2 and 3: 379 (28%). Under 2 much of it is crying and a child who cannot yet be gentle; at 2 and 3 it is a child who refuses.
+**What it looks like:**
 
-- "I would do anything for a gentle touch." [sr079-0026]
-- "I feel like I’m constantly battling with my 3 year old lately." [ar071-0029]
+- For a baby under 6 months there are 5 such posts.
+- Between 6 and 24 months the share climbs slowly, and the posts are mostly about the start of daycare: the child cries when left with strangers.
+- At 2 and 3 years the share is about one post in nine. The posts are about which preschool to choose and what the child should be able to do before starting, about classes the child refuses, and about other children who shut the child out.
 
-**But:** many say the child means no harm and cannot yet be gentle.
+**In their words:**
 
-**Under 2** (420 posts)
+- 9 months: "I'd really like to get my 9 month old to a place where she can go to childwatch at the Y maybe once a week, but she's NOT about strangers." [sr072-0103]
+- Just turned 2 years: "My son just turned 2 and will be starting Preschool next year. What do we need to work on between now and then? What is he expected to know going into preschool?" [ar051-0045]
+- 3 and a half years: "This past weekend I encountered two kids telling my daughter (3.5) that she couldn't sit by them and I had no idea how to handle it. Any advice?" [ar026-0042]
 
-### Under 2, parents want crying, screaming and tantrums to ease, to be able to put the child down, and ask whether so young a child can take in a limit
+**Do not read this as:** The step from 7% to 11% lies where the two readings meet, and it is small enough to come from the readers alone. What can be relied on is the difference between the first 12 months and the ages of 2 and 3 years. A post about daycare as a cost or as an arrangement is not counted here; the readers marked such posts as near the niche.
 
-170 of 420 posts.
+### "Learning to eat and drink as a skill" is at its highest at 6 to 12 months
 
-Crying and being unable to put the child down are 82 of the 170; that form has no match at 2 and 3.
+**How many:** 172 of the 3,811 on-niche posts (5%).
 
-- "We have literally never had a break." [sr106-0107]
-- "Do they actually stop eventually?" [sr012-0172]
+**By the child's age** (posts mainly about "Learning to eat and drink as a skill", out of all on-niche posts at that age):
 
-**But:** a new skill, such as signing, can ease it.
+- 0 to 6 months: 40 of 611 posts (7%)
+- 6 to 12 months: 80 of 739 posts (11%)
+- 12 to 18 months: 30 of 577 posts (5%)
+- 18 to 24 months: 9 of 517 posts (2%)
+- 2 years: 13 of 824 posts (2%)
+- 3 years: 0 of 492 posts (0%)
 
-### Under 2, parents want nappy changes, washing, dressing, teeth, meals and car journeys without a fight
+**What it looks like:**
 
-104 of 420 posts.
+- This is the one pattern that rises and then falls. Nearly half of its posts are about a child of 6 to 12 months.
+- At 6 to 12 months it is as large as "Hard behaviour" and as "What should I get for this age?": about one post in nine each.
+- What is being learned changes with age: in the first six months milk, from the breast or a bottle; at 6 to 12 months solid food; from 12 months the cup, and giving up the bottle. At 3 years there is no such post.
 
-- "I just feel like I’m waterboarding her every night." [sr131-0077]
-- "I’m a single mum I can’t sit in the back to comfort him." [sr109-0143]
+**In their words:**
 
-**But:** at daycare the same child may not resist.
+- 6 to 9 months: "Is self-feeding a milestone that just clicks on its own as fine motor skills develop, or is this something I actively need to coach and teach right now?" [sr124-0014]
+- 10 months: "My 10-month-old son has hit a major wall with liquids. He is completely refusing the bottle for formula, and he won’t take a straw either." [sr015-0006]
+- 2 years and 10 months: "My toddler is 2 years and 10 months old and he still gets the bottle in the evening, in the morning and if he awakes at night, he also demands a bottle." [ar074-0097]
 
-### Under 2, parents want the child to stop hitting, biting and grabbing, at home and among other children
+**Do not read this as:** This is not a count of posts about feeding. It counts only posts about eating and drinking as something the child learns. Posts that are mainly about how much the child eats, about nutrition, allergies or weight were marked as near the niche: there are 649 of them among the 8,476 near posts.
 
-84 of 420 posts.
+### "Am I harming the child's development by what I do?" is the main subject three times as often for a baby as for a child of 2 or 3 years
 
-- "When I pick him up he pinches me every single time." [sr079-0023]
-- "She will come home with large bruises on her arms." [sr110-0053]
+**How many:** 214 of the 3,811 on-niche posts (6%).
 
-**But:** with adults the same child may share happily.
+**By the child's age** (posts mainly about "Am I harming the child's development by what I do?", out of all on-niche posts at that age):
 
-### Under 2, smaller forms of hard behaviour: the parent's own reactions, a child who climbs and eats everything, a big change
+- 0 to 6 months: 57 of 611 posts (9%)
+- 6 to 12 months: 61 of 739 posts (8%)
+- 12 to 18 months: 35 of 577 posts (6%)
+- 18 to 24 months: 19 of 517 posts (4%)
+- 2 years: 22 of 824 posts (3%)
+- 3 years: 15 of 492 posts (3%)
 
-62 of 420 posts.
+**What it looks like:**
 
-Counted here: frightened by their own reactions (24); a climbing, escaping, chewing child (22); after a move, a sibling, daycare or weaning (6); doubting what toddlers are said to be like (4); whether they could manage another baby (2); whether it will get worse (2); swearing; a nappy pushed aside (2).
+- In the first 12 months about one on-niche post in twelve has this fear as its main subject. From 18 months it is about one post in thirty.
+- For a baby the fear is about everyday care, such as a screen that is on in the room, too little play or talk, or going back to work. For a child of 2 or 3 years it is about screens, a punishment, or the parent's own shouting.
 
-- "I crossed the line." [sr030-0020]
+**In their words:**
 
-**But:** some hold their temper.
+- 2 to 4 months: "Hi! My son is very easy going and chill. I am planning on being a SAHM with him until he’s at least 6 months old. I feel like if I do that though that I’ll fail him and he’ll be developmentally behind." [sr121-0093]
+- 3 years: "I felt pretty guilty afterwards. Do you think this is damaging for them to use fear as a motivator to do stuffs ?" [ar061-0127]
 
-**At 2 and 3** (379 posts)
+**Do not read this as:** The fear does not fade as the child grows. It stops being the main subject of the post. The readers also recorded every pattern a post shows at all, and counted that way this fear is in about one on-niche post in seven at every age:
 
-### At 2 and 3, the child refuses: rules repeated ten times, and teeth, washing, dressing, meals and outings only by force or chase
+- 0 to 6 months: 106 of 611 posts (17%)
+- 6 to 12 months: 117 of 739 posts (16%)
+- 12 to 18 months: 85 of 577 posts (15%)
+- 18 to 24 months: 76 of 517 posts (15%)
+- 2 years: 106 of 824 posts (13%)
+- 3 years: 66 of 492 posts (13%)
 
-138 of 379 posts.
+### "What do I do with the child all day?" is twice as frequent in the first six months as at 2 and 3 years
 
-Eighteen ask for exact words to say; two of those promote the writer's own resource.
+**How many:** 306 of the 3,811 on-niche posts (8%).
 
-- "It’s like a constant push and pull, roller coaster. EXHAUSTING." [ar003-0001]
-- "Just now I pulled her back from walking in front of a school bus." [ar019-0005]
+**By the child's age** (posts mainly about "What do I do with the child all day?", out of all on-niche posts at that age):
 
-**But:** it sometimes works.
+- 0 to 6 months: 71 of 611 posts (12%)
+- 6 to 12 months: 70 of 739 posts (9%)
+- 12 to 18 months: 40 of 577 posts (7%)
+- 18 to 24 months: 35 of 517 posts (7%)
+- 2 years: 51 of 824 posts (6%)
+- 3 years: 28 of 492 posts (6%)
 
-### At 2 and 3, parents want the child to stop hurting the parent, the baby sibling, pets and children at daycare, or want their own child kept safe there
+**What it looks like:**
 
-99 of 379 posts.
+- For a baby under 6 months it is the second largest pattern, after "Is this normal, or is something wrong with my child?".
+- At that age the parent often does not know what one does with so young a baby in the hours between feeds and naps.
+- From 12 months the share is level at about one post in fifteen. The child can play by then, and the question becomes how to play along, or how to get an hour in which the child plays alone.
 
-- "Last night he was kicking his brother and when we gently told him no kicking, he head butted the baby." [ar025-0043]
-- "He recently started touching other kids private parts." [ar035-0138]
+**In their words:**
 
-**But:** as under 2, it is often not anger.
+- 5 months: "I feel so pathetic asking this but I am at a bit of a loss with what to do with my 5 month old all day." [sr025-0015]
+- 3 years: "Do you other dads have any tips or tricks on how to engage your non-imaginative minds in imaginary toddler play?" [ar013-0133]
 
-### At 2 and 3, parents ask why meltdowns got worse and when they ease, want relief from screaming and copied words, and want to stop yelling themselves
+**Do not read this as:** This is the weakest of the changes with age on this page. The difference between the highest and the lowest share is six percentage points, and part of it may come from the tagging. It does not show that days with a child of 2 or 3 years are easier to fill.
 
-93 of 379 posts.
+### Five patterns keep about the same share at every age
 
-- "It’s not just annoying but hurts our ears and his twin." [ar066-0063]
-- "I just don’t want to yell. I want to be his safe space." [ar052-0009]
+**How many:** 950 of the 3,811 on-niche posts are mainly about one of these five patterns (25%).
 
-**But:** something may calm the child, such as a blanket.
+**By the child's age** (the share of all on-niche posts at that age whose main pattern is the one named at the top of the column):
 
-### At 2 and 3, smaller forms of hard behaviour: other adults, habits, screens, wanting professional help
+| The child's age | What should I get for this age? | Delight or pride in what the child now does | The child prefers someone else | The child has a known delay or is in therapy | Other people interfere |
+|---|---|---|---|---|---|
+| 0 to 6 months | 8% | 6% | 6% | 5% | 3% |
+| 6 to 12 months | 11% | 6% | 4% | 3% | 3% |
+| 12 to 18 months | 10% | 4% | 6% | 5% | 2% |
+| 18 to 24 months | 9% | 3% | 5% | 6% | 3% |
+| 2 years | 8% | 5% | 3% | 2% | 2% |
+| 3 years | 6% | 7% | 2% | 3% | 2% |
 
-49 of 379 posts.
+**What it looks like:**
 
-Counted here: wanting another adult to respond differently (10); nail biting and picking (one post is about a 5-month-old) (7); licking, spitting, throwing (7); wanting professional help (6); the child refuses one parent (6); demands for a screen (5); comfort habits that hurt the parent (4); other (3); fear of flooding after a cartoon (1).
+- The pattern "What should I get for this age?" is between 6% and 11% of the posts at every age. The thing asked about changes, from a seat for a baby to a present for a third birthday. The question stays.
+- The pattern "Delight or pride in what the child now does" is about one post in twenty at every age.
+- The pattern "The child prefers someone else" is about one post in twenty under 2 years and a little less at 2 and 3 years.
+- The pattern "The child has a known delay or is in therapy" moves up and down between ages with no direction.
+- The pattern "Other people interfere" is 2% or 3% of the posts at every age.
+- The posts that fit none of the twelve named patterns, 149 in all, are also spread over every age.
 
-- "He constantly tells me, in front of our kids, that my job is to be loving and nurturing and it's his job to be the disciplinarian." [ar047-0003]
+**In their words:**
 
-**But:** nothing found against it.
+- 4 and a half months: "Does anyone have good recommendations for a safe seat for a 4.5 month old?" [sr069-0076]
+- 8 months: "Our LO is turning 8mo this week and she’s finally started playing independently for longer stretches." [sr011-0015]
+- 3 years: "What are the best things you/others bought your toddler on their 3rd birthday and stood the test of time?" [ar002-0194]
 
-### Nearly all have already tried something for hard behaviour, from soothing and time out to a slap or spanking
+**Do not read this as:** The same share at every age does not mean the same posts at every age. What parents ask for, are proud of or are hurt by differs between a baby and a child of 3 years, and each pattern's own page says how. The small movements in this table, such as 6% against 4%, are within what the tagging alone can produce.
 
-706 of 799 posts.
+## The thirteen patterns, one finding each
 
-Under 2: 370 (88%). At 2 and 3: 336 (89%).
+Largest first. Each pattern has a page of its own with all its findings.
 
-- "Knowing that I would have to give him a shower while in tight schedule for work, I lost it and slapped his hand." [sr129-0036]
+### Hard behaviour is the main subject of one on-niche post in five
 
-**But:** some of it works for a while.
+**What "Hard behaviour" covers:** Posts in which the parent's main problem is what the child does, and how to live with it or stop it. That is: crying or screaming that does not stop, a child who cannot be put down, tantrums and meltdowns, biting, hitting and other painful touch, fights over nappy changes, washing, tooth-brushing, dressing, meals and the car seat, running or climbing into danger, a child who does not follow rules, and the parent's own reactions to all of this. Posts that only touch the niche, which the readers marked "near", are not counted here; the largest group of those is about settling a child to sleep.
 
-### Advice about hard behaviour conflicts, and at both ages some of it is to bite back
+**How many:** 799 of the 3,811 on-niche posts (21%).
 
-382 of 799 posts.
+**By the child's age** (posts mainly about hard behaviour, out of all on-niche posts at that age):
 
-Under 2: 201 (48%). At 2 and 3: 181 (48%).
+- 0 to 6 months: 47 of 611 posts (8%)
+- 6 to 12 months: 80 of 739 posts (11%)
+- 12 to 18 months: 136 of 577 posts (24%)
+- 18 to 24 months: 156 of 517 posts (30%)
+- 2 years: 234 of 824 posts (28%)
+- 3 years: 144 of 492 posts (29%)
 
-- "My family keeps telling me we need to bite her back but I just cannot bring myself to do that." [ar003-0076]
+**What it looks like:**
 
-**But:** some are told it is ordinary for the age.
+- In the first 12 months about one on-niche post in ten is mainly about hard behaviour, and from 18 months through 3 years about three in ten.
+- Under 2 years the posts are about a baby who cries for hours or cannot be put down, a child who bites, pinches or hits, tantrums, and fights over nappy changes, washing, teeth, meals and the car seat, and parents ask whether a child this young can learn a limit at all.
+- At 2 and 3 years the posts are about a child who hurts people, a child who refuses however often a rule is repeated, meltdowns, and the same fights over care, meals and going out; crying with no cause the parent can find, and a child who cannot be put down, are no longer forms of their own.
+- A child who hurts people is in both age groups, and at 2 and 3 years more of those posts are about a younger brother or sister and about other children at childcare.
+- In both age groups parents also write about themselves: that they yelled or hit, that they regret it, and that they want to stop.
 
-### Few mention buying anything for hard behaviour: a book, nail polish that tastes bad, daycare
+**In their words:**
 
-24 of 799 posts.
+- 21 months: "I am an incredibly burnt out mom to a super super super active 21 month old with some big feelings. If always being on the go wasn’t enough to wear me down the constant tantrums are." [sr012-0172]
+- 3 years: "He is never following my rules without some whining, I have to repeat everything 10 times, and each time he makes up a distraction that he needs to do before proceeding." [ar003-0001]
 
-Under 2: 10 (2%). At 2 and 3: 14 (4%).
+**Do not read this as:** The numbers do not say that one child in five behaves badly, or that children behave worse as they grow. They are shares of posts. They say that parents who write on this niche write mainly about behaviour far more often once the child is 18 months old than they do in the child's first year.
 
-- "We bought a book called "teeth are not for biting" but he refuses to read that one book in particular." [sr133-0026]
+**In full:** `what-hurts-by-pattern/01-hard-behaviour.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-**But:** bought is not always used.
+### Parents describe one thing the child does, or does not do yet, and ask whether it is normal
 
-### Parents facing hard behaviour say they are depleted, guilty and at times enraged
+**What "Is this normal, or is something wrong with my child?" covers:** Posts in which the parent's main question is whether something they see in the child is normal for the age or a sign of a problem: a skill that has not come yet, a behaviour, a movement, a feature of the body. Posts that ask the same question mainly about sleep or feeding are near posts, not on-niche posts, and are not counted in this part.
 
-553 of 799 posts.
+**How many:** 766 of the 3,811 on-niche posts (20%).
 
-Under 2: 285 (68%). At 2 and 3: 268 (71%).
+**By the child's age** (posts mainly about "Is this normal, or is something wrong with my child?", out of all on-niche posts at that age):
 
-- "I don’t feel like a person anymore sometimes." [sr029-0026]
-- "I hate myself right now and I want to be a better momma, one that my boys deserve." [ar052-0005]
+- 0 to 6 months: 181 of 611 posts (30%)
+- 6 to 12 months: 197 of 739 posts (27%)
+- 12 to 18 months: 136 of 577 posts (24%)
+- 18 to 24 months: 82 of 517 posts (16%)
+- 2 years: 107 of 824 posts (13%)
+- 3 years: 60 of 492 posts (12%)
 
-**But:** hearing that others go through it brings relief.
+**What it looks like:**
 
-## Is this normal, or is something wrong with my child?
+- Under 2 years the question is about the baby's first skills and the baby's body: crying that nothing stops, not yet rolling, sitting or walking, babbling and first words, eye contact and pointing, an odd movement, the shape of the head, teeth.
+- At 2 and 3 years the question is about behaviour and about the child among other people: tantrums that last 20 to 30 minutes, hitting and biting, not speaking at school, distress over noise or clothes, new fears, repeated habits.
+- At 2 and 3 years some parents see strengths and difficulties side by side in the same child and ask about autism, ADHD or an assessment, and teachers and daycare staff appear among the adults who raised the question.
+- The share of posts that have this as their main pattern falls as the child gets older, as the list above shows.
 
-### One post in five asks whether what the child does, or does not yet do, is normal
+**In their words:**
 
-766 of 3,811 posts.
+- A parent of a baby of 9 to 12 months: "Like... Could these things indicate a bigger problem? Or am I just overreacting?" [sr088-0135]
+- A parent of a child of 3 years: "I guess my biggest question is, how do I know if he is simply a very active and advanced 3-year-old, or if there is something else I should be paying attention to?" [ar007-0128]
 
-Under 2: 595 posts (24%). At 2 and 3: 171 (13%). Under 2 the question is mostly a milestone or the body; at 2 and 3 it is behaviour, and a named condition.
+**Do not read this as:** one in five parents fearing that something is wrong with their child. Each post was given one main pattern, so this is the share of posts whose main subject is this question, and the posts counted here run from fright to plain curiosity.
 
-- "Every interaction feels like I’m doing an evaluation and I need to stop." [sr003-0184]
-- "It seems like there is a huge discrepancy between the things he can and can't do." [ar048-0118]
+**Some say the opposite:** Some parents ask the question and say in the same post that they are not worried. A mother of a child of 18 months who barely speaks: "I want to add that I’m not worried or concerned. I know kids do things on their own times, especially boys." [sr061-0056]
 
-**But:** some ask without alarm.
+**In full:** `what-hurts-by-pattern/02-is-this-normal-or-is-something-wrong-with-my-child.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-**Under 2** (595 posts)
+### About one on-niche post in eleven asks what to get for a child of this age
 
-### Under 2, parents ask whether rolling, walking or talking is late, what counts as a word, and what to expect at this age
+**What "What should I get for this age?" covers:** Posts whose main subject is a thing for the child, chosen for the child's age or for what the child can now do. The things are toys, gifts, books, teethers, cups and high chairs, seats and swings, shoes and clothes, beds, gates and playpens, strollers, car seats, bikes and pool floats, and for children of 2 and 3 years also apps and shows. The parent asks which one to get, whether the child is ready for it, whether it is worth the money, or when to change from one thing to the next, for example from the crib to a bed or from the bottle to a cup.
 
-194 of 595 posts.
+**How many:** 342 of the 3,811 on-niche posts (9%). Of these, 245 were read in the section on children under 2 years and 97 in the section on children of 2 and 3 years.
 
-- "I just don’t know what’s developmentally appropriate at this age." [sr072-0053]
-- "I'm wondering if it counts as a word, or a gesture." [sr040-0019]
+**By the child's age** (posts mainly about "What should I get for this age?", out of all on-niche posts at that age):
 
-**But:** some know the range and are not worried.
+- 0 to 6 months: 48 of 611 posts (8%)
+- 6 to 12 months: 83 of 739 posts (11%)
+- 12 to 18 months: 58 of 577 posts (10%)
+- 18 to 24 months: 46 of 517 posts (9%)
+- 2 years: 63 of 824 posts (8%)
+- 3 years: 28 of 492 posts (6%)
+- age not stated, or outside these bands: 16 of 51 posts
 
-### Under 2, parents question how the child responds to people: eye contact, answering sounds, too clingy or too content alone, odd play
+**What it looks like:**
 
-129 of 595 posts.
+- For a child under 2 years the question follows what the baby has just started to do: the baby rolls, sits, pulls up to stand, walks or bites, and the parent asks for a playpen, a seat, a straw cup, a first pair of shoes or a teether.
+- For a child under 2 years parents also ask whether it is too early for a support seat, a swing, a push walker, shoes or a floor bed.
+- For a child of 2 or 3 years the question moves to keeping the child interested and busy: toys that are still played with after a few weeks, activities the child can do alone, a bike, and apps and shows the parent is comfortable with.
+- In both age groups parents ask when to move the child from the crib to a bed, and for a child of 2 or 3 years who sleeps well in the crib some parents ask whether to change anything at all.
+- In both age groups the thing has to fit this particular child (a small head, thick feet, a tall body) and parents want it to last longer than a few months.
 
-- "But I can’t make noises at her and then she makes noises back." [sr099-0110]
-- "Perfectly ok being alone in her crib and she also gets mad if you hold her too long." [sr037-0006]
+**In their words:**
 
-**But:** the same child often has other strengths.
+- Baby of 2 to 4 months: "What toys do you have? What toys do I need for next month?" [sr068-0146]
+- Child of 2 years: "Idk if this is a developmental stage or I’m not getting the right toys lol" [ar044-0042]
 
-### Under 2, parents ask whether a movement, a head shape, growth or late teeth is a sign of something
+**Do not read this as:** This number is not a measure of what parents buy for a child of this age. These are posts that ask what to get. Most of them name nothing that was bought, and a post that asks about a toy or a bed does not say whether one was bought afterwards.
 
-116 of 595 posts.
+**In full:** `what-hurts-by-pattern/03-what-should-i-get-for-this-age.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-- "Do these seem like infantile spasms?" [sr125-0020]
-- "Then out of nowhere she started tip toe walking!!" [sr008-0081]
+### Parents ask what to do with the child all day, most often about a baby under 6 months
 
-**But:** some take the doctor's word.
+**What "What do I do with the child all day?" covers:** Posts whose main subject is how to fill the hours the child is awake. The parent asks what to play, where to go, how to keep the child busy while the parent does something else, and whether what the parent already does is enough. It also covers celebrations and outings, and the parent's own boredom and tiredness when the parent says it about the days with the child.
 
-### Under 2, parents ask whether this much crying, or tantrums this early, is normal and will pass
+**How many:** 306 of the 3,811 on-niche posts (8%).
 
-95 of 595 posts.
+**By the child's age** (posts mainly about this pattern, out of all on-niche posts at that age):
 
-- "What troubles me the most is that I can’t figure out what’s wrong." [sr039-0085]
-- "Isn't it too early for tantrums?" [sr086-0113]
+- 0 to 6 months: 71 of 611 posts (12%)
+- 6 to 12 months: 70 of 739 posts (9%)
+- 12 to 18 months: 40 of 577 posts (7%)
+- 18 to 24 months: 35 of 517 posts (7%)
+- 2 years: 51 of 824 posts (6%)
+- 3 years: 28 of 492 posts (6%)
 
-**But:** it can pass, as a phase.
+**What it looks like:**
 
-### Under 2, smaller forms of "is this normal": comfort habits, fears, crying at bath or nappy time, several signs added up
+- Under 2 years, some parents do not know what one does with a baby at all: whether a baby of a few months can be played with yet, what to do in the hours between feeds and naps, how and when to leave the house with the baby.
+- Under 2 years, a toy or a game holds the child for a few minutes, the parent has to bring the next thing, and the parent asks whether the child is getting enough for its development.
+- At 2 and 3 years, the child can play but wants the parent inside the game: the same pretend scene again and again, or "helping" with every chore.
+- At 2 and 3 years, parents ask how to get an hour in which the child plays without them: to clean, to rest, or to feed a new baby.
+- In both age groups the question comes up on days when going outside is not possible: heat, rain, wildfire smoke, or no car.
 
-61 of 595 posts.
+**In their words:**
 
-Counted here: thumb sucking, genital touching, comfort habits (19); fears and sensitivities (15); crying at baths or changes (10); several signs added into one fear (9); screeching and growling (7); food spat out (1).
+- A parent of a baby of 9 months: "My baby is 9 months old now, and now that his wake windows are getting longer, I genuinely don’t know what to do with him all day." [sr061-0058]
+- A mother of a child of 2 years, on rainy days: "My 2 year old is going to be stuck in the house, bringing me his shoes to go outside, I know we are all going to get cabin fever, he is going to be bored and I am going to be out of activities, we will go places, watch a movie but then the mom guilt sets in how many days has he been inside, this cant be healthy, what should I do next with him." [ar074-0012]
 
-- "Could these things indicate a bigger problem?" [sr088-0135]
+**Do not read this as:** the share of parents who find the days hard to fill. A post is counted here only when filling the day is its main subject. The lower share for older children shows that fewer posts about them have this as their main subject; it does not show that days with a child of 2 or 3 years are easier. A further 11 posts on this pattern state no age, or an age outside these bands, and are not in the list above.
 
-**But:** nothing found against it.
+**Some say the opposite:** Some parents write that the days are easy. A parent at home with a child of 14 months: "My son is now 14 months and life lately has been… too easy." [sr038-0007]
 
-**At 2 and 3** (171 posts)
+**In full:** `what-hurts-by-pattern/04-what-do-i-do-with-the-child-all-day.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-### At 2 and 3, parents set the child's strengths against signs of autism, ADHD or a speech delay, often after a teacher, relative or doctor raised it
+### The older the child, the more often a post is mainly about daycare, classes or other children
 
-53 of 171 posts.
+**What "Classes, groups, other children, daycare as a place to grow" covers:** posts whose main subject is the child among other people outside the home: daycare, nursery and preschool, classes such as swimming, dance and gymnastics, baby and toddler groups, playdates, playgrounds, friends, and in a few posts siblings. The parents ask how to start, whether the place suits their child, whether a class is worth it, and how their child gets on with other children.
 
-- "He knows hundreds of words but uses them mostly to label or repeat." [ar008-0068]
-- "To be told it might need more investigation was a gut punch to say the least and now we’re questioning everything." [ar032-0099]
+**How many:** 238 of the 3,811 on-niche posts (6%).
 
-**But:** home and school can describe a different child.
+**By the child's age** (posts mainly about this pattern, out of all on-niche posts at that age):
 
-### At 2 and 3, parents ask whether tantrums, aggression, restlessness or coldness go beyond the usual toddler stage
+- 0 to 6 months: 5 of 611 posts (1%)
+- 6 to 12 months: 27 of 739 posts (4%)
+- 12 to 18 months: 29 of 577 posts (5%)
+- 18 to 24 months: 35 of 517 posts (7%)
+- 2 years: 87 of 824 posts (11%)
+- 3 years: 52 of 492 posts (11%)
 
-47 of 171 posts.
+Another 3 posts are about a child whose age is not stated or lies outside these bands.
 
-- "My arms are usually covered in scabs from him gouging me with his nails, and bruises from his bites." [ar033-0069]
-- "The teacher has said he can’t “safely participate” in any activity without 1 on 1 supervision." [ar081-0132]
+**What it looks like:**
 
-**But:** the worst of it can be rare.
+- For a child under 2 years, the most frequent subject is the start of daycare: the child cries when left, needs to be held all day or will not eat there, and the parent asks how long this lasts and whether to begin with short days.
+- For a child of 2 and 3 years, the crying at drop-off is still there, and about as many posts are about the place itself: whether the child is looked after well enough, which daycare or preschool to choose, which room, and what the staff tell the parents.
+- Other children are a subject at both ages. Under 2 years it is mostly a rougher child who grabs, pushes or kicks. At 2 and 3 years it is also sharing toys, being shut out by friends, and arranging playdates.
+- The classes named are swimming, dance, ballet, gymnastics, music and sport. Under 2 years the parent asks what a class for so young a child is for. At 2 and 3 years the parent asks whether to keep going when the child cries or refuses.
 
-### At 2 and 3, parents ask whether a habit, a fixed interest, a fear, a dislike of clothes or noise, or clinging will pass
+**In their words:**
 
-46 of 171 posts.
+- A child of 12 months: "It's been 3 weeks of 3 days per week and they just emailed me to basically say that she's not adjusting. She often refuses to eat and doesn't play or participate. She needs to be held constantly in order to keep her from crying." [sr072-0119]
+- A child of 2 years: "I'm wondering if there is an age where the benefits of going to school and being among peers 5 days a week would outweigh the benefits we are getting now from the part-time arrangement?" [ar079-0051]
 
-- "The mere suggestion of shorts upsets her." [ar061-0038]
-- "I have twin boy toddlers who are obsessed with System of a Down." [ar038-0077]
+**Do not read this as:** This number does not measure how many parents think about daycare, classes or other children. Each post is counted under one main pattern only, so a post that is mainly about something else and also mentions daycare is not among these 238.
 
-**But:** the worry can be one thing only.
+**In full:** `what-hurts-by-pattern/05-classes-groups-other-children-daycare-as-a-place-to-grow.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-### At 2 and 3, smaller forms of "is this normal": the body, growth, running off to strangers
+### Potty learning is rarely a post's main subject before 18 months and is the main subject of about one post in seven at 2 and 3 years
 
-25 of 171 posts.
+**What "Potty readiness and learning" covers:** posts whose main subject is the child learning to use the potty or the toilet: whether the child is ready and when to start, how to go about it, accidents and refusals, poop, dry nights, toilets away from home, and what daycare and preschool require.
 
-Counted here: vomiting, tiredness, teeth, eyes, falls (14); too small or too big (7); running off; going up to strangers (3); how a 2-year-old remembered how to nurse (1).
+**How many:** 217 of the 3,811 on-niche posts (6%).
 
-Four of these 21 posts about the body and growth are about children under 2.
+**By the child's age** (posts mainly about this pattern, out of all on-niche posts at that age):
 
-- "My son is 3 years and 3 months old and he's 3 foot 7." [ar024-0035]
+- 0 to 6 months: 0 of 611 posts (0%)
+- 6 to 12 months: 4 of 739 posts (1%)
+- 12 to 18 months: 7 of 577 posts (1%)
+- 18 to 24 months: 26 of 517 posts (5%)
+- 2 years: 113 of 824 posts (14%)
+- 3 years: 66 of 492 posts (13%)
 
-**But:** nothing found against it.
+One more post is about a child whose age is not stated or lies outside these bands.
 
-### Most who ask "is this normal" have already practised, changed the care or had it checked
+**What it looks like:**
 
-598 of 766 posts.
+- For a child under 2 years there are 38 posts, and 26 of them are about a child of 18 to 24 months. Most are about the start: the parents ask whether it is too early, how to introduce the potty gently, and how to time the training around a new baby, daycare or a trip.
+- For a child of 2 and 3 years there are 179 posts, and most are about training that is under way or has already been tried: the child refuses the potty or sits on it without going, poop stays a problem after pee is learned, progress is lost again, or the child goes for some adults and not for others.
+- At 2 and 3 years preschool comes in with a date: some schools take only a child who is fully potty trained. Under 2 years, daycare comes in as the rules of one classroom, not as a deadline.
+- In both age groups the parents ask whether to keep going or to stop and try again later.
 
-Under 2: 471 (79%). At 2 and 3: 127 (74%).
+**In their words:**
 
-- "I am reading to him a lot, talking to him face to face, playing with him, singing nursery rhymes..." [sr034-0048]
+- A child of 23 months, just after the start of training: "Did we start too early? She’s so smart I thought she’d pick it up quickly but we’ve been very quickly humbled. Should we stop? And if we stop, how on earth do I know when to start again?" [sr098-0141]
+- A child approaching 3.5 years; o crap is the Oh Crap method of potty training, from a book that other posts also name: "We’ve been trying to potty train my son since he was 2.5 years old. He is now approaching 3.5 with zero progress. We have tried several different methods, including o crap, a reward system, scheduled potty breaks, but nothing works." [ar028-0157]
 
-**But:** effort can fail.
+**Do not read this as:** These numbers do not say how many parents have trouble with potty training. Each post is counted under one main pattern only, so a post that is mainly about something else and also mentions the potty is not among these 217. The rise with the child's age shows at what age parents write about potty learning, and it does not show at what age children learn it.
 
-### Parents who ask "is this normal" are unsure whom to trust: the doctor says normal, the family or teacher says not
+**In full:** `what-hurts-by-pattern/06-potty-readiness-and-learning.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-359 of 766 posts.
+### The younger the child, the more often parents ask whether what they do is harming the child's development
 
-Under 2: 265 (45%). At 2 and 3: 94 (55%). At 2 and 3 more posts bring in another adult, and teachers appear.
+**What "Am I harming the child's development by what I do?" covers:** Posts whose main subject is something the parent does, did once, or fails to do, and what it does to the child. The things are screens, a cry that went unanswered, shouting, time apart for work or a trip, too little play, talk or company, the way the baby is seated or carried, a choice about feeding or vaccination, and what the child learns from the parents' words and reactions. The parent asks whether this has harmed the child or will, how much is too much, or how to put it right.
 
-- "My sister immediately went “he probably has autism.”" [sr027-0131]
-- "She told me “my kids didn’t act this way!”" [ar032-0017]
+**How many:** 214 of the 3,811 on-niche posts (6%). Of these, 176 were read in the section on children under 2 years and 38 in the section on children of 2 and 3 years.
 
-**But:** some advice leads to a referral.
+**By the child's age** (posts mainly about "Am I harming the child's development by what I do?", out of all on-niche posts at that age):
 
-### Almost none who ask "is this normal" mention paying: an evaluation, a walker, ear muffs
+- 0 to 6 months: 57 of 611 posts (9%)
+- 6 to 12 months: 61 of 739 posts (8%)
+- 12 to 18 months: 35 of 577 posts (6%)
+- 18 to 24 months: 19 of 517 posts (4%)
+- 2 years: 22 of 824 posts (3%)
+- 3 years: 15 of 492 posts (3%)
+- age not stated, or outside these bands: 5 of 51 posts
 
-11 of 766 posts.
+**What it looks like:**
 
-Under 2: 8 (1%). At 2 and 3: 3 (2%).
+- For a child under 2 years the question is about the everyday care of a baby: a television that is on in the room, how long the baby plays alone, how much the parent talks, tummy time, sitting the baby up, a cry the parent did not answer, the first weeks apart when the parent goes back to work. The harm the parent fears is to the baby's brain, to the baby's attachment to the parent, or to the milestones: the baby will sit, crawl, walk or talk late.
+- For a child of 2 or 3 years questions about the child's character appear: whether sharing, presents and praise make the child a pushover or spoiled, whether a punishment did damage, how to explain a death or a lost job. The fears about the body (sitting the baby up, carrying, tummy time) do not appear in the section on children of 2 and 3 years.
+- Screens are the largest single subject in both age groups.
+- The fear that the parent's anger or time apart leaves a lasting mark on the child appears in both age groups.
+- In both age groups the parent often starts from one event or one comparison: one night the parent slept through the crying, one shout, one friend whose baby does more.
 
-- "So I booked an evaluation 2 weeks from now, I was surprised I didn’t need a referral but I do have to pay out of pocket." [sr112-0051]
+**In their words:**
 
-**But:** a purchase may go unused, as with ear muffs a child refused to wear.
+- Baby of 9 to 12 months: "I just always feel like I’m ruining him constantly, and I question everything." [sr119-0007]
+- Child of 2 and a half years: "I care so much and want to find the balance between prioritizing connection and not letting them become entitled spoiled monsters. I don’t want to mess it up." [ar011-0044]
 
-### Parents who ask "is this normal" name fear, guilt and exhaustion
+**Do not read this as:** This number does not count children who were harmed. It counts posts in which a parent fears harm. The posts do not show that the harm happened, and in a number of them the same parent describes a child who is happy and doing well.
 
-481 of 766 posts.
+**In full:** `what-hurts-by-pattern/07-am-i-harming-the-child-s-development-by-what-i-do.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-Under 2: 377 (63%). At 2 and 3: 104 (61%).
+### About one on-niche post in twenty is a parent's delight or pride in what the child now does
 
-- "Feel like I’m going completely insane with guilt over this and so upset I didn’t notice this faster." [ar051-0037]
+**What "Delight or pride in what the child now does" covers:** posts whose main subject is something the child now does that pleases, amuses or moves the parent: a first smile, word or step, a funny remark, a game, a kind act, a show of affection. The parents tell the moment. Some also ask whether other children do the same, what an ability means, or how to support it. Posts in which the same joy comes together with sadness that the child is growing are counted here too.
 
-**But:** answers can bring relief.
+**How many:** 208 of the 3,811 on-niche posts (5%).
 
-## What should I get for this age?
+**By the child's age** (posts mainly about this pattern, out of all on-niche posts at that age):
 
-### One post in eleven asks what to get for a child of this age
+- 0 to 6 months: 38 of 611 posts (6%)
+- 6 to 12 months: 46 of 739 posts (6%)
+- 12 to 18 months: 25 of 577 posts (4%)
+- 18 to 24 months: 18 of 517 posts (3%)
+- 2 years: 43 of 824 posts (5%)
+- 3 years: 36 of 492 posts (7%)
 
-342 of 3,811 posts.
+Another 2 posts are about a child whose age is not stated or lies outside these bands.
 
-Under 2: 245 posts (10%). At 2 and 3: 97 (7%). Under 2 the question follows each new ability (sitting, chewing, first steps); at 2 and 3 it is about what holds the child's interest.
+**What it looks like:**
 
-- "What toys do I need for next month?" [sr068-0146]
-- "I'd rather have fewer things that actually stick around in his play." [ar015-0090]
+- For a child under 2 years, the delight is mostly in firsts and in the baby beginning to respond: a first smile or laugh meant for the parent, a first word or sign, crawling, standing, a hug the child gives without being asked.
+- For a child of 2 and 3 years, the delight is mostly in what the child says and thinks up: an unexpected question, a quick reply to a telling-off, an imaginary game. Parents of children this age are also proud of the child's kindness to other people.
+- Parents of a child under 2 years also write that being a parent has become more enjoyable now that the baby responds to them. There is no such group of posts for children of 2 and 3 years.
+- In both age groups some parents are sad, in the same post, that the baby stage is ending.
 
-**But:** some regret what they bought.
+**In their words:**
 
-**Under 2** (245 posts)
+- A baby of 13 weeks: "I was playing and singing with her and she actually chuckled! 13 weeks old, soon to be 14. I can’t wait till she does this more! It’s music to my ears!" [sr080-0001]
+- A child of 3 years and 9 months: "This morning was the first time he wrote his ABC’s without tracing. I’m super proud of him." [ar061-0022]
 
-### Under 2, parents want toys, gifts, books and audio players the child will really use at this stage
+**Do not read this as:** This number does not measure how often parents feel delight or pride. Each post is counted under one main pattern only, so a post that is mainly about a worry and also tells a proud moment is not among these 208. The shares at the six ages lie between 3% and 7%; differences that small, in counts made by one reader, do not show that parents of one age write such posts more than parents of another.
 
-103 of 245 posts.
+**In full:** `what-hurts-by-pattern/08-delight-or-pride-in-what-the-child-now-does.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-- "I read all the pregnancy and infant books, but now I find myself asking now what?" [sr060-0023]
-- "Y'all got any recommendations for teethers that might satiate his appetite for delicious human flesh?" [sr002-0123]
+### Posts about learning to eat and drink come mostly from the first year, most of all from 6 to 12 months, when solid food begins
 
-**But:** one child plays more with fewer toys out.
+**What "Learning to eat and drink as a skill" covers:** posts whose main subject is how the child learns to take in food and drink: latching and sucking at the breast or the bottle, taking a bottle from someone other than the breastfeeding parent, starting solid food, moving from purées to food with texture, chewing, eating with the hands and then with a spoon, drinking from a straw cup or an open cup, and giving up the bottle. The parents ask how to teach it, whether what they see is normal, and what else to try.
 
-### Under 2, parents want gear that fits the body and the new ability: first shoes, seats, cups, walkers, strollers, car seats, clothes
+**How many:** 172 of the 3,811 on-niche posts (5%).
 
-92 of 245 posts.
+**By the child's age** (posts mainly about this pattern, out of all on-niche posts at that age):
 
-- "Is it too early to get her some kind of seat for support?" [sr042-0002]
-- "But daycare said they need shoes once they start pulling up." [sr060-0040]
+- 0 to 6 months: 40 of 611 posts (7%)
+- 6 to 12 months: 80 of 739 posts (11%)
+- 12 to 18 months: 30 of 577 posts (5%)
+- 18 to 24 months: 9 of 517 posts (2%)
+- 2 years: 13 of 824 posts (2%)
+- 3 years: 0 of 492 posts (0%)
 
-**But:** some hold off until the child is ready.
+No post mainly about this pattern is about a child whose age is not stated or lies outside these bands (0 of 51 posts).
 
-### Under 2, parents change the home as the child starts to move: gates and locks, when to leave the crib, a room the child can use
+The two age groups used in the rest of this part follow the two readings, and the reading of posts about children of 2 and 3 years also holds some posts about young babies. Its 18 posts mainly about this pattern are about:
 
-50 of 245 posts.
+- a child of 2 years: 13 posts
+- a baby of 2 to 4 months: 5 posts
+- a child of 3 years: 0 posts
 
-- "Plus bending over the crib is a pain." [sr128-0127]
-- "It would take up almost our entire living room, so I want to make sure it’s worth it." [sr128-0081]
+The other 154 posts form the group under 2 years.
 
-**But:** some see no need yet.
+**What it looks like:**
 
-**At 2 and 3** (97 posts)
+- Under 2 years, most of the posts are about solid food. The baby plays with the food, spits it out, gags on anything with texture, or eats only when an adult puts the food in the mouth, and the parent asks how the baby is supposed to get from purée to real meals.
+- Under 2 years, a smaller group of posts is about milk in the baby's first months: the baby latches and does not suck, chokes and dribbles at the bottle, or will not take a bottle at all, so that nobody else can feed the baby.
+- Under 2 years, the remaining posts are about cups and the bottle: the child chews the straw, does not tilt the cup, or drinks water from any cup and takes milk only from the bottle.
+- At 2 years, the posts are about what is left over: a bottle the child will not give up, in some posts although the child drinks from cups during the day, a straw the child has not learned, a habit of being fed by hand, and a mouth stuffed too full.
+- Five of the 18 posts in the group at 2 and 3 years are about babies of 2 to 4 months, and they say what the posts about the first months say in the group under 2 years.
 
-### At 2 and 3, parents want toys, ready-made activities, books, apps and shows that hold the child's interest
+**In their words:**
 
-49 of 97 posts.
+- A baby of 8 months: "IMO, food before one should be for practice, no? And fun is the vessel for practice. How can my baby practice if the food doesn't go in his mouth?!" [sr048-0048]
+- A child of 2 years: "I’ve started watering down his milk in the morning and sometimes I offer it to him in a straw cup but he gets so pissed. Should I just cold turkey cut him off bottles? He drinks from open cup and straw cup just fine through the day." [ar061-0033]
 
-Apps, devices and shows are 11 of the 49; one post promotes the writer's own website.
+**Do not read this as:** This number does not show how many parents have questions about feeding. Each post is counted under one main pattern only. The section for children under 2 years also lists 118 posts that the reader marked as near the niche, among them posts mainly about portions and feeding schedules and posts about a medical problem that limits eating; those posts are not among these 172.
 
-- "I work FT and have a first grader as well, and I have zero creativity to create the activities myself." [ar007-0053]
-- "I don't mind paying a little up front but I really don't want ads or purchases while she's using it." [ar079-0052]
+**In full:** `what-hurts-by-pattern/09-learning-to-eat-and-drink-as-a-skill.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-**But:** a toy may lose to the parent. "She’s MUCH more interested in what I’m doing." [ar044-0040]
+### When a child prefers one person, the parent who is not chosen feels rejected and the parent who is chosen cannot step away
 
-### At 2 and 3, parents want gear for an active child out of doors: bikes, climbing, floats, shoes, a stroller that still fits, a harness
+**What "The child prefers someone else" covers:** posts whose main subject is that the child wants one person and turns away from another. In most of them the child wants one parent and cries with, pushes away or ignores the other parent. In the others the child prefers a grandparent, another relative, a nanny or the daycare staff to a parent, or will not be held or looked after by a relative. The writer is sometimes the parent who is not chosen, sometimes the parent who is chosen, and in a few posts a relative or a parent's partner.
 
-24 of 97 posts.
+**How many:** 169 of the 3,811 on-niche posts (4%).
 
-- "My concern with a true balance bike is that she’ll also outgrow it very quickly, so it’s not worth the money." [ar020-0072]
-- "The wrist leashes won’t hold him for a second so I need a harness for sure." [ar039-0124]
+**By the child's age** (posts mainly about this pattern, out of all on-niche posts at that age):
 
-**But:** the child may prefer to walk.
+- 0 to 6 months: 37 of 611 posts (6%)
+- 6 to 12 months: 31 of 739 posts (4%)
+- 12 to 18 months: 32 of 577 posts (6%)
+- 18 to 24 months: 28 of 517 posts (5%)
+- 2 years: 27 of 824 posts (3%)
+- 3 years: 12 of 492 posts (2%)
 
-### At 2 and 3, parents ask about beds, leaving the crib, cups and chairs that still work, and products that ease washing and teeth
+Another 2 posts are about a child whose age is not stated or lies outside these bands (2 of the 51 such posts).
 
-24 of 97 posts.
+**What it looks like:**
 
-- "He seems to be content with crib life." [ar061-0050]
-- "They’ve got one now that they have in their toddler bed, but they’ve chewed a hole in the straw." [ar042-0062]
+- For a child under 2 years, the preference shows in what the child does. The baby cries in one parent's arms and calms in the other's, gives the smiles and the new skills to someone else, or screams when the preferred parent leaves the room. The parent asks whether the baby knows who they are, whether a hard birth or not breastfeeding damaged the bond, and how to get the baby to accept the other parent.
+- For a child of 2 and 3 years, the child also says it. The child tells one parent to go away, says no to whatever that parent does, or says that they love the other parent and not this one. The parents look for the reason in who sets the limits and who is more fun, and they disagree with each other about it.
+- Bedtime is named in both age groups: the child lets only one parent do it.
+- A second pregnancy or a new baby is part of several posts about a child of 2 and 3 years. The child clings to the pregnant mother, or turns from her to the father.
 
-**But:** some want the bed, for the child's independence in the morning.
+**In their words:**
 
-### Most who ask what to get have already tried products or what they had
+- A baby of 10 months: "But I am literally STARVED for my baby to show me the tiniest crumb of affection. I feel like he thinks I’m a babysitter and his only parent is his father." [sr046-0061]
+- A child of 2 years and 2 months: "My child is 2y 2m and prefers my partner for EVERYTHING. I know it’s so stupid, it’s not personal, they’re just a child etc, but it just really really gets me down." [ar060-0111]
 
-263 of 342 posts.
+**Do not read this as:** This number does not say how many children prefer one parent. It counts the posts whose main subject this is, and each post is counted under one main pattern only. The shares for the four age bands under 2 years differ by a few posts each and show no trend. The one difference worth noting is that the share is lower for a child of 2 years and of 3 years than for a child under 2 years.
 
-Under 2: 185 (76%). At 2 and 3: 78 (80%).
+**In full:** `what-hurts-by-pattern/10-the-child-prefers-someone-else.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-- "We have tried those cooling gels and tablets but it doesn't make a huge difference." [sr002-0125]
+### A child's known delay or therapy is the main subject of about 4 in every 100 on-niche posts, and parents write about it at every age from birth to 3 years
 
-**But:** pens and paper can do.
+**What "The child has a known delay or is in therapy" covers:** posts whose main subject is a child whom a doctor, a therapist or an assessor has already found to be behind or different, or who is being assessed or treated: speech therapy, physical therapy, occupational therapy, an early intervention programme, a helmet for the shape of the head, the release of a tongue tie, an autism diagnosis, a serious medical diagnosis. The parent is past the first question of whether anything is wrong, and asks what the delay means, what to do about it, and how it turned out for other families.
 
-### In one post in four about what to get, someone else shapes the choice: daycare, a dentist, family, ads
+**How many:** 141 of the 3,811 on-niche posts (4%).
 
-87 of 342 posts.
+**By the child's age** (posts mainly about this pattern, out of all on-niche posts at that age):
 
-Under 2: 63 (26%). At 2 and 3: 24 (25%).
+- 0 to 6 months: 29 of 611 posts (5%)
+- 6 to 12 months: 21 of 739 posts (3%)
+- 12 to 18 months: 26 of 577 posts (5%)
+- 18 to 24 months: 30 of 517 posts (6%)
+- 2 years: 17 of 824 posts (2%)
+- 3 years: 17 of 492 posts (3%)
 
-- "I been getting ads for Lovevery, Kiwico and some others." [sr034-0057]
+One more post is about a child whose age is not stated or lies outside these bands; there are 51 such on-niche posts in all. With it the list accounts for all 141 posts.
 
-**But:** partners do not always agree.
+**What it looks like:**
 
-### One post in twelve about what to get names something already bought: toys, teethers, cups, clothes
+- For a child under 2 years there are 107 posts. The largest part is about the body: how the baby moves, a tight neck, the shape of the head, and feeding by bottle, breast or spoon (38 posts). Next come new signs and assessment results that the parents do not know how to read (22 posts), and speech (21 posts).
+- For a child of 2 and 3 years there are 34 posts. Most are about speech and about behaviour at home and at preschool: when the child will talk like other children, why practice at home does not work, which therapy to choose. The body, which fills so many of the posts under 2 years, is rarely the subject: one post is about orthotic inserts in a child's shoes.
+- In both age groups the child is already known to a doctor or a therapist, and the parent turns to other parents with a question the professionals have not answered: has anyone been through this, and when did it get better?
+- In both age groups nearly every post names what the family has already done, at home and with professionals.
 
-28 of 342 posts.
+**In their words:**
 
-Under 2: 21 (9%). At 2 and 3: 7 (7%).
+- A child of 16 months who is not yet walking; PT is physical therapy: "My daughter is 16 months old and has been in PT since about 9-10 months old. She is pretty hypermobile so was late hitting some of those gross motor milestones like crawling, standing with support, etc. She is progressing well, but she's still not walking." [sr002-0206]
+- A child of 23 months; Early Intervention is a public programme that assesses young children with delays and gives them therapy: "My son is going to be 2 in a month and he does not have 50 words in his vocabulary. I have him in Early Intervention -we’re STILL waiting on an audiologist appointment at the end of the month- and he’s been using more words, but he’s not doing sentences and he isn’t great at mimicking words." [sr026-0063]
+- A child of 3 years: "My son is 3 years old and has a significant expressive speech delay. He has very few spoken words right now, although he vocalizes/babbles a lot and is starting to make more word approximations." [ar044-0105]
 
-- "I bought teethers early because I thought I was being prepared. Lol nope." [sr037-0031]
+**Do not read this as:** These numbers do not say how many children have a delay or are in therapy. Each post is counted under one main pattern only, so a post that is mainly about something else and also mentions a therapy is not among these 141. The share at each age rests on 17 to 30 posts, and the differences between the ages are too small to mean anything.
 
-**But:** price can stop a purchase.
+**In full:** `what-hurts-by-pattern/11-the-child-has-a-known-delay-or-is-in-therapy.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-### One post in four about what to get names a feeling, mostly being overwhelmed by the choice
+### A small and steady share of posts is mainly about another adult who judges or overrules how the parent cares for the child
 
-81 of 342 posts.
+**What "Other people interfere" covers:** posts whose main subject is another person who criticises, overrules or works against the way the parent cares for the child, or who treats the child in a way the parent objects to. The other person is a grandparent, the child's other parent, another relative, a friend, a stranger, or someone whose work is to look after children, such as a nanny, a nursery or daycare worker, or a nurse.
 
-Under 2: 58 (24%). At 2 and 3: 23 (24%).
+**How many:** 90 of the 3,811 on-niche posts (2%).
 
-- "there’s so much and I feel overwhelmed lol" [sr008-0004]
+**By the child's age** (posts mainly about this pattern, out of all on-niche posts at that age):
 
-**But:** joy is named too.
+- 0 to 6 months: 18 of 611 posts (3%)
+- 6 to 12 months: 19 of 739 posts (3%)
+- 12 to 18 months: 11 of 577 posts (2%)
+- 18 to 24 months: 13 of 517 posts (3%)
+- 2 years: 17 of 824 posts (2%)
+- 3 years: 10 of 492 posts (2%)
 
-## What do I do with the child all day?
+The remaining 2 of the 90 posts are about a child whose age is not stated or lies outside these bands; the sample has 51 such on-niche posts.
 
-### One post in twelve asks what to do with the child all day
+**What it looks like:**
 
-306 of 3,811 posts.
+- For a child under 2 years there are 63 posts. Many of them are about the care of a baby: whether to pick up a crying baby, when the baby should sleep, what and how the baby eats, and whether the television is on. A grandmother, a father-in-law, the other parent or a nanny does it differently, or says that the parent does it wrong.
+- Also under 2 years, other people pass remarks on the baby: that the baby cries too much, is behind another baby, is too thin or too heavy. The parents ask whether the remark is true and whether they are to blame.
+- For a child of 2 and 3 years there are 27 posts. The largest group is about the child's behaviour: the child cries, has a tantrum, is shy or hits, and a relative, a stranger or a daycare worker speaks badly of the child or tells the parent that the child needs more discipline.
+- At 2 and 3 years the posts are also about what the child is taught and allowed: religion, rules about running and holding hands, how much television is on, and how the child is punished.
+- In both age groups some parents ask whether they are overreacting, and some ask how to raise the matter with the other person.
 
-Under 2: 226 posts (9%). At 2 and 3: 80 (6%). Under 2 parents do not know how to fill a baby's day and fear it is not enough; at 2 and 3 the child demands play the parent cannot keep up.
+**In their words:**
 
-- "I wake up thinking I've got a plan and then somehow it’s 10:30 and I'm out of ideas" [sr020-0071]
-- "I am so tired of pretending to be Ursula or an evil step mother." [ar032-0071]
+- A baby of 8 weeks: "My point is that I didn’t expect having to defend my points and like it seems that I am kind of alone, I mean all of the people around me agree with me at the end and respect everything but I just didn’t expect it to be like “me and the baby against the world”. Is this normal??" [sr126-0135]
+- A child of 3.5 years whose grandmother remarks that he does not brush his teeth before school or wash his hands before meals: "Are we the only ones who can't get our shit together? My mother's judgement is making me feel like a failure because we don't do these things." [ar040-0030]
 
-**But:** for some the days are easy.
+**Do not read this as:** The 2% is the share of posts that have this as their main subject. It does not say how many parents have trouble with a relative or another adult: each post is counted under one main pattern only, and remarks by other people also appear in posts that are counted under other patterns. Every post gives the parent's side only; what the other adult would say is not in the evidence. The share is about the same at every age, and each age band holds only 10 to 19 posts, so the differences between the ages mean nothing.
 
-**Under 2** (226 posts)
+**In full:** `what-hurts-by-pattern/12-other-people-interfere.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
-### Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do
+### Posts that fit none of the twelve patterns are few and scattered over many small subjects
 
-133 of 226 posts.
+**What "On-niche posts that fit none of the twelve patterns" covers:** posts that are about the development of a child from birth to 48 months, but whose main subject the reader could not place under any of the twelve named patterns. In the pattern list this group is called "None of these". It is a remainder, not a subject. What the posts are about, in plain words: taking away the pacifier or stopping thumb sucking; keeping a baby safe who has just started to crawl and stand; a baby who cries or has to be held all day; what the baby will be like as a toddler; how to tell a small child about death or about an adult who is not there; the child's body and private parts; getting dressed, television and snacks; and several dozen subjects that appear in one, two or three posts each.
 
-Of the 133, 15 fear the day is not enough for development and 10 ask for a routine.
+**How many:** 149 of the 3,811 on-niche posts (4%).
 
-- "Is it possible to play with him yet or is he too young?" [sr016-0043]
-- "I’d like to follow just one account or purchase one “program” or something that would just tell me what to do!" [sr036-0107]
+**By the child's age** (posts mainly about this pattern, out of all on-niche posts at that age):
 
-**But:** ordinary things can do. "I give him the salad spinner on the kitchen floor." [sr008-0164]
+- 0 to 6 months: 40 of 611 posts (7%)
+- 6 to 12 months: 20 of 739 posts (3%)
+- 12 to 18 months: 12 of 577 posts (2%)
+- 18 to 24 months: 20 of 517 posts (4%)
+- 2 years: 30 of 824 posts (4%)
+- 3 years: 24 of 492 posts (5%)
 
-### Under 2, parents want outings and occasions that work with a baby: the first trips out, a first birthday, a holiday
+The remaining 3 of the 149 posts are about a child whose age is not stated or lies outside these bands; among all on-niche posts there are 51 such posts.
 
-58 of 226 posts.
+**What it looks like:**
 
-- "When did you first start taking baby out and about and how did you even know how??" [sr124-0069]
-- "Give her a day she’ll enjoy and have fun." [sr087-0087]
+- For a child under 2 years, most of these posts are about the baby's body and daily care: whether and how to end the pacifier or thumb sucking, falls and head bumps once the baby crawls and pulls up, crying that nothing stops, a baby who cannot be put down, and plain curiosity about what this baby will be like later.
+- For a child of 2 and 3 years, the pacifier and the thumb are still there, and beside them the parent now needs words: how to explain a death, an absent father or a cancelled visit, how to talk about private parts and consent, how to make "later" mean something.
+- The share is highest in the first 6 months of life. Those posts are about soothing a crying newborn, a baby who has to be held, early thumb sucking, and questions asked out of curiosity.
+- Most subjects are small. The 149 posts fall into 46 separate subjects, and 14 of those subjects are a single post.
 
-**But:** the energy for it can run out.
+**Subjects that return at both ages** (posts in each age group; whether any of them should become a pattern of its own is for the owner to decide):
 
-### Under 2, parents need the child occupied so they can work, wash or rest, and some say the days bore them
+- Ending the pacifier, thumb sucking or another comfort habit. This is the only subject here that is large at both ages.
+  - Under 2 years: 13 of 93 posts (14%)
+  - 2 and 3 years: 10 of 56 posts (18%)
+- A parent who leaves or is away, and what to tell the child about an adult who is not there. At 2 and 3 years these are two subjects of 3 posts each: goodbyes that end in tears, and words for an adult who is absent or unavailable.
+  - Under 2 years: 3 of 93 posts (3%)
+  - 2 and 3 years: 6 of 56 posts (11%)
+- The child's body, nudity and private parts.
+  - Under 2 years: 3 of 93 posts (3%)
+  - 2 and 3 years: 3 of 56 posts (5%)
+- What the child will and will not eat, and limits on treats and snacks. The readers did not place these posts under the named pattern "Learning to eat and drink as a skill".
+  - Under 2 years: 5 of 93 posts (5%)
+  - 2 and 3 years: 2 of 56 posts (4%)
+- Three more subjects are of some size, each at one age only.
+  - Under 2 years, keeping a newly mobile baby from getting hurt: 11 of 93 posts (12%)
+  - Under 2 years, a baby who cries or has to be held all day: 14 of 93 posts (15%)
+  - 2 and 3 years, how to explain death: 6 of 56 posts (11%)
+- Safety is also a subject for children of 2 and 3 years, in 5 of the 56 posts. There it means consent, secrets and standing up for oneself, which is a different thing from the falls of a baby, so the two are not one subject.
 
-35 of 226 posts.
+**In their words:**
 
-- "Kids. are. BORING." [sr004-0150]
-- "But I really need to work and lately he isn't napping long enough for me to complete my tasks at work." [sr028-0047]
+- A child of 14 months: "My daughter is 14 months old and is obsessed with her paci, but I know that time will need to come to an end soon. We have taken it away during the day and recently away in the car, but she still relies on it for naps and bed." [sr126-0016]
+- A child of 2.5 years whose family dog has died: "How do i approach this with her? I don’t want to lie, but I also don’t want to say the wrong thing." [ar020-0043]
 
-**But:** some manage it around naps.
+**Do not read this as:** The 149 posts are not a thirteenth subject of their own. They are what was left over after the twelve named patterns, and they have little in common with each other. The counts of the subjects that return at both ages are small numbers of posts tagged by one reader. They show that a subject is there, and they do not show how common it is.
 
-**At 2 and 3** (80 posts)
-
-### At 2 and 3, familiar play no longer fills the day, and parents ask for fresh activities, shows and ways to teach
-
-33 of 80 posts.
-
-One of the 33 is a creator promoting a free activity app, and one is written as fiction.
-
-- "Should I be doing more activities? More structured activities?" [ar065-0118]
-- "It's 92 degrees, so our playing outside window is closed." [ar030-0029]
-
-**But:** old play can still absorb the child.
-
-### At 2 and 3, the child wants the parent in every game, and parents want an hour to themselves
-
-24 of 80 posts.
-
-- "I want an hour or so of just silence to myself." [ar020-0088]
-- "But playing with my toddler often really bores me." [ar007-0077]
-
-**But:** the same parents say they love being with the child.
-
-### At 2 and 3, parents look for outings, rituals and shared activities the child can manage
-
-23 of 80 posts.
-
-- "There are NO parks within an hour of us that have a fenced playground." [ar019-0094]
-- "Getting in the pool automatically creates phone-free one on one time." [ar060-0083]
-
-**But:** a feared outing can go well. "She LOVED it." [ar084-0005]
-
-### Most who ask what to do all day already try many kinds of play and routine
-
-252 of 306 posts.
-
-Under 2: 183 (81%). At 2 and 3: 69 (86%).
-
-- "We have been offering quiet time instead." [ar031-0061]
-
-**But:** it does not make the child play alone.
-
-### Four in ten who ask what to do all day mention other people: help, or being told to enjoy it
-
-122 of 306 posts.
-
-Under 2: 93 (41%). At 2 and 3: 29 (36%).
-
-- "I hear “you’ll wish for it back, just enjoy,” or “oh my goodness I just don’t have time to be bored” (and that’s from a house of just ONE kid and a SAHM)." [sr004-0154]
-
-**But:** some get real help.
-
-### Few who ask what to do all day mention paying, and those mostly for toys the child then ignores
-
-14 of 306 posts.
-
-Under 2: 12 (5%). At 2 and 3: 2 (2%).
-
-- "I keep buying more and more toys with the hopes of him finally liking one enough to play with it for more than 5 mins." [sr019-0051]
-
-**But:** nothing found against it.
-
-### Half who ask what to do all day name guilt, boredom or exhaustion
-
-160 of 306 posts.
-
-Under 2: 117 (52%). At 2 and 3: 43 (54%).
-
-- "I feel like I'm not stimulating his mind enough and that it could be bad for his development." [sr019-0049]
-
-**But:** the tag also counts joy.
-
-## Classes, groups, other children, daycare as a place to grow
-
-### One post in sixteen is about daycare, preschool, classes or other children as a place to grow
-
-238 of 3,811 posts.
-
-Under 2: 98 posts (4%). At 2 and 3: 140 (10%); the share more than doubles. Under 2 it is a baby settling into daycare; at 2 and 3 it is choosing a preschool, judging the care, and friends.
-
-- "It breaks my heart to see him standing there "unseen" and distressed while the day goes on around him." [sr009-0099]
-- "Is it really meant to be this joyless?" [ar034-0118]
-
-**But:** some children thrive there. "She loves it!" [sr053-0057]
-
-**Under 2** (98 posts)
-
-### Under 2, parents want the crying at daycare to ease, ask how to prepare the separation, and doubt the child is comforted there
-
-47 of 98 posts.
-
-- "Basically just wondering if it’s his temperament or if he just needs more time." [sr020-0154]
-- "She often refuses to eat and doesn't play or participate." [sr072-0119]
-
-**But:** some settle within minutes.
-
-### Under 2, parents want the child safe among other children, and ask how much contact with other babies is enough
-
-26 of 98 posts.
-
-- "Is there anything I can do to help him learn how to stand up for himself?" [sr033-0074]
-- "How often should I be making sure he’s around other one year olds?" [sr104-0067]
-
-**But:** the worry stays even when the child gets out every day.
-
-### Under 2, parents question baby classes and baby swimming: too much demanded, unclear purpose, or whether to wait
-
-25 of 98 posts.
-
-- "I guess I was expecting more water safety." [sr011-0141]
-- "My baby's swimming instructor wants him to do a flip" [sr045-0001]
-
-**But:** some go only for the child's fun.
-
-**At 2 and 3** (140 posts)
-
-### At 2 and 3, parents choose a preschool, ask how much of it the child needs, prepare the start, and judge the care, some of it as neglect
-
-83 of 140 posts.
-
-- "I've heard it said here that pre-k/daycare is beneficial starting at 3 but is there any research on how much is beneficial?" [ar082-0030]
-- "Ignoring toddler who can't take care of themselves is bad enough, but not giving them water in the summer heat is flat out neglect." [ar004-0107]
-
-**But:** the child may love it.
-
-### At 2 and 3, parents want the child safe from rough children, and work at friendships, sharing and being left out
-
-37 of 140 posts.
-
-- "The boy said it was his playground and he could punch anyone in the face." [ar046-0020]
-- "I’m also worried that he considers someone who is mean to him “a friend”…" [ar080-0056]
-
-**But:** full-time daycare can cover the need for other children.
-
-### At 2 and 3, parents ask whether to keep up lessons the child fears, and what a child this age can learn in them
-
-20 of 140 posts.
-
-Most of these posts are about swimming.
-
-- "I just worry if that will create a child that won’t finish anything they started." [ar049-0025]
-- "What can you expect a 3 year old to learn at this age?" [ar074-0055]
-
-**But:** fear of the lesson is not fear of water.
-
-### Nine in ten who write about daycare, classes or other children have tried something: a gradual start, practice at home
-
-216 of 238 posts.
-
-Under 2: 87 (89%). At 2 and 3: 129 (92%).
-
-- "We've been practicing opening and using the lunchbox he'll take and opening/closing his water bottle." [ar050-0027]
-
-**But:** some of it works.
-
-### In three of four posts about daycare, classes or other children, staff, relatives or other parents press or reassure
-
-181 of 238 posts.
-
-Under 2: 71 (72%). At 2 and 3: 110 (79%).
-
-- "Everyone at the pool told us this is totally normal and they’ll stop crying after 4-6 weeks." [ar077-0016]
-
-**But:** some of it reassures.
-
-### Paying for care, lessons or classes is named more at 2 and 3 than under 2
-
-17 of 238 posts.
-
-Under 2: 3 (3%). At 2 and 3: 14 (10%).
-
-- "We already paid for the costume ($120) and monthly tuition is $180." [ar015-0016]
-
-**But:** cost made one family move day homes.
-
-### Seven in ten who write about daycare, classes or other children name guilt, distress or anger
-
-167 of 238 posts.
-
-Under 2: 68 (69%). At 2 and 3: 99 (71%).
-
-- "The thought of her anguish makes me want to puke." [sr017-0048]
-- "We did what we had to, but boy, I feel like shit." [ar058-0062]
-
-**But:** gratitude is named too.
-
-## Potty readiness and learning
-
-### One post in eighteen is about the potty, and nearly all of them are about a child of 2 or 3
-
-217 of 3,811 posts.
-
-Under 2: 38 posts (2%). At 2 and 3: 179 (13%). Under 2 the question is whether to start; at 2 and 3 training is under way and stuck.
-
-- "Potty training is something I feel the least prepared for!" [sr058-0030]
-- "But it’s getting discouraging that it’s been so long and so many attempts with literally no progress at all!" [ar028-0157]
-
-**But:** a first try can go well.
-
-**Under 2** (38 posts)
-
-### Under 2, parents ask whether the child is ready and when to start: early signs, gentle practice, a new baby on the way
-
-21 of 38 posts.
-
-- "So should I wait until he’s closer to like 22 months and adjusted to having his sister around?" [sr019-0113]
-- "I have no idea when my 20 month old is peeing - I haven't been able to pick up on any signs." [sr012-0150]
-
-**But:** some set no deadline. "If she's potty trained in 2 weeks great, if it takes 2 years, also great." [sr058-0067]
-
-### Under 2, parents who have started meet late cues, accidents and refusal to sit, and ask whether to go on
-
-12 of 38 posts.
-
-- "He is giving me the cue right after he pees." [sr048-0030]
-- "Do I persevere? Do I take a break?" [sr007-0080]
-
-**But:** for some only one part is missing.
-
-### Under 2, daycare rules and outings get in the way of the potty routine
-
-5 of 38 posts.
-
-- "However, her daycare classroom does not take kids to the potty." [sr025-0160]
-- "A bathroom will not be quickly accessible to us at all times." [sr009-0034]
-
-**But:** one daycare follows whatever the parents do at home.
-
-**At 2 and 3** (179 posts)
-
-### At 2 and 3, training is stuck: the child refuses, holds it in, loses the progress made, and poop is a problem of its own
-
-98 of 179 posts.
-
-Poop alone is 31 of the 98.
-
-- "Is it normal to go backwards like this even if there are ZERO routine or life changes?" [ar018-0177]
-- "My Son (3y.o) has held his poo in for 6 days as he didn't want to go in the potty." [ar019-0115]
-
-**But:** a break of three months did it for one child.
-
-### At 2 and 3, the potty has to work for other people too: at daycare, by a preschool deadline, on outings, in public toilets
-
-43 of 179 posts.
-
-- "The school requires kids to be “fully potty trained” and we got an email today saying if things don’t improve she might get kicked out." [ar007-0113]
-- "He doesn’t get upset whenever they take him to the potty like he does at home." [ar026-0047]
-
-**But:** some schools help.
-
-### At 2 and 3, smaller forms about the potty: where to start, dry nights, the parent's own anger, how much to help
-
-38 of 179 posts.
-
-Counted here: where to start, around pregnancy, work or travel (15); dry nights (7); fear that their own anger or delay did harm (6); how much wiping and help to give (4); a child with little speech or with autism (4); a satire; a preschool worker's criticism of parents (2).
-
-- "I honestly don't even know where to start with potty training." [ar077-0001]
-
-**But:** starting can be easy.
-
-### Nearly everyone writing about the potty has tried methods: naked days, a schedule, rewards, a break
-
-203 of 217 posts.
-
-Under 2: 32 (84%). At 2 and 3: 171 (96%). Under 2 more are still deciding whether to start.
-
-- "She wants the items but won’t go potty." [ar079-0047]
-
-**But:** a change of method sometimes works.
-
-### Half who write about the potty are told by others when to start, and the others do not agree
-
-109 of 217 posts.
-
-Under 2: 17 (45%). At 2 and 3: 92 (51%).
-
-- "It hasn't even been a month since his second birthday, and daycare insists he's ready to potty train." [ar035-0116]
-**But:** another daycare says wait until the child shows signs.
-
-### One potty post in twelve names a purchase: a potty or seat, training underwear, pull-ups, rewards
-
-18 of 217 posts.
-
-Under 2: 3 (8%). At 2 and 3: 15 (8%).
-
-- "I am sick of changing poopy diapers. I am sick of spending tons of money on these things." [ar071-0011]
-
-**But:** one of the 15 posts at 2 and 3 is a satire with invented spending.
-
-### Parents writing about the potty name frustration, pressure and guilt, more at 2 and 3 than under 2
-
-117 of 217 posts.
-
-Under 2: 17 (45%). At 2 and 3: 100 (56%).
-
-- "He's wet his pants four times this morning so I feel trapped in the house fighting with him to use the potty." [ar032-0038]
-
-**But:** hope is named too.
-
-## Am I harming the child's development by what I do?
-
-### One post in eighteen asks whether the parent's own choices are harming the child's development
-
-214 of 3,811 posts.
-
-Under 2: 176 posts (7%). At 2 and 3: 38 (3%). Under 2 the fear is of not doing enough for a baby, and of damage from crying; at 2 and 3 it is screens, angry words and spoiling.
-
-- "Have I messed it up for him? I feel like I failed him." [sr126-0085]
-- "I don’t want to mess it up." [ar011-0044]
-
-**But:** one answers the fear herself. "The truth is that we don't control our children's development, we support it." [sr041-0054]
-
-**Under 2** (176 posts)
-
-### Under 2, parents fear lasting harm from what they did: crying left unanswered, anger, time apart, too much comforting, a seat, a feeding choice
-
-76 of 176 posts.
-
-- "Is his nervous system going to remember me not being there for him when he cries?" [sr118-0011]
-- "I just beat him on his bum pretty hard and I shook him for a few seconds." [sr094-0002]
-
-**But:** some settle it for themselves. "You’re right, you can’t love a baby too much." [sr018-0164]
-
-### Under 2, parents fear they are not doing enough: too little enrichment, tummy time, talking, outings or attention
-
-69 of 176 posts.
-
-- "I feel like I’m not providing him developmental enrichment, but I also feel lost in what that looks like." [sr060-0007]
-- "Is it bad developmentally to let him solo play for this long?" [sr093-0060]
-
-**But:** the child is often doing well.
-
-### Under 2, parents weigh the harm of screens against the break and the learning they give
-
-31 of 176 posts.
-
-- "I know the NHS says no screen time before two but how is that actually viable for modern mothers?" [sr094-0039]
-- "But is there anything specifically showing beyond that just seeing a screen will negatively impact her?" [sr022-0050]
-
-**But:** changing what is watched helped one family.
-
-**At 2 and 3** (38 posts)
-
-### At 2 and 3, parents fear their anger, an absence, daycare or a hard event has hurt the child, and want to repair it
-
-14 of 38 posts.
-
-- "Do you think this is damaging for them to use fear as a motivator to do stuffs ?" [ar061-0127]
-- "What can i do to cause the least amount of trauma if any from being away for 2 months?" [ar083-0103]
-
-**But:** repair is reported: an apology and a hug accepted.
-
-### At 2 and 3, parents fear teaching the wrong thing: too little or too early, a spoiled child or a pushover, praise that backfires
-
-13 of 38 posts.
-
-- "I feel so guilty. I don’t want him to get behind." [ar034-0013]
-- "I care so much and want to find the balance between prioritizing connection and not letting them become entitled spoiled monsters." [ar011-0044]
-
-**But:** some suspect they worry for nothing.
-
-### At 2 and 3, parents use screens to get through the day and ask how much is too much
-
-11 of 38 posts.
-
-One of the 11 only passes on a research summary.
-
-- "She won't really play alone and she's such a whiny child, so without the tv, I can't get anything done without her hanging off me and me getting overstimulated." [ar031-0032]
-
-**But:** harm is not reported.
-
-### Nearly all who fear doing harm are already trying: reading, activities, changed routines, apologies
-
-200 of 214 posts.
-
-Under 2: 166 (94%). At 2 and 3: 34 (89%).
-
-- "I apologized profusely." [ar076-0136]
-
-**But:** trying is not succeeding.
-
-### Most who fear doing harm have been warned or criticised by a partner, relatives, doctors or what they read
-
-137 of 214 posts.
-
-Under 2: 116 (66%). At 2 and 3: 21 (55%). Fewer posts at 2 and 3 mention others; in one the harm comes from a husband's violence.
-
-- "I had been physicly abused while pregnant by my husband and also slapped atlwast 3 more occasions by him after birth to a point the pain in head was everyday." [ar065-0028]
-
-**But:** some are helped by family.
-
-### Few who fear doing harm mention paying: sensory materials, carriers, an app, streaming, a doula
-
-12 of 214 posts.
-
-Under 2: 8 (5%). At 2 and 3: 4 (11%).
-
-- "I’ve bought loads of cool sensory stuff and I sort of do my own sensory classes at home with him." [sr027-0242]
-
-**But:** a purchase can make it worse. "We elongated WW, shortened WW, said fuck you to WW, said unfuck you to WW, bought the Huckleberry app, only got depression and anxiety from it." [sr073-0041]
-
-### More than eight in ten who fear doing harm name guilt, fear or exhaustion
-
-180 of 214 posts.
-
-Under 2: 149 (85%). At 2 and 3: 31 (82%).
-
-- "So much sadness and guilt." [ar065-0031]
-
-**But:** the guilt is not always sure.
-
-## Delight or pride in what the child now does
-
-### One post in eighteen is written out of delight or pride in what the child now does
-
-208 of 3,811 posts.
-
-Under 2: 127 posts (5%). At 2 and 3: 81 (6%). Under 2 the delight is in firsts: a smile, a tooth, a word, a step; at 2 and 3 it is in what the child says and thinks up.
-
-- "Every milestone feels like gaining something and losing something at the same time." [sr094-0087]
-- "She looked at me and said, “And I’m still learning how to be me.”" [ar066-0140]
-
-**But:** delight sits beside strain.
-
-**Under 2** (127 posts)
-
-### Under 2, parents celebrate firsts and new skills: a smile, a tooth, standing, a first word, a skill they feared would never come
-
-51 of 127 posts.
-
-- "Not mama or dada, but “egg” 😂." [sr089-0010]
-- "It took a while but we finally have our first tooth poking out!!!" [sr082-0004]
-
-**But:** a new skill is new work for the parent.
-
-### Under 2, parents feel loved when the child seeks them out, enjoy the child more as it answers back, and grieve the baby that is passing
-
-45 of 127 posts.
-
-- "It feels amazing after the whole newborn phase where it was really hard to bond with him." [sr107-0060]
-- "I want him to grow up but I wish I could keep every version of him forever." [sr124-0098]
-
-**But:** some fear what comes next.
-
-### Under 2, parents laugh at the child's noises, mischief, favourites and will
-
-31 of 127 posts.
-
-- "Her comedic timing with the sighs is on point." [sr037-0075]
-- "I think mine came this morning when I had to tell my 17mo, “Please do not try to lick to dog’s butt.”" [sr070-0107]
-
-**But:** the comedy can frighten.
-
-**At 2 and 3** (81 posts)
-
-### At 2 and 3, parents delight in what the child says: explanations of the world, imaginary worlds, talking back, phrases copied from adults
-
-40 of 81 posts.
-
-- "When I told him "No, I did not eat a baby," he asked how did the baby go into my stomach!" [ar023-0064]
-- "Five minutes later he dropped a spoon and whispered "sorry spoon" like it had feelings and a mortgage." [ar045-0058]
-
-**But:** it can unsettle. "Very unclear where he learned about crucifixion." [ar055-0125]
-
-### At 2 and 3, parents are proud of the child's character: choosing them, comforting others, kindness, speaking up, calming down
-
-25 of 81 posts.
-
-- "There is something special in being picked by your own tiny little human to be the one who can help her." [ar012-0161]
-- "His empathy and worry for his baby sister just makes me so proud of him, of his mum, and fuck it, of me." [ar049-0080]
-
-**But:** comfort does not always land.
-
-### At 2 and 3, parents celebrate the child doing things alone, laugh at the mess, and feel sad that the baby is gone
-
-16 of 81 posts.
-
-Two of the 16 posts are about babies.
-
-- "My 3 year old heard the washing machine finish and I found him turning the laundry over into the dryer." [ar070-0098]
-- "Kid hit me with Dad today and it hit me hard." [ar075-0066]
-
-**But:** independence is patchy.
-
-### Behind much of the delight is something the parent did: teaching, practice, therapy
-
-146 of 208 posts.
-
-Under 2: 84 (66%). At 2 and 3: 62 (77%). At 2 and 3 more posts name it.
-
-- "He’s been in speech therapy for 9 months now and has made amazing progress." [ar033-0046]
-
-**But:** it can backfire.
-
-### In four of ten posts of delight other people appear: praising, helping, or dismissing
-
-83 of 208 posts.
-
-Under 2: 51 (40%). At 2 and 3: 32 (40%).
-
-- "We were told, your daughter may not ever crawl, walk, talk." [sr132-0084]
-
-**But:** nothing found against it.
-
-### Almost no post of delight mentions a purchase: clothes, Play-Doh, a costume, tracing books
-
-5 of 208 posts.
-
-Under 2: 3 (2%). At 2 and 3: 2 (2%).
-
-- "We started buying the learning books so he loves to trace. That is really what got him going." [ar061-0025]
-
-**But:** a costume bought with grandma is now hated.
-
-### Posts of delight name pride, love and relief, with grief at growing up beside them
-
-167 of 208 posts.
-
-Under 2: 107 (84%). At 2 and 3: 60 (74%). Under 2 more posts name a feeling.
-
-- "I feel like I just won the Super Bowl." [sr075-0116]
-
-**But:** not every feeling in them is happy.
-
-## Learning to eat and drink as a skill
-
-### One post in twenty-two is about the child learning to eat and drink, and it is a subject of the first two years
-
-172 of 3,811 posts.
-
-Under 2: 154 posts (6%). At 2 and 3: 18 (1%); of those 18, 13 are about a 2-year-old, none about a 3-year-old and 5 about babies. Under 2 it is solids, cups and the bottle a baby refuses; at 2 it is the bottle a child will not give up.
-
-- "How can my baby practice if the food doesn't go in his mouth?!" [sr048-0048]
-- "My almost three year old daughter refuses to give up her Dr. Browns bottle." [ar027-0144]
-
-**But:** it can come within weeks.
-
-**Under 2** (154 posts)
-
-### Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed
-
-97 of 154 posts.
-
-- "Any time I try mashed fruits or anything with the tiniest bit of texture, he gags and pukes." [sr058-0009]
-- "I am so damn scared my baby will choke just like my first." [sr041-0080]
-
-**But:** progress comes, a few bites at a time.
-
-### Under 2, parents need a cup the child can work, and a way off the bottle that keeps the comfort
-
-32 of 154 posts.
-
-- "He simply will not lift the cup up to make the water/milk flow forward." [sr076-0035]
-- "She absolutely refuses milk unless it's in her old baby bottle." [sr083-0014]
-
-**But:** with an adult holding the cup it works.
-
-### Under 2, parents of young babies need help with latch and sucking, and need the baby to take milk from someone else
-
-25 of 154 posts.
-
-- "I haven’t had a moment away in months now and I really need that to change." [sr003-0202]
-- "I wish I never got this tongue tie release." [sr060-0019]
-
-**But:** tricks work, for a moment.
-
-**At 2 and 3** (18 posts)
-
-### At 2, the child can drink from a cup but will not give up the bottle, and parents ask whether to stop it at once
-
-8 of 18 posts.
-
-- "Should I just cold turkey cut him off bottles?" [ar061-0033]
-- "He took one sip and made a completely disgusted face." [ar006-0129]
-
-**But:** one notes that where she lives, in Mexico, children commonly keep a night bottle.
-
-### At 2, parents still feed a child who can feed himself, or fear he will choke on what he stuffs in
-
-5 of 18 posts.
-
-- "He’s totally capable of feeding himself, but I don’t know how to break the cycle." [ar031-0045]
-- "Thankfully, he has not choked yet, but I’m so terrified he will." [ar032-0027]
-
-**But:** he feeds himself what he likes.
-
-### Five feeding posts found in the second reading are about babies of 2 to 4 months: bottle refusal, latch, pumping
-
-5 of 18 posts.
-
-The first reading had marked them off the niche.
-
-- "Breastfeeding is slowly destroying me and I can't keep doing it but I feel like I have no choice with the bottle refusal." [ar030-0111]
-
-**But:** nothing found against it.
-
-### Nearly every parent writing about eating and drinking keeps trying new cups, bottles and ways
-
-167 of 172 posts.
-
-Under 2: 149 (97%). At 2 and 3: 18 (100%).
-
-- "Some of the tricks have work, I won't lie, but only momentarily." [sr094-0015]
-
-**But:** a change of equipment sometimes helps.
-
-### Half the parents of under-2s writing about eating are given advice and deadlines, and the advice conflicts
-
-84 of 172 posts.
-
-Under 2: 79 (51%). At 2 and 3: 5 (28%). At 2 and 3 fewer posts mention others.
-
-- "We recently went to the pediatrician, and she said “He is almost 9 months old he should be eating 3 meals a day by now”." [sr113-0167]
-
-**But:** some advice calms.
-
-### One post in eleven about eating and drinking names a purchase: bottles, cups, baby food, a feeding therapist
-
-16 of 172 posts.
-
-Under 2: 15 (10%). At 2 and 3: 1 (6%).
-
-- "I've bought easily over 50 different types of cups, even smaller versions of my water bottle but he just. wants. the. freaking. bottle." [ar051-0062]
-
-**But:** the one account of a private feeding therapist is marked AI-assisted by its reader.
-
-### Six in ten writing about eating and drinking name fear, guilt or exhaustion
-
-104 of 172 posts.
-
-Under 2: 92 (60%). At 2 and 3: 12 (67%).
-
-- "I left feeling really guilty and discouraged because I AM trying." [sr113-0167]
-
-**But:** some are not too worried while the child gains weight.
-
-## The child prefers someone else
-
-### One post in twenty-three is about the child preferring one adult over another
-
-169 of 3,811 posts.
-
-Under 2: 129 posts (5%). At 2 and 3: 40 (3%). Under 2 the baby shows it by who can stop the crying; at 2 and 3 the child says it in words.
-
-- "But I am literally STARVED for my baby to show me the tiniest crumb of affection." [sr046-0061]
-- "He’s constantly asking his Mum to do stuff and he tells me to “go away, I don’t want you only Mummy”." [ar038-0161]
-
-**But:** it can pass.
-
-**Under 2** (129 posts)
-
-### Under 2, the parent who is not preferred feels rejected, unable to soothe their own baby, and fears the bond was damaged
-
-63 of 129 posts.
-
-- "He probably thinks I'm just the bitch that lives with him." [sr032-0057]
-- "It makes me seethe seeing my baby being held by others and being calmed, yet not being calmed in my arms." [sr016-0128]
-
-**But:** alone with the parent the child is often affectionate.
-
-### Under 2, the preferred parent cannot get a break, share the nights or leave the house
-
-39 of 129 posts.
-
-- "I used to be his center now I am not." [sr003-0110]
-- "Middle of the night, apparently dad is a wild animal coming to hurt him." [sr089-0052]
-
-**But:** it comes and goes.
-
-### Under 2, parents look for ways to help the child accept the other parent, a grandparent or a nanny
-
-27 of 129 posts.
-
-- "Does anyone know any resources to help teach dad to be a little more nurturing?" [sr016-0142]
-- "Anyone have any suggestions on how to get him to let me comfort him, even if it’s once every 5 times?" [sr013-0087]
-
-**But:** one thinks it is self-doubt more than preference.
-
-**At 2 and 3** (40 posts)
-
-### At 2 and 3, the parent who is not preferred hears it said aloud, and explains it by who sets the limits, a pregnancy, work or illness
-
-24 of 40 posts.
-
-- "It would be one thing if she preferred just her dad, but she prefers EVERYONE over me." [ar015-0026]
-- "Sometime she's bad cop, I'm usually good cop or at least indifferent cop, I believe most of it stems from that." [ar032-0088]
-
-**But:** it can improve over months.
-
-### At 2 and 3, the preferred parent cannot hand over bedtime or go away, and some are pregnant again
-
-10 of 40 posts.
-
-- "Now she refuses to let my husband do bedtime and when I do bedtime will not let me leave." [ar045-0027]
-- "I’m already exhausted by this and can’t imagine doing it with a newborn." [ar009-0107]
-
-**But:** some separations, such as sleepovers at grandma's, go well.
-
-### At 2 and 3, the child's preference becomes a matter between the adults: a partner to reassure or convince, grandparents who are strangers
-
-6 of 40 posts.
-
-- "I also just want my husband to trust that I can handle it." [ar013-0014]
-- "I feel bad for him because he does a lot for them but then they ask for me at bedtime or for snuggles etc." [ar073-0044]
-
-**But:** the other parent's care is often accepted at other times of day.
-
-### Nine in ten whose child prefers someone else have tried to change it
-
-153 of 169 posts.
-
-Under 2: 116 (90%). At 2 and 3: 37 (92%).
-
-- "We’ve tried a lot to help — having him do bedtime routines, diaper changes, baths, even wrapping her in one of my shirts." [sr017-0013]
-
-**But:** relief may last only a few days.
-
-### Other adults are in nearly every post about a child's preference: helping, gloating, explaining
-
-155 of 169 posts.
-
-Under 2: 124 (96%). At 2 and 3: 31 (78%). At 2 and 3 fewer posts mention another adult.
-
-- "I could also handle it if he wasn’t a fucking dick and gloated about it…" [sr038-0115]
-
-**But:** some help.
-
-### The few purchases named where a child prefers someone else are not bought to solve it: a nanny, a trip, purses
-
-8 of 169 posts.
-
-Under 2: 5 (4%). At 2 and 3: 3 (8%).
-
-- "so now i guess i’m just gonna doomscroll Depop and buy my 5th secondhand Coach purse this week bc I deserve dopamine too goddamnit!!!n!!" [sr059-0005]
-
-**But:** nothing found against it.
-
-### Nearly nine in ten whose child prefers someone else name rejection, jealousy, shame or exhaustion
-
-148 of 169 posts.
-
-Under 2: 112 (87%). At 2 and 3: 36 (90%).
-
-- "If I died tomorrow he would be none the wiser." [sr032-0059]
-
-**But:** a success brings pride.
-
-## The child has a known delay or is in therapy
-
-### One post in twenty-seven is by a parent whose child has a known delay or condition, or is already in therapy
-
-141 of 3,811 posts.
-
-Under 2: 107 posts (4%). At 2 and 3: 34 (3%). Under 2 the body counts as much as speech: head shape, a tight neck, late movement, feeding; at 2 and 3 it is mostly speech, and living with therapy.
-
-- "I love my little boy so damn much but it wrecks me because I don’t know how to make this better." [sr026-0063]
-- "I’m trying to make sure I’m supporting him without turning his entire childhood into therapy." [ar044-0113]
-
-**But:** some report a turn, as after ear tubes.
-
-**Under 2** (107 posts)
-
-### Under 2, the known problem is often of the body: late movement, a tight neck, a helmet, feeding that does not work, serious medical news
-
-47 of 107 posts.
-
-- "All memories I make with him at this age will include the helmet." [sr049-0012]
-- "She is in physical therapy but it hasn’t helped." [sr070-0089]
-
-**But:** progress is uneven, not absent.
-
-### Under 2, parents wait for speech to catch up, notice more missing skills, ask whether it is autism, and doubt what assessment and therapy show
-
-43 of 107 posts.
-
-- "But no words. Not even mama or dada." [sr018-0020]
-- "Is arm flapping always an autism sign?" [sr006-0031]
-
-**But:** words can come within months.
-
-### Under 2, parents of a child with a delay blame themselves, are hurt by comparisons, struggle to get therapy, and want the child included
-
-17 of 107 posts.
-
-- "I am wracked with guilt that I didn’t talk to her “right” or “enough”." [sr074-0088]
-- "I just want to make sure he has friends in this life." [sr076-0059]
-
-**But:** the child may join in after all.
-
-**At 2 and 3** (34 posts)
-
-### At 2 and 3, parents of a late talker ask when speech will catch up, and feel they are failing when practice at home does not work
-
-13 of 34 posts.
-
-- "My husband and I dropped the ball, horribly, when it comes to talking to our daughter (almost 3)." [ar071-0055]
-- "We do flash cards, books, it still doesn’t seem like he progresses." [ar029-0003]
-
-**But:** progress is reported, such as first two-word sentences.
-
-### At 2 and 3, daily life and preschool with a child in therapy wear parents down: refusal, aggression, hard changes of routine
-
-11 of 34 posts.
-
-- "And it makes spending 1:1 time with him a chore, something we should look forward to but often can’t." [ar053-0060]
-- "I fear we will be asked to leave his program soon." [ar013-0105]
-
-**But:** good days come.
-
-### At 2 and 3, parents ask which therapy to choose, what happens in it, and whether a new behaviour needs another assessment
-
-10 of 34 posts.
-
-- "What does speech therapy actually consist of?" [ar018-0048]
-- "What should I be looking for in a provider, and how long did it take you to actually get an appointment?" [ar048-0014]
-
-**But:** elsewhere, as at daycare, the child may do well.
-
-### All but three parents of a child with a known delay already practise at home or use professional treatment
-
-138 of 141 posts.
-
-Under 2: 105 (98%). At 2 and 3: 33 (97%).
-
-- "Tongue/lip tie release, amino acid formula, reflux meds, GI doctor, weekly OT and chiropractor, craniosacral therapy…" [sr055-0127]
-
-**But:** treatment is sometimes dropped.
-
-### Professionals disagree with each other and with what parents of a child with a delay see at home
-
-109 of 141 posts.
-
-Under 2: 84 (79%). At 2 and 3: 25 (74%).
-
-- "One of his therapists told me I shouldn’t practice fine motor skills with him anymore because he needs to qualify for services." [ar035-0140]
-
-**But:** some feel well cared for.
-
-### A few parents of a child with a delay name what they pay: therapy by the session, a helmet, osteopathy, materials
-
-9 of 141 posts.
-
-Under 2: 6 (6%). At 2 and 3: 3 (9%).
-
-- "We’re willing to do it and pay for it if it’s necessary (insurance won’t cover it) but it’s hard to make the best decision when you know they just want money from you." [sr078-0090]
-
-**But:** one family stopped occupational therapy at $50 a session; another says paying for private speech therapy helped.
-
-### Three in four parents of a child with a delay name fear, grief, guilt or exhaustion
-
-107 of 141 posts.
-
-Under 2: 80 (75%). At 2 and 3: 27 (79%).
-
-- "I’m terrified it’s in my genetics and I never should have had a baby." [sr062-0054]
-
-**But:** hope is named, and feared.
-
-## Other people interfere
-
-### One post in forty-two is mainly about other people interfering in how the child is raised
-
-90 of 3,811 posts.
-
-Under 2: 63 posts (3%). At 2 and 3: 27 (2%). Under 2 others overrule how a baby is soothed, fed and put to sleep; at 2 and 3 they shame the child's behaviour and dispute discipline and what the family teaches.
-
-- "I carry him wrong. Change him wrong. Feed him wrong." [sr089-0046]
-- "My sister then accused me of letting her “get her way” and eventually called my daughter a “fucking cry baby” while she was standing right there." [ar001-0134]
-
-**But:** the same relative is often called kind and helpful.
-
-**Under 2** (63 posts)
-
-### Under 2, relatives and partners override the parent's rules: tired cues, screens, feeding and safety, rough handling, forced kisses, who is "mum"
-
-26 of 63 posts.
-
-- "She said I’m wrong and continued to let my baby chew on it." [sr125-0089]
-- "My mil keeps referring to herself as mum to him and it stresses me out." [sr049-0142]
-
-**But:** some relatives stop when told.
-
-### Under 2, others blame the parent or label the baby: the crying is her fault, comforting spoils, the baby is "behind"
-
-26 of 63 posts.
-
-- "My friend had her baby 6 weeks after I did, and today she made a comment that my son seems "behind" hers." [sr019-0110]
-- "He says he doesnt want to condition baby into being picked up when he starts crying." [sr079-0107]
-
-**But:** one would accept the advice for an older baby.
-
-### Under 2, adults disagree about rules: what a boy may play with, how to answer a tantrum, what is safe, who may correct whose child
-
-11 of 63 posts.
-
-- "Tell me why this man told my 9 month old son he can’t be playing with crayons and colouring because that’s for girls." [sr109-0116]
-- "That's when their parents showed up and asked me not to parent their kids." [sr081-0112]
-
-**But:** nothing found against it.
-
-**At 2 and 3** (27 posts)
-
-### At 2 and 3, relatives, strangers and staff shame the child's ordinary behaviour, and the parent feels judged
-
-13 of 27 posts.
-
-- "While I was trying to calm her, my FIL got frustrated, stormed toward the boat and said, “Just throw her in.”" [ar006-0187]
-- "My mother's judgement is making me feel like a failure because we don't do these things." [ar040-0030]
-
-**But:** relatives who correct the child kindly are welcome.
-
-### At 2 and 3, other adults undo what the family teaches: religion, a boy's doll, safety rules, limits nobody else enforces, a television always on
-
-11 of 27 posts.
-
-- "She also asked to take my daughter to her church group and I said no." [ar074-0025]
-- "He is worried our son will get bullied for being attached to a “girls toy”." [ar037-0005]
-
-**But:** the same father accepts the doll at home.
-
-### At 2 and 3, three posts are about an adult's treatment that hurts or frightens the child: a father's punishments, and daycare staff
-
-3 of 27 posts.
-
-- "I have a 2.5 year old and any time he does something wrong his dad pops him on the chest." [ar081-0009]
-- "The daycare never informed us about any of these incidents." [ar039-0093]
-
-**But:** the father denies that the shower was abuse.
-
-### Most parents facing interference have already explained, set a rule or left
-
-80 of 90 posts.
-
-Under 2: 53 (84%). At 2 and 3: 27 (100%). At 2 and 3 every post reports acting.
-
-- "I told her that we don’t do that, and she accepted it and stopped." [sr093-0021]
-
-**But:** it does not always work.
-
-### In every post about interference another adult overrides or challenges the parent
-
-90 of 90 posts.
-
-Under 2: 63 (100%). At 2 and 3: 27 (100%). This is the pattern itself.
-
-- "Her solution is always to let her cry." [sr028-0017]
-
-**But:** another adult, often the partner, may take the parent's side.
-
-### Few posts about interference name a purchase: parenting books, a doll, and things relatives buy against the parent's wish
-
-8 of 90 posts.
-
-Under 2: 6 (10%). At 2 and 3: 2 (7%).
-
-- "I just bought three books -- the Montessori Toddler, The Whole Brain Child, and How to Talk so Little Kids Will Listen." [sr019-0044]
-
-**But:** nothing found against it.
-
-### Parents facing interference name anger, shame and guilt, more often under 2
-
-77 of 90 posts.
-
-Under 2: 58 (92%). At 2 and 3: 19 (70%).
-
-- "I feel shame and defeated from the judgement, I’ve been trying my best." [sr019-0009]
-
-**But:** pleasure is named too.
-
-## None of these
-
-### One post in twenty-six fits none of the twelve patterns; the largest group among them is about ending a pacifier or thumb habit
-
-149 of 3,811 posts.
-
-Under 2: 93 posts (4%). At 2 and 3: 56 (4%). Under 2 these posts are about soothing, safety and what the baby will become; at 2 and 3 they are about explaining things to a child who now asks.
-
-- "Should I cold turkey? Cut it?" [sr084-0051]
-- "Telling him “later” just isn’t cutting it." [ar074-0101]
-
-**But:** some only wonder, without worry.
-
-**Under 2** (93 posts)
-
-### Under 2, outside the patterns: ending the pacifier or thumb, calming a crying newborn, and a baby who must always be held
-
-27 of 93 posts.
-
-- "Now I know it's early yet, but I sucked my thumb until I was, no joke, 23 years old." [sr044-0122]
-- "I’ve tried the mylicon and prebiotics and nothing helps 😔." [sr050-0057]
-
-**But:** doctors are often not worried yet.
-
-### Under 2, outside the patterns: keeping a newly mobile baby from harm, and food, textures and seats the child rejects
-
-27 of 93 posts.
-
-- "How are other 8 month old parents getting anything done?!" [sr102-0032]
-- "Will this be the start of a new phobia?" [sr131-0013]
-
-**But:** a fall is often nothing.
-
-### Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body
-
-39 of 93 posts.
-
-Counted here: what toddlerhood will be like (6); temperament (5); cuddles (5); a second language and heritage (4); eye colour and hair (3); a parent's absence (3); genitals, nudity, shared baths (3); babyhood passing (3); books or videos (2); who checks development (1); a new sibling (1); what babies remember (1); a nursery sign (1); a father's leave (1).
-
-- "If you had a quieter baby, what kind of toddler did they become?" [sr045-0048]
-
-**But:** nothing found against it.
-
-**At 2 and 3** (56 posts)
-
-### At 2 and 3, outside the patterns: parents look for words for death, an absent adult, body privacy, consent and unfairness
-
-23 of 56 posts.
-
-- "Do I tell him now that she’s dead? That her body stopped working?" [ar004-0142]
-- "Partner will not get off phone even if our 2.5yo tries to drag him away from it" [ar050-0090]
-
-**But:** a plain answer can be enough.
-
-### At 2 and 3, outside the patterns: ending the pacifier, thumb or picking, and getting dressed, waiting and asking without tears
-
-20 of 56 posts.
-
-- "I’ve tried constant reminding, gently pulling it out his mouth, a plaster and the nasty nail stuff but they do diddlysquat." [ar036-0014]
-
-**But:** some settle.
-
-### At 2 and 3, smaller forms outside the patterns: reading, television and food rules, outings
-
-13 of 56 posts.
-
-Counted here: when to teach reading (2); what a quiet child is thinking (2); television limits (2); snacks and treats (2); Disney and a restaurant (2); a lost toy piece (1); colic in an 18-day-old (1); a bath that went wrong (1).
-
-- "He knows he only gets 1 episode and when the credits roll he says tv all done." [ar068-0001]
-
-**But:** nothing found against it.
-
-### Two in three whose post fits no pattern have tried something
-
-102 of 149 posts.
-
-Under 2: 61 (66%). At 2 and 3: 41 (73%).
-
-- "On Wednesday morning we snipped the tip of her paci." [sr008-0105]
-
-**But:** a reminder can be enough for a thumb.
-
-### One in three whose post fits no pattern mentions another person's advice or behaviour
-
-48 of 149 posts.
-
-Under 2: 29 (31%). At 2 and 3: 19 (34%).
-
-- "Dentist wants it gone by 2 and said go cold turkey." [sr072-0088]
-
-**But:** nothing found against it.
-
-### Three posts that fit no pattern name a purchase: floor mats, a head protector, a Disney breakfast
-
-3 of 149 posts.
-
-Under 2: 2 (2%). At 2 and 3: 1 (2%).
-
-- "$70 each not counting the mimosas for a face full of tears and memories!" [ar075-0006]
-
-**But:** the trip still pleased.
-
-### Under half whose post fits no pattern name a feeling: anxiety, grief, and sometimes joy
-
-68 of 149 posts.
-
-Under 2: 45 (48%). At 2 and 3: 23 (41%).
-
-- "Staying strong and being the rock for my wife but I’m just anxious inside." [sr041-0001]
-
-**But:** joy is named too.
+**In full:** `what-hurts-by-pattern/13-on-niche-posts-that-fit-none-of-the-twelve-patterns.md`: what this looks like under 2 years, at 2 and 3 years, and what these parents tried, were told, paid for and feel.
 
 ## Who writes
 
-### Four in five writers do not say whether they are a mother
+### Four writers in five do not say whether they are a mother
 
-3,117 of 3,811 posts.
+**What "do not say" covers:** The readers were told to state only what the writer says, and to tag a writer as a mother only when the writer says so. The list of tags had a value for a new mother, for an experienced mother, for a partner, for a relative or other caregiver and for a professional. It had no value for a father.
 
-648 say they are a mother, 385 of them a first-time mother. The other 46 are relatives who care for the child, professionals and others. No tag records fathers.
+**How many:** 3,117 of the 3,811 on-niche posts (82%).
 
-- "I am an incredibly burnt out mom to a super super super active 21 month old with some big feelings." [sr012-0172]
-- "A first-time father is asking..." [ar052-0040]
+Every tag the readers used for the writer of an on-niche post:
 
-**But:** r/daddit alone gives 239 on-niche posts, so fathers are among the unstated.
+- the writer does not say they are a mother: 3,117 posts (82%)
+- a new mother: 385 posts (10%)
+- an experienced mother: 260 posts (7%)
+- a relative or other caregiver: 18 posts
+- tagged only as "parent": 13 posts
+- other: 8 posts
+- a professional: 5 posts
+- tagged only as "mother": 3 posts
+- a partner: 2 posts
 
-### A third of the on-niche posts come from r/toddlers, and the subreddit follows the child's age
+**What it looks like:**
 
-1,230 of 3,811 posts.
+- Most posts speak of "my son", "my daughter" or "my LO" and say nothing about who is writing.
+- The writers who do say it are mothers, and many of them call themselves a first-time mom, often written "FTM".
+- Fathers write too, and the tags cannot count them. In r/daddit, where writers address each other as dads, 237 of the 239 on-niche posts carry the tag for a writer who does not say they are a mother.
+- A few writers are grandparents, aunts or others who look after the child.
 
-Then r/NewParents 766, r/Parenting 436, r/beyondthebump 371, r/Mommit 342, r/daddit 239, r/beyondthebumpUK 164, r/ScienceBasedParenting 94, r/FirstTimeMom 55, r/sahm 51, r/Montessori 34, r/workingmoms 29. Of the r/NewParents posts 606 are about a baby under 12 months; of the r/toddlers posts 715 are about a child of 2 or 3.
+**In their words:**
 
-- "It’s always something." [sr106-0107]
+- A mother of a baby of 4 to 6 months: "I ask because I'm not sure she's even able to be corrected/taught gentle hands at this age. Or maybe she is? I'm a first time mom so I have no idea." [sr061-0093]
+- A father of a child of 3 years, in r/daddit: "Hey Dads, long time lurker, first time dad here. I’m 32 with a daughter who just turned 3 years old this month." [ar035-0066]
+- A grandparent: "I’m looking for a fun birthday gift for my granddaughter who is turning 2." [sr064-0048]
 
-**But:** nothing found against it.
+**Do not read this as:** The 82% are not fathers. Some are mothers who did not say so and some are fathers, and these tags cannot tell how many of each. The split between new and experienced mothers should not be used at all. It changes exactly where the two readings meet, so it may come from the readers and not from the writers:
+
+- children under 2 years: 355 posts tagged as by a new mother, 78 as by an experienced mother
+- children of 2 and 3 years: 29 posts tagged as by a new mother, 176 as by an experienced mother
+
+### One on-niche post in three comes from r/toddlers
+
+**How many:** 1,230 of the 3,811 on-niche posts (32%).
+
+Each subreddit, with its on-niche posts out of the posts read there:
+
+- r/toddlers: 1,230 of 2,713 posts read (45%)
+- r/NewParents: 766 of 3,774 posts read (20%)
+- r/Parenting: 436 of 2,643 posts read (16%)
+- r/beyondthebump: 371 of 2,440 posts read (15%)
+- r/Mommit: 342 of 2,732 posts read (13%)
+- r/daddit: 239 of 2,415 posts read (10%)
+- r/beyondthebumpUK: 164 of 1,009 posts read (16%)
+- r/ScienceBasedParenting: 94 of 414 posts read (23%)
+- r/FirstTimeMom: 55 of 392 posts read (14%)
+- r/sahm: 51 of 589 posts read (9%)
+- r/Montessori: 34 of 113 posts read (30%)
+- r/workingmoms: 29 of 766 posts read (4%)
+
+**What it looks like:**
+
+- r/toddlers, r/NewParents and r/Parenting together give 2,432 of the 3,811 on-niche posts (64%).
+- r/toddlers is the only large subreddit in which close to half of everything written is on the niche.
+- In the subreddits named for mothers and fathers in general, r/Mommit and r/daddit, about one post in ten is on the niche. The rest is about the parents' own lives, about older children, or about other things.
+- In r/workingmoms and r/sahm fewer than one post in ten is on the niche.
+- Two small subreddits have a high share: r/Montessori and r/ScienceBasedParenting.
+
+**In their words:**
+
+- In r/toddlers, about a child of 2 years: "My 2 year old has every toy I could think of to buy for a toddler but lately she doesn’t play with anything for too long. She’s MUCH more interested in what I’m doing." [ar044-0040]
+- In r/daddit, about a child of 3 years: "My worst memories are of my Dad getting in my face, and I don't want that to happen to my little girl. I just don't know how to do anything else, and I hope someone here does." [ar057-0112]
+
+**Do not read this as:** The number of on-niche posts from a subreddit depends first on how much is written there. The sample was drawn at random from all posts, so a busy subreddit gives more posts of every kind. The share in brackets is the better measure of how much a subreddit is about the development of a small child.
+
+### Parents of babies and parents of toddlers write in different subreddits
+
+**How many:** 969 of the 1,350 on-niche posts about a child under 12 months come from r/NewParents, r/beyondthebump or r/beyondthebumpUK (72%).
+
+**By the child's age** (the share of all on-niche posts at that age that come from the subreddit named at the top of the column; counted for this page from the readers' tags):
+
+| The child's age | r/NewParents | r/beyondthebump and r/beyondthebumpUK | r/toddlers | r/Parenting | r/Mommit | r/daddit | The other five subreddits |
+|---|---|---|---|---|---|---|---|
+| 0 to 6 months | 49% | 28% | 0% | 5% | 4% | 5% | 9% |
+| 6 to 12 months | 42% | 26% | 3% | 8% | 10% | 3% | 9% |
+| 12 to 18 months | 17% | 17% | 37% | 10% | 10% | 5% | 6% |
+| 18 to 24 months | 7% | 6% | 53% | 15% | 8% | 5% | 6% |
+| 2 years | 2% | 3% | 59% | 13% | 8% | 9% | 5% |
+| 3 years | 1% | 1% | 46% | 21% | 14% | 11% | 6% |
+
+**What it looks like:**
+
+- For a child under 12 months, nearly three on-niche posts in four come from r/NewParents, r/beyondthebump or r/beyondthebumpUK.
+- r/toddlers has 1 on-niche post about a baby under 6 months and 21 about a baby of 6 to 12 months. From 12 months it gives half of all on-niche posts: 1,200 of 2,410.
+- The switch between the two groups of subreddits happens at 12 to 18 months. That is the same age at which "Hard behaviour" draws level with "Is this normal, or is something wrong with my child?".
+- r/Parenting, r/Mommit and r/daddit grow with the child's age and are at their largest at 3 years.
+
+**In their words:**
+
+- In r/NewParents, about a baby of 4 months: "anyone here with a chunky baby? did they have a little bit of a harder time rolling and grabbing their feet? my girl is 4 months and she can only make it to her side so far 😭😭" [sr005-0096]
+- In r/toddlers, about a child of 2 and a half years: "I have a 2.5 year old who does really well going potty… only if she’s naked. If I put pants on her or underwear, she fully goes in her pants bc she doesn’t want to or really can take her pants off." [ar059-0133]
+
+**Do not read this as:** This does not show that parents change as people when the child turns 12 months old. It shows that they move to another place to write. Every comparison between ages on this page is therefore also a comparison between subreddits, each with its own habits of what gets posted, and these counts cannot separate the two.
 
 ## Paying
 
-### One on-niche post in twenty-eight says the writer paid for something, and what is paid for is mostly things, then people and places
+### About 4 on-niche posts in 100 name something the writer paid for
 
-138 of 3,811 posts.
+**How many:** 138 of the 3,811 on-niche posts (3.6%).
 
-Sorted here by kind: things 97 (gear and clothes 32, toys 27, potty things 19, food 11, cups and bottles 8); a person or a place 32 (childcare 12, therapy and medical 8, classes and lessons 7, outings and trips 5); a book, app or screen subscription 5; other 4. At least six rows are not for the child: purses, a wedding trip and dress, a cruise, a drawer organiser, streaming, groceries.
+**By the child's age** (on-niche posts in which the reader recorded that the writer paid for something, out of all on-niche posts at that age):
 
-- "I have spent so much money in bottle, like I'm desperate." [sr094-0016]
-- "We already paid for the costume ($120) and monthly tuition is $180." [ar015-0016]
+- 0 to 6 months: 17 of 611 posts (2.8%)
+- 6 to 12 months: 29 of 739 posts (3.9%)
+- 12 to 18 months: 20 of 577 posts (3.5%)
+- 18 to 24 months: 16 of 517 posts (3.1%)
+- 2 years: 31 of 824 posts (3.8%)
+- 3 years: 24 of 492 posts (4.9%)
 
-**But:** prices are rarely given, and bought is often not used. "Jumperoo - he will sit in it, but doesn’t like it much, could have saved the money lol" [sr118-0050]
+One more such post does not state the child's age.
 
-### What is paid for changes with age: cups and baby food under 2, potty things, classes and childcare at 2 and 3
+**What it looks like:**
 
-32 of 56 posts.
+- At every age between 3 and 5 on-niche posts in 100 name something paid for. With 16 to 31 such posts at each age, the differences between ages mean nothing.
+- Most on-niche posts are a question or a story and name no purchase at all.
+- Where a purchase is named, it is usually said in passing, as part of what the parent already tried.
 
-Of the 56 paying posts found in the second reading, 15 name potty things and 17 a person or a place. Of the 82 in the first reading it is 4 and 15, while cups, bottles and food are 17 of the 82 and 2 of the 56.
+**In their words:**
 
-- "I ordered a toilet seat to put on ours, boxers and pull ups for night time." [ar066-0091]
+- 18 to 24 months: "I’ve bought training undies and a potty. But I’m not prepared." [sr088-0124]
+- 18 to 24 months: "Even with copay being $35 for a once a week session, it’s really stretching things." [sr026-0066]
 
-**But:** toys are bought at every age.
+**Do not read this as:** This is not the share of parents who spend money on their child's development. It is the share of posts in which the writer happens to say that they bought or paid for something. A parent who asks strangers a question has little reason to list what they bought, so these posts cannot say how many parents paid for something.
+
+### Most of what is paid for is a thing for the child
+
+**How many:** 101 of the 138 on-niche posts that name something paid for name a thing for the child (73%).
+
+The readers wrote down what was paid for in a few words. The sorting of those notes into the kinds below was done for this page and is not the readers' own:
+
+- toys, books, shows and audio players for the child: 31 posts
+- clothes, shoes, furniture, carriers, safety things and other gear: 31 posts
+- bottles, cups and food: 20 posts
+- potties, pull-ups and training underwear: 19 posts
+- childcare, daycare and preschool: 12 posts
+- classes and lessons (swimming, dance, ballet, t-ball, a sensory class): 8 posts
+- therapy and health care: 7 posts
+- outings and trips: 5 posts
+- books and apps for the parent: 2 posts
+- not about the child: 3 posts
+
+**What it looks like:**
+
+- The first four kinds are things for the child, and together they are the 101 posts. Childcare, classes and therapy together are 27 posts, about one in five.
+- What is bought follows the patterns by age. Bottles, cups and food are named most at 6 to 12 months, and potties and training underwear most at 2 years. Paid classes are named almost only at 2 and 3 years.
+- A number of the things are named because they did not work: toys the child does not play with, cups the child refuses, a tummy time pillow that made no difference.
+- A price is named in a few posts only: a weekly copay of $35 for early intervention, occupational therapy at $50 a session, daycare at $1,600 a month.
+- The three posts not about the child are: second-hand Coach purses a mother buys for herself; travel and a dress for a wedding the parent goes to; and nursing pillows, breast pumps and bras, named together with baby gear.
+
+**In their words:**
+
+- 8 months: "I keep buying more and more toys with the hopes of him finally liking one enough to play with it for more than 5 mins." [sr019-0051]
+- 18 to 24 months: "I bought him few open ended toys thinking this will help but honestly? He just threws them across the floor and would rather play with my salad spinner than those things." [sr041-0082]
+- 4 to 6 months: "We’ve done both osteo and chiro with limited success and are out of $$ for more sessions." [sr115-0150]
+
+**Do not read this as:** This is not a picture of what parents spend on. It is 138 posts, sorted by one person from notes of eight words at most, and another sorter would move some posts between kinds. Things are named most because things are what a post about a problem mentions in passing. What parents buy, and what they pay, has to come from the sources that can answer it, such as store charts and reviews.
+
+### Paid advice is almost never named
+
+**What "paid advice" covers:** Anything a parent pays for in order to know what to do: a book for the parent, an app, a course, a programme, a membership, or a paid consultation that is not therapy or health care for the child.
+
+**How many:** 2 of the 138 on-niche posts that name something paid for (1%).
+
+**What it looks like:**
+
+- One parent of a child of 18 to 24 months bought three parenting books. One mother, in a post that looks back on her first baby, names an app, Huckleberry.
+- No on-niche post was recorded as naming a paid course, a paid programme, a membership or a paid consultant for the parent.
+- The paid help that is named is for the child: therapy and health care in 7 posts, classes in 8 posts, childcare in 12 posts.
+- Parents do name advice they use, for example the CDC milestones app and the "Oh Crap" potty training method, both in quotes earlier on this page. In those posts the reader recorded no payment.
+
+**In their words:**
+
+- 18 to 24 months: "I just bought three books -- the Montessori Toddler, The Whole Brain Child, and How to Talk so Little Kids Will Listen." [sr019-0044]
+
+**Do not read this as:** This does not show that parents will not pay for advice. It shows that in posts where they ask other parents for help, they almost never say that they have paid for advice. The posts are themselves a search for free advice, the readers recorded a payment only when the writer stated it, and a book or an app that a parent names without saying they bought it is not counted. Near posts were not examined for paying on this page, although the readers recorded a payment in 409 of the 8,476 near posts, among them 29 of the 1,440 posts mainly about sleep. Whether such things sell is a question for store charts and reviews, not for these posts.
 
 ## Next to the niche
 
-Each of the 8,476 near posts has one border, the reason it is near and not on the niche.
+### Two posts in five touch the niche without being on it
 
-### A quarter of the near posts are on the same subjects but about a child older than 48 months
+**What "near" covers:** A post was marked near when it says something about a child's development, abilities, behaviour, play or day, and one of three things holds: its main subject is something else, the child's age is not stated, or the child is older than 48 months. Each near post has one reason.
 
-1,976 of 8,476 posts.
+**How many:** 8,476 of the 20,000 posts read (42%).
 
-By age: 4 years 438, 5 years 299, 6 to 8 years 523, 9 to 12 years 335, 13 to 17 years 248, unclear or other 133. They were not sorted into forms. Their commonest main patterns are hard behaviour (363) and school, classes and other children (252); 387 fit no pattern.
+The reason each near post is near and not on the niche:
 
-- "My 4.5yo is suddenly so anxious and shy." [ar042-0016]
+- the child is older than 48 months: 1,976 posts (23%)
+- the child's age is not stated: 1,879 posts (22%)
+- mainly about the parent's own state (exhaustion, mood, work, the relationship): 1,505 posts (18%)
+- mainly about sleep: 1,440 posts (17%)
+- mainly about nutrition or how much the child eats: 649 posts (8%)
+- mainly about equipment, travel or childcare arrangements: 591 posts (7%)
+- another reason: 436 posts (5%)
 
-**But:** nothing found against it.
+**What it looks like:**
 
-### Nearly a quarter of the near posts give no age for the child
+- For nearly half of the near posts the reason is the child's age: too old, or not stated.
+- The readers were told to use "older than 48 months" whenever it holds, also when the post is fully about the subject of the niche. Those posts are near only because of the age.
+- Apart from the child's age, the two largest reasons are that the post is mainly about the parent's own state, or mainly about sleep.
+- A post about the parent's own state is about exhaustion, low mood, work or the couple, with the child's behaviour or the long day as part of the story.
 
-1,879 of 8,476 posts.
+**In their words:**
 
-- "Apparently “clacks” means snacks." [sr001-0122]
+- Mainly about sleep, a baby of 4 to 6 months: "My husband and I are trying to figure out if this is the 4 month sleep regression, if we’ve somehow screwed up as parents, or if it’s something else entirely." [sr018-0006]
+- Mainly about the parent's own state, a baby under 8 weeks: "I wish I could enjoy the newborn stage. He’s so tiny and cute and kissable… but it’s mostly just very difficult" [sr025-0143]
+- The child's age is not stated: "We are ready to transition my baby from bottles to a big boy cup. He’s been doing straw cups for a while now for water and he’s pretty decent at it." [sr101-0064]
 
-**But:** some are plainly about older children, such as learning to read.
+**Do not read this as:** The line between "on the niche" and "near" is not sharp. Each reader drew it for the posts in their share, and readers differ in where they draw it. The same kind of post can be on the niche for one reader and near for another.
 
-### One near post in six is about the parent's own state, not the child
+### Almost a quarter of the near posts are about a child older than 48 months
 
-1,505 of 8,476 posts.
+**How many:** 1,976 of the 8,476 near posts (23%).
 
-- "I think often that she’s better off without me." [sr053-0003]
-- "I honestly wish that if i ended my life i could go back to before i had her and get an abortion." [sr050-0151]
+**By the child's age** (near posts about a child older than 48 months):
 
-**But:** the child is often said to be thriving.
+- 4 years: 439 posts
+- 5 years: 299 posts
+- 6 to 8 years: 525 posts
+- 9 to 12 years: 335 posts
+- 13 to 17 years: 248 posts
+- other or not stated: 130 posts
 
-### One near post in six is about sleep, and the rest are about feeding as intake, logistics or something else
+**What it looks like:**
 
-3,116 of 8,476 posts.
+- The two years right after the niche ends, 4 years and 5 years, hold 738 of these posts, more than a third.
+- Nine in ten of these posts come from three subreddits: r/Parenting, r/daddit and r/Mommit.
+- These posts were read once, marked and tagged. They were not sorted into forms, and no page was written about them.
 
-Sleep 1,440, feeding 649, logistics 591, other 436.
+**In their words:**
 
-- "I am constantly doing nap maths, questioning is her day sleep too long, or is she overtired or under tired etc etc, should I change this or that." [sr068-0046]
+- 4 and a half years: "My 4.5yo is suddenly so anxious and shy. We had a baby 3 months ago and I wonder if that has something to do with it?" [ar042-0016]
+- 7 years: "Tldr: I struggle with my 7 year old's tantrums and need for control - nit sure whether to respond with stronger boundaries or a bit more care and time." [ar035-0119]
+- 12 years: "I am SO worried about next year and lunchtime when they pick their own tables and what happens if he has nobody. I just don’t know what to do." [ar048-0120]
 
-**But:** sleep can right itself.
+**Do not read this as:** The numbers of posts at the different ages cannot be compared with each other, because the bands are not equally wide: "4 years" covers one year, "6 to 8 years" covers three, "13 to 17 years" covers five. These posts were counted and not read closely, so this finding says how many there are and little about what is in them.
 
-### Among the near posts sorted into forms, sleep comes first at both ages
+### For children older than 48 months "Hard behaviour" is still the largest named pattern
 
-2,248 of 8,476 posts.
+**How many:** 363 of the 1,976 near posts about a child older than 48 months are mainly about "Hard behaviour" (18%).
 
-The sections sorted 1,917 near posts of the first reading and 331 of the second. Of the first-reading ones, 183 were about a child over 24 months; 132 of those are now on the niche, so a little of this repeats the findings at 2 and 3. In the second reading, 17 sorted near posts are by makers, developers or promoters of a tool or resource; none reports a purchase.
+The main pattern the readers gave each of these 1,976 posts:
 
-The largest forms: under 2, wanting sleep explained and rest back (142); safe, workable sleep arrangements (69); whether sleep needs fixing (63); settling without long crying (48); the parent's own distress (47); at 2 and 3, bedtime and nap battles (20); less distress at bedtime (11).
+- None of these: 387 posts
+- Hard behaviour: 363 posts
+- Classes, groups, other children, daycare as a place to grow: 252 posts
+- Delight or pride in what the child now does: 172 posts
+- What should I get for this age?: 165 posts
+- What do I do with the child all day?: 160 posts
+- Is this normal, or is something wrong with my child?: 122 posts
+- Am I harming the child's development by what I do?: 114 posts
+- The child has a known delay or is in therapy: 84 posts
+- Other people interfere: 73 posts
+- Potty readiness and learning: 47 posts
+- The child prefers someone else: 34 posts
+- Learning to eat and drink as a skill: 3 posts
 
-- "And we don’t have to fix biology?" [sr076-0093]
+**What it looks like:**
 
-**But:** some report that a few nights of sleep training changed everything.
+- The pattern "Hard behaviour" is the largest named pattern here, as it is from 18 months within the niche. "Classes, groups, other children, daycare as a place to grow" is second among the named patterns; the post about a child of 5 years quoted below is one of them.
+- One post in five fits none of the patterns. The pattern list was drafted from posts about small children, and these posts are about things it has no name for, such as money, puberty and a teenager's independence.
+- The patterns "Potty readiness and learning" and "Learning to eat and drink as a skill" have 50 posts between them.
+- The pattern "Is this normal, or is something wrong with my child?" is the main pattern of about one post in sixteen, lower than at any age within the niche.
 
-## Coverage
+**In their words:**
 
-<details>
-<summary>Every heading of the evidence file, and where it went</summary>
+- 5 years: "My kid must be more sad than they’re letting on because apparently, my kid told that girl that she would give her her doll if she played with her. It broke my heart." [ar019-0017]
+- 13 to 17 years: "I'm just stumped on how to get him motivated to be more mature because if I wasn't on top of him for literally everything, nothing would ever get done... suggestions?" [ar011-0115]
 
-The evidence file is `counts.md` plus the 26 sections: thirteen for children under 2 (`findings/2026-11/patterns/`) and thirteen for children of 2 and 3 years (`findings/2026-11/patterns-2-3-years/`). Headings are given file by file, because some repeat. This table is made by `_work/2026-11/findings-build-whole-range/tools/build.py`.
+**Do not read this as:** These tags were given with a pattern list made for children under 48 months, by readers who were not asked to study these posts. They show roughly what the posts are about. They are not a finding about parents of school children, and nothing inside these patterns was looked at.
 
-| Section file | Evidence heading | Went to |
-|---|---|---|
-| patterns/pattern-03.md | Limits | Limits |
-| patterns/pattern-03.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-03.md | They want painful rough touch to stop. | Under 2, parents want the child to stop hitting, biting and grabbing, at home and among other children |
-| patterns/pattern-03.md | They want relief and explanations for persistent crying. | Under 2, parents want crying, screaming and tantrums to ease, to be able to put the child down, and ask whether so young a child can take in a limit |
-| patterns/pattern-03.md | They want to handle tantrums without worsening them. | Under 2, parents want crying, screaming and tantrums to ease, to be able to put the child down, and ask whether so young a child can take in a limit |
-| patterns/pattern-03.md | They want care routines without a fight. | Under 2, parents want nappy changes, washing, dressing, teeth, meals and car journeys without a fight |
-| patterns/pattern-03.md | They want manageable outings and car journeys. | Under 2, parents want nappy changes, washing, dressing, teeth, meals and car journeys without a fight |
-| patterns/pattern-03.md | They need to put their child down. | Under 2, parents want crying, screaming and tantrums to ease, to be able to put the child down, and ask whether so young a child can take in a limit |
-| patterns/pattern-03.md | They want children to share space and toys safely. | Under 2, parents want the child to stop hitting, biting and grabbing, at home and among other children |
-| patterns/pattern-03.md | They want limits their young child can understand. | Under 2, parents want crying, screaming and tantrums to ease, to be able to put the child down, and ask whether so young a child can take in a limit |
-| patterns/pattern-03.md | They need relief from battles and their reactions. | Under 2, smaller forms of hard behaviour: the parent's own reactions, a child who climbs and eats everything, a big change |
-| patterns/pattern-03.md | They need to keep an exploring child safe. | Under 2, smaller forms of hard behaviour: the parent's own reactions, a child who climbs and eats everything, a big change |
-| patterns/pattern-03.md | They connect frustration with emerging skills. | Under 2, parents want crying, screaming and tantrums to ease, to be able to put the child down, and ask whether so young a child can take in a limit |
-| patterns/pattern-03.md | They want meals without battles. | Under 2, parents want nappy changes, washing, dressing, teeth, meals and car journeys without a fight |
-| patterns/pattern-03.md | They want clean teeth without forcing the brush. | Under 2, parents want nappy changes, washing, dressing, teeth, meals and car journeys without a fight |
-| patterns/pattern-03.md | They need relief from screaming. | Under 2, parents want crying, screaming and tantrums to ease, to be able to put the child down, and ask whether so young a child can take in a limit |
-| patterns/pattern-03.md | They link harder behaviour to a major change. | Under 2, smaller forms of hard behaviour: the parent's own reactions, a child who climbs and eats everything, a big change |
-| patterns/pattern-03.md | They want head-banging and hair-pulling to stop. | Under 2, parents want crying, screaming and tantrums to ease, to be able to put the child down, and ask whether so young a child can take in a limit |
-| patterns/pattern-03.md | They question stories about toddler temperament. | Under 2, smaller forms of hard behaviour: the parent's own reactions, a child who climbs and eats everything, a big change |
-| patterns/pattern-03.md | They need help with difficult behaviour before sleep. | Under 2, parents want crying, screaming and tantrums to ease, to be able to put the child down, and ask whether so young a child can take in a limit |
-| patterns/pattern-03.md | They question managing another baby. | Under 2, smaller forms of hard behaviour: the parent's own reactions, a child who climbs and eats everything, a big change |
-| patterns/pattern-03.md | They ask whether behaviour will worsen. | Under 2, smaller forms of hard behaviour: the parent's own reactions, a child who climbs and eats everything, a big change |
-| patterns/pattern-03.md | Other parents describe swearing or moving a diaper aside. | Under 2, smaller forms of hard behaviour: the parent's own reactions, a child who climbs and eats everything, a big change |
-| patterns/pattern-03.md | Near posts | section title: Next to the niche |
-| patterns/pattern-03.md | They want settling without prolonged distress. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They feel depleted and fear their own reactions. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They want safe contact between children. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They want workable limits without harmful punishment. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They need safety as exploration outgrows containment. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They want tantrums to become manageable. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They want painful roughness to stop. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They question whether another child is manageable. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They want outings without distress or restraint battles. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They need changes and clothes to stay manageable. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They want food eaten rather than thrown. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They link regression to losing familiar comfort. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They want repetitive questions and demands to stop. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They gain patience by seeing behaviour as learning. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They want screaming to give way to words. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They hope skill-related frustration will ease. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They need adult brushing despite independent enthusiasm. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | They seek hope about a demanding child’s future. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | Other caregivers describe distinct practical problems. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-03.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-03.md | They have tried changing responses and routines. | Nearly all have already tried something for hard behaviour, from soothing and time out to a slap or spanking |
-| patterns/pattern-03.md | They feel depleted, guilty or afraid. | Parents facing hard behaviour say they are depleted, guilty and at times enraged |
-| patterns/pattern-03.md | They receive conflicting advice and help. | Advice about hard behaviour conflicts, and at both ages some of it is to bite back |
-| patterns/pattern-03.md | They report buying practical items, meals and outings. | Few mention buying anything for hard behaviour: a book, nail polish that tastes bad, daycare |
-| patterns/pattern-03.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-03.md | Limits | Limits |
-| patterns-2-3-years/pattern-03.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-03.md | The parent cannot get cooperation through repeated rules and choices. | At 2 and 3, the child refuses: rules repeated ten times, and teeth, washing, dressing, meals and outings only by force or chase |
-| patterns-2-3-years/pattern-03.md | The parent wants to prevent painful contact and harm to people or pets. | At 2 and 3, parents want the child to stop hurting the parent, the baby sibling, pets and children at daycare, or want their own child kept safe there |
-| patterns-2-3-years/pattern-03.md | The parent wants to know why meltdowns intensified and when they ease. | At 2 and 3, parents ask why meltdowns got worse and when they ease, want relief from screaming and copied words, and want to stop yelling themselves |
-| patterns-2-3-years/pattern-03.md | The parent struggles to complete care without distress or force. | At 2 and 3, the child refuses: rules repeated ten times, and teeth, washing, dressing, meals and outings only by force or chase |
-| patterns-2-3-years/pattern-03.md | The parent wants siblings safe without rejecting the older child. | At 2 and 3, parents want the child to stop hurting the parent, the baby sibling, pets and children at daycare, or want their own child kept safe there |
-| patterns-2-3-years/pattern-03.md | The parent wants safe outings without chasing or physically removing the child. | At 2 and 3, the child refuses: rules repeated ten times, and teeth, washing, dressing, meals and outings only by force or chase |
-| patterns-2-3-years/pattern-03.md | The parent wants to stop reacting angrily while keeping limits and affection. | At 2 and 3, parents ask why meltdowns got worse and when they ease, want relief from screaming and copied words, and want to stop yelling themselves |
-| patterns-2-3-years/pattern-03.md | The parent wants the child to respect peers and remain included. | At 2 and 3, parents want the child to stop hurting the parent, the baby sibling, pets and children at daycare, or want their own child kept safe there |
-| patterns-2-3-years/pattern-03.md | The parent wants relief from loud, rude or hurtful speech. | At 2 and 3, parents ask why meltdowns got worse and when they ease, want relief from screaming and copied words, and want to stop yelling themselves |
-| patterns-2-3-years/pattern-03.md | The parent wants exact words and a repeatable response. | At 2 and 3, the child refuses: rules repeated ten times, and teeth, washing, dressing, meals and outings only by force or chase |
-| patterns-2-3-years/pattern-03.md | The parent wants other adults to change their response. | At 2 and 3, smaller forms of hard behaviour: other adults, habits, screens, wanting professional help |
-| patterns-2-3-years/pattern-03.md | The parent needs a break from constant activity and attention demands. | At 2 and 3, parents ask why meltdowns got worse and when they ease, want relief from screaming and copied words, and want to stop yelling themselves |
-| patterns-2-3-years/pattern-03.md | The parent wants repetitive habits to stop damaging the child’s body or clothing. | At 2 and 3, smaller forms of hard behaviour: other adults, habits, screens, wanting professional help |
-| patterns-2-3-years/pattern-03.md | The parent wants repeated licking, spitting and throwing to stop. | At 2 and 3, smaller forms of hard behaviour: other adults, habits, screens, wanting professional help |
-| patterns-2-3-years/pattern-03.md | The parent wants professional help beyond their current tools. | At 2 and 3, smaller forms of hard behaviour: other adults, habits, screens, wanting professional help |
-| patterns-2-3-years/pattern-03.md | The parent struggles when the child rejects one caregiver and demands another. | At 2 and 3, smaller forms of hard behaviour: other adults, habits, screens, wanting professional help |
-| patterns-2-3-years/pattern-03.md | The parent wants adults to prevent repeated childcare injuries. | At 2 and 3, parents want the child to stop hurting the parent, the baby sibling, pets and children at daycare, or want their own child kept safe there |
-| patterns-2-3-years/pattern-03.md | The parent wants fewer screen demands after screens helped them cope. | At 2 and 3, smaller forms of hard behaviour: other adults, habits, screens, wanting professional help |
-| patterns-2-3-years/pattern-03.md | The parent wants comfort without painful touching or pacifier dependence. | At 2 and 3, smaller forms of hard behaviour: other adults, habits, screens, wanting professional help |
-| patterns-2-3-years/pattern-03.md | The parent wants meals without constant prompting or destruction. | At 2 and 3, the child refuses: rules repeated ten times, and teeth, washing, dressing, meals and outings only by force or chase |
-| patterns-2-3-years/pattern-03.md | The parent wants to reassure a child frightened of flooding after a cartoon. | At 2 and 3, smaller forms of hard behaviour: other adults, habits, screens, wanting professional help |
-| patterns-2-3-years/pattern-03.md | The parent wonders whether other families enjoy toddler companionship more. | At 2 and 3, parents ask why meltdowns got worse and when they ease, want relief from screaming and copied words, and want to stop yelling themselves |
-| patterns-2-3-years/pattern-03.md | Other: the parent questions illness, a disputed hitting account or hidden supplies. | At 2 and 3, smaller forms of hard behaviour: other adults, habits, screens, wanting professional help |
-| patterns-2-3-years/pattern-03.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-03.md | The parent wants sleep and rest back when settling or naps become battles. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | The parent needs relief and questions their capacity for family demands. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | The parent wants enough food without forcing meals into battles. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | The parent wants to cope with changed behaviour after a baby arrives. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | The parent questions whether a child’s game targets another child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | The writer questions school punishment when defiance may follow trauma. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | The parent weighs intervening in reported bullying of another child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | The parent wants screen rules to hold during school holidays. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | The parent fears slipping while washing a resisting child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | The parent objects to a stranger touching the baby during a stressful outing. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | The writer questions whether parenting or social experience explains public screaming. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | The writer believes discipline and allowing crying prevent later parental distress. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-03.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-03.md | The parent has already tried ways to change behaviour. | Nearly all have already tried something for hard behaviour, from soothing and time out to a slap or spanking |
-| patterns-2-3-years/pattern-03.md | The parent hears conflicting responses from relatives, partners and professionals. | Advice about hard behaviour conflicts, and at both ages some of it is to bite back |
-| patterns-2-3-years/pattern-03.md | The parent reports spending on care, alternatives and ordinary purchases. | Few mention buying anything for hard behaviour: a book, nail polish that tastes bad, daycare |
-| patterns-2-3-years/pattern-03.md | The parent names guilt, dread, anger or exhaustion alongside love. | Parents facing hard behaviour say they are depleted, guilty and at times enraged |
-| patterns-2-3-years/pattern-03.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-01.md | Limits | Limits |
-| patterns/pattern-01.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-01.md | Parents ask whether movement and practical skills are late. | Under 2, parents ask whether rolling, walking or talking is late, what counts as a word, and what to expect at this age |
-| patterns/pattern-01.md | Parents question their child’s attention and social responses. | Under 2, parents question how the child responds to people: eye contact, answering sounds, too clingy or too content alone, odd play |
-| patterns/pattern-01.md | Parents question what counts as enough speech. | Under 2, parents ask whether rolling, walking or talking is late, what counts as a word, and what to expect at this age |
-| patterns/pattern-01.md | Parents ask whether persistent crying will pass. | Under 2, parents ask whether this much crying, or tantrums this early, is normal and will pass |
-| patterns/pattern-01.md | Parents question whether unusual movements signal problems. | Under 2, parents ask whether a movement, a head shape, growth or late teeth is a sign of something |
-| patterns/pattern-01.md | Parents question growth, appearance and tooth development. | Under 2, parents ask whether a movement, a head shape, growth or late teeth is a sign of something |
-| patterns/pattern-01.md | Parents question too much or too little closeness. | Under 2, parents question how the child responds to people: eye contact, answering sounds, too clingy or too content alone, odd play |
-| patterns/pattern-01.md | Parents question normal limits for tantrums and roughness. | Under 2, parents ask whether this much crying, or tantrums this early, is normal and will pass |
-| patterns/pattern-01.md | Parents question unusual play, attention and habits. | Under 2, parents question how the child responds to people: eye contact, answering sounds, too clingy or too content alone, odd play |
-| patterns/pattern-01.md | Parents need clearer expectations of their child. | Under 2, parents ask whether rolling, walking or talking is late, what counts as a word, and what to expect at this age |
-| patterns/pattern-01.md | Parents worry when sounds or skills disappear. | Under 2, parents ask whether rolling, walking or talking is late, what counts as a word, and what to expect at this age |
-| patterns/pattern-01.md | Parents want comfort and exploration without injury. | Under 2, smaller forms of "is this normal": comfort habits, fears, crying at bath or nappy time, several signs added up |
-| patterns/pattern-01.md | Parents seek reassurance while movement skills emerge. | Under 2, parents ask whether rolling, walking or talking is late, what counts as a word, and what to expect at this age |
-| patterns/pattern-01.md | Parents ask whether fears and sensitivities fade. | Under 2, smaller forms of "is this normal": comfort habits, fears, crying at bath or nappy time, several signs added up |
-| patterns/pattern-01.md | Parents question crying during particular care tasks. | Under 2, smaller forms of "is this normal": comfort habits, fears, crying at bath or nappy time, several signs added up |
-| patterns/pattern-01.md | Parents combine observations into wider developmental fears. | Under 2, smaller forms of "is this normal": comfort habits, fears, crying at bath or nappy time, several signs added up |
-| patterns/pattern-01.md | Parents question loud or unfamiliar vocal sounds. | Under 2, smaller forms of "is this normal": comfort habits, fears, crying at bath or nappy time, several signs added up |
-| patterns/pattern-01.md | A parent worries about food spitting and weight loss. | Under 2, smaller forms of "is this normal": comfort habits, fears, crying at bath or nappy time, several signs added up |
-| patterns/pattern-01.md | Near posts | section title: Next to the niche |
-| patterns/pattern-01.md | Parents question whether difficult or ordinary sleep needs intervention. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents question developmental explanations for feeding and digestion. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents question how skills and movements affect sleep. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents worry sleep quantity could harm development. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents question growth, physical differences and teeth. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents fear injury as mobility develops. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents question activity, imagination and unusual play. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents worry about social responses and participation. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents seek explanations for crying and clinginess. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents question uneven movement and stiffness. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents seek boundaries around soothing and body exploration. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents seek help with practical and movement skills. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents feel defeated by care and fear failure. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents question their child’s memory and emotions. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents question whether sensory fears need help. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents question explanations for tantrums and changed behaviour. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents fear medical events caused unseen brain damage. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents worry about restricted food and nourishment. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Parents question speech changes and delay assessments. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | A parent doubts failed hearing and vision screening. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | A parent marvels at functioning on little sleep. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | A parent wants to stop pinching their child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Other questions concern clothing, travel, reading and bilingualism. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-01.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-01.md | Parents have practised, changed care or sought checks. | Most who ask "is this normal" have already practised, changed the care or had it checked |
-| patterns/pattern-01.md | Other adults leave parents unsure whom to trust. | Parents who ask "is this normal" are unsure whom to trust: the doctor says normal, the family or teacher says not |
-| patterns/pattern-01.md | Parents report paying for care, equipment and toys. | Almost none who ask "is this normal" mention paying: an evaluation, a walker, ear muffs |
-| patterns/pattern-01.md | Parents express fear, guilt, exhaustion, affection and curiosity. | Parents who ask "is this normal" name fear, guilt and exhaustion |
-| patterns/pattern-01.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-01.md | Limits | Limits |
-| patterns-2-3-years/pattern-01.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-01.md | The parent asks whether intense tantrums exceed the usual toddler stage. | At 2 and 3, parents ask whether tantrums, aggression, restlessness or coldness go beyond the usual toddler stage |
-| patterns-2-3-years/pattern-01.md | The parent wonders whether a repeated habit or intense interest will pass. | At 2 and 3, parents ask whether a habit, a fixed interest, a fear, a dislike of clothes or noise, or clinging will pass |
-| patterns-2-3-years/pattern-01.md | The parent asks whether a bodily change is developmental or needs care. | At 2 and 3, smaller forms of "is this normal": the body, growth, running off to strangers |
-| patterns-2-3-years/pattern-01.md | The parent worries about what the child’s emotional responses mean. | At 2 and 3, parents ask whether tantrums, aggression, restlessness or coldness go beyond the usual toddler stage |
-| patterns-2-3-years/pattern-01.md | The parent struggles to reconcile strengths and developmental concerns. | At 2 and 3, parents set the child's strengths against signs of autism, ADHD or a speech delay, often after a teacher, relative or doctor raised it |
-| patterns-2-3-years/pattern-01.md | The parent worries about joining in and speaking socially. | At 2 and 3, parents set the child's strengths against signs of autism, ADHD or a speech delay, often after a teacher, relative or doctor raised it |
-| patterns-2-3-years/pattern-01.md | The parent asks whether communication meets expectations. | At 2 and 3, parents set the child's strengths against signs of autism, ADHD or a speech delay, often after a teacher, relative or doctor raised it |
-| patterns-2-3-years/pattern-01.md | The parent asks how to handle distress over sensations or routine changes. | At 2 and 3, parents ask whether a habit, a fixed interest, a fear, a dislike of clothes or noise, or clinging will pass |
-| patterns-2-3-years/pattern-01.md | The parent questions the child’s need for closeness. | At 2 and 3, parents ask whether a habit, a fixed interest, a fear, a dislike of clothes or noise, or clinging will pass |
-| patterns-2-3-years/pattern-01.md | The parent asks whether activity or inattention needs investigation. | At 2 and 3, parents ask whether tantrums, aggression, restlessness or coldness go beyond the usual toddler stage |
-| patterns-2-3-years/pattern-01.md | The parent wants help stopping injury or damage. | At 2 and 3, parents ask whether tantrums, aggression, restlessness or coldness go beyond the usual toddler stage |
-| patterns-2-3-years/pattern-01.md | The parent questions another adult’s expectations of the child. | At 2 and 3, parents set the child's strengths against signs of autism, ADHD or a speech delay, often after a teacher, relative or doctor raised it |
-| patterns-2-3-years/pattern-01.md | The parent worries that growth measurements signal a problem. | At 2 and 3, smaller forms of "is this normal": the body, growth, running off to strangers |
-| patterns-2-3-years/pattern-01.md | The parent asks whether movement and self-care should be easier. | At 2 and 3, parents set the child's strengths against signs of autism, ADHD or a speech delay, often after a teacher, relative or doctor raised it |
-| patterns-2-3-years/pattern-01.md | The parent wants help understanding new fears. | At 2 and 3, parents ask whether a habit, a fixed interest, a fear, a dislike of clothes or noise, or clinging will pass |
-| patterns-2-3-years/pattern-01.md | The parent wants body boundaries without shame. | At 2 and 3, parents ask whether a habit, a fixed interest, a fear, a dislike of clothes or noise, or clinging will pass |
-| patterns-2-3-years/pattern-01.md | The parent asks whether changed or choppy speech will settle. | At 2 and 3, parents set the child's strengths against signs of autism, ADHD or a speech delay, often after a teacher, relative or doctor raised it |
-| patterns-2-3-years/pattern-01.md | The parent fears a new baby has made the toddler’s behaviour worse. | At 2 and 3, parents ask whether tantrums, aggression, restlessness or coldness go beyond the usual toddler stage |
-| patterns-2-3-years/pattern-01.md | The parent wants safe independence around strangers. | At 2 and 3, smaller forms of "is this normal": the body, growth, running off to strangers |
-| patterns-2-3-years/pattern-01.md | Other: The parent wonders how a toddler remembered nursing. | At 2 and 3, smaller forms of "is this normal": the body, growth, running off to strangers |
-| patterns-2-3-years/pattern-01.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-01.md | The parent asks whether disrupted sleep reflects a developmental change. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-01.md | The parent asks whether physical signs reflect ordinary growth. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-01.md | The parent asks when skills develop and how to help. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-01.md | The parent seeks investigation despite advanced speech. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-01.md | The writer asks which subtle changes made parents suspect a problem. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-01.md | The parent asks whether routines feel like war. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-01.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-01.md | The parent has tried strategies, practice or medical checks. | Most who ask "is this normal" have already practised, changed the care or had it checked |
-| patterns-2-3-years/pattern-01.md | The parent feels guilt, overwhelm or helplessness. | Parents who ask "is this normal" name fear, guilt and exhaustion |
-| patterns-2-3-years/pattern-01.md | The parent hears conflicting judgments and advice from other adults. | Parents who ask "is this normal" are unsure whom to trust: the doctor says normal, the family or teacher says not |
-| patterns-2-3-years/pattern-01.md | The parent reports buying practical items for everyday activities. | Almost none who ask "is this normal" mention paying: an evaluation, a walker, ear muffs |
-| patterns-2-3-years/pattern-01.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-04.md | Limits | Limits |
-| patterns/pattern-04.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-04.md | They want gifts the child will use or keep. | Under 2, parents want toys, gifts, books and audio players the child will really use at this stage |
-| patterns/pattern-04.md | They need safe space as the child becomes mobile. | Under 2, parents change the home as the child starts to move: gates and locks, when to leave the crib, a room the child can use |
-| patterns/pattern-04.md | They need feeding equipment the child can use comfortably. | Under 2, parents want gear that fits the body and the new ability: first shoes, seats, cups, walkers, strollers, car seats, clothes |
-| patterns/pattern-04.md | They want books and learning resources suited to this stage. | Under 2, parents want toys, gifts, books and audio players the child will really use at this stage |
-| patterns/pattern-04.md | They need shoes that fit and allow comfortable movement. | Under 2, parents want gear that fits the body and the new ability: first shoes, seats, cups, walkers, strollers, car seats, clothes |
-| patterns/pattern-04.md | They want toys matched to what their child enjoys. | Under 2, parents want toys, gifts, books and audio players the child will really use at this stage |
-| patterns/pattern-04.md | They ask when to change the sleep space. | Under 2, parents change the home as the child starts to move: gates and locks, when to leave the crib, a room the child can use |
-| patterns/pattern-04.md | They want safe items satisfying chewing and sensory interests. | Under 2, parents want toys, gifts, books and audio players the child will really use at this stage |
-| patterns/pattern-04.md | They want movement equipment that fits now and lasts. | Under 2, parents want gear that fits the body and the new ability: first shoes, seats, cups, walkers, strollers, car seats, clothes |
-| patterns/pattern-04.md | They need seats the baby can safely use and tolerate. | Under 2, parents want gear that fits the body and the new ability: first shoes, seats, cups, walkers, strollers, car seats, clothes |
-| patterns/pattern-04.md | They need outing equipment that fits their growing child. | Under 2, parents want gear that fits the body and the new ability: first shoes, seats, cups, walkers, strollers, car seats, clothes |
-| patterns/pattern-04.md | They ask whether audio players and stories suit this child. | Under 2, parents want toys, gifts, books and audio players the child will really use at this stage |
-| patterns/pattern-04.md | They want equipment letting the child join everyday routines. | Under 2, parents change the home as the child starts to move: gates and locks, when to leave the crib, a room the child can use |
-| patterns/pattern-04.md | They want clothing and swim gear fitting changing bodies. | Under 2, parents want gear that fits the body and the new ability: first shoes, seats, cups, walkers, strollers, car seats, clothes |
-| patterns/pattern-04.md | They question whether another purchase will be worth it. | Under 2, parents want toys, gifts, books and audio players the child will really use at this stage |
-| patterns/pattern-04.md | They want rooms supporting play and growing independence. | Under 2, parents change the home as the child starts to move: gates and locks, when to leave the crib, a room the child can use |
-| patterns/pattern-04.md | They seek open-ended toys for active and imaginative play. | Under 2, parents want toys, gifts, books and audio players the child will really use at this stage |
-| patterns/pattern-04.md | They need toys when activity or caregiving is limited. | Under 2, parents want toys, gifts, books and audio players the child will really use at this stage |
-| patterns/pattern-04.md | They need car seats fitting growth and the next stage. | Under 2, parents want gear that fits the body and the new ability: first shoes, seats, cups, walkers, strollers, car seats, clothes |
-| patterns/pattern-04.md | They question when standing or walking calls for shoes. | Under 2, parents want gear that fits the body and the new ability: first shoes, seats, cups, walkers, strollers, car seats, clothes |
-| patterns/pattern-04.md | They want flotation allowing swimming practice. | Under 2, parents want gear that fits the body and the new ability: first shoes, seats, cups, walkers, strollers, car seats, clothes |
-| patterns/pattern-04.md | Near posts | section title: Next to the niche |
-| patterns/pattern-04.md | They need sleep spaces keeping up with growth and mobility. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They need protection as children defeat existing barriers. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They want resources teaching useful skills without unwanted content. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They need sleepwear accommodating rolling, standing or escaping. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They want practical transport and entertainment for outings. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They want clothing and swim gear permitting comfortable movement. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They want feeding equipment supporting self-drinking and outings. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They need car seats suiting bodies, readiness and daily use. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They ask whether music equipment will suit their child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They struggle to find shoes fitting and protecting feet. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They want cushioning and bedding without compromising sleep safety. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They want toys reflecting real interests and activities. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They want fewer stored toys without losing useful play. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They want lasting toys extending imaginative play. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They want active-play equipment fitting safely in their space. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They need equipment for helping and toileting beyond home setups. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They question whether introducing a comfort object will help. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They want a swim vest permitting arm movement. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | They question buying equipment for a short remaining stage. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | Other requests concern removing adaptations, comfort, stimulation and design. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-04.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-04.md | They have tested gear, adaptations and ordinary alternatives. | Most who ask what to get have already tried products or what they had |
-| patterns/pattern-04.md | Other people influence what they acquire and when. | In one post in four about what to get, someone else shapes the choice: daycare, a dentist, family, ads |
-| patterns/pattern-04.md | They report buying toys and practical developmental gear. | One post in twelve about what to get names something already bought: toys, teethers, cups, clothes |
-| patterns/pattern-04.md | They express overwhelm, worry and frustration about choosing gear. | One post in four about what to get names a feeling, mostly being overwhelmed by the choice |
-| patterns/pattern-04.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-04.md | Limits | Limits |
-| patterns-2-3-years/pattern-04.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-04.md | Parents want toys that stay interesting. | At 2 and 3, parents want toys, ready-made activities, books, apps and shows that hold the child's interest |
-| patterns-2-3-years/pattern-04.md | Parents want activities ready to use. | At 2 and 3, parents want toys, ready-made activities, books, apps and shows that hold the child's interest |
-| patterns-2-3-years/pattern-04.md | Parents and gift-givers want lasting presents. | At 2 and 3, parents want toys, ready-made activities, books, apps and shows that hold the child's interest |
-| patterns-2-3-years/pattern-04.md | Parents want devices for learning and communication. | At 2 and 3, parents want toys, ready-made activities, books, apps and shows that hold the child's interest |
-| patterns-2-3-years/pattern-04.md | Parents want safe, practical beds. | At 2 and 3, parents ask about beds, leaving the crib, cups and chairs that still work, and products that ease washing and teeth |
-| patterns-2-3-years/pattern-04.md | Parents seek stories at their child’s level. | At 2 and 3, parents want toys, ready-made activities, books, apps and shows that hold the child's interest |
-| patterns-2-3-years/pattern-04.md | Parents buy for children’s existing interests. | At 2 and 3, parents want toys, ready-made activities, books, apps and shows that hold the child's interest |
-| patterns-2-3-years/pattern-04.md | Parents want equipment for active outings and play. | At 2 and 3, parents want gear for an active child out of doors: bikes, climbing, floats, shoes, a stroller that still fits, a harness |
-| patterns-2-3-years/pattern-04.md | Parents need transport suited to size and outings. | At 2 and 3, parents want gear for an active child out of doors: bikes, climbing, floats, shoes, a stroller that still fits, a harness |
-| patterns-2-3-years/pattern-04.md | Parents hesitate to give up good crib sleep. | At 2 and 3, parents ask about beds, leaving the crib, cups and chairs that still work, and products that ease washing and teeth |
-| patterns-2-3-years/pattern-04.md | Parents need feeding equipment that still works. | At 2 and 3, parents ask about beds, leaving the crib, cups and chairs that still work, and products that ease washing and teeth |
-| patterns-2-3-years/pattern-04.md | Parents want comfortable footwear for play and weather. | At 2 and 3, parents want gear for an active child out of doors: bikes, climbing, floats, shoes, a stroller that still fits, a harness |
-| patterns-2-3-years/pattern-04.md | Parents want shows they feel comfortable using. | At 2 and 3, parents want toys, ready-made activities, books, apps and shows that hold the child's interest |
-| patterns-2-3-years/pattern-04.md | Parents weigh bike readiness, fit and cost. | At 2 and 3, parents want gear for an active child out of doors: bikes, climbing, floats, shoes, a stroller that still fits, a harness |
-| patterns-2-3-years/pattern-04.md | Parents want flotation gear for pool play. | At 2 and 3, parents want gear for an active child out of doors: bikes, climbing, floats, shoes, a stroller that still fits, a harness |
-| patterns-2-3-years/pattern-04.md | Parents seek products that ease care routines. | At 2 and 3, parents ask about beds, leaving the crib, cups and chairs that still work, and products that ease washing and teeth |
-| patterns-2-3-years/pattern-04.md | Parents seek guidance for new family stages. | At 2 and 3, parents want toys, ready-made activities, books, apps and shows that hold the child's interest |
-| patterns-2-3-years/pattern-04.md | Parents need potty-training items that fit. | At 2 and 3, parents ask about beds, leaving the crib, cups and chairs that still work, and products that ease washing and teeth |
-| patterns-2-3-years/pattern-04.md | A parent needs a harness for running off. | At 2 and 3, parents want gear for an active child out of doors: bikes, climbing, floats, shoes, a stroller that still fits, a harness |
-| patterns-2-3-years/pattern-04.md | A parent wants an accessible, organized bedroom. | At 2 and 3, parents ask about beds, leaving the crib, cups and chairs that still work, and products that ease washing and teeth |
-| patterns-2-3-years/pattern-04.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-04.md | Parents want to preserve good crib sleep. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | Some speakers promote digital development resources. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | Parents want safeguards that withstand growing abilities. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | Parents seek calmer apps and safer device content. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | Parents want usable book recommendations. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | Parents weigh travel equipment’s fit and cost. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | Parents want sleep clothing suited to abilities. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | A parent needs small potty-training underwear. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | A parent wants evidence about pillows and development. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | An expectant parent compares adaptable play gyms. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | A parent wants a lighter school backpack. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | A parent wants containment for beach outings. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-04.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-04.md | Parents have tried activities, products and routines. | Most who ask what to get have already tried products or what they had |
-| patterns-2-3-years/pattern-04.md | Other people shape parents’ choices. | In one post in four about what to get, someone else shapes the choice: daycare, a dentist, family, ads |
-| patterns-2-3-years/pattern-04.md | Parents describe guilt, exhaustion and worry. | One post in four about what to get names a feeling, mostly being overwhelmed by the choice |
-| patterns-2-3-years/pattern-04.md | Speakers buy toys, gifts and equipment. | One post in twelve about what to get names something already bought: toys, teethers, cups, clothes |
-| patterns-2-3-years/pattern-04.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-02.md | Limits | Limits |
-| patterns/pattern-02.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-02.md | Parents run out of ideas for ordinary days. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Parents want celebrations and memories suited to young children. | Under 2, parents want outings and occasions that work with a baby: the first trips out, a first birthday, a holiday |
-| patterns/pattern-02.md | Parents struggle to make outings possible. | Under 2, parents want outings and occasions that work with a baby: the first trips out, a first birthday, a holiday |
-| patterns/pattern-02.md | Parents exchange play ideas built around children’s interests. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Parents keep switching activities to prevent fussing. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Parents need alternatives when going outside is difficult. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Parents worry their activities are not enough for development. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Parents need children occupied to meet their own needs. | Under 2, parents need the child occupied so they can work, wash or rest, and some say the days bore them |
-| patterns/pattern-02.md | Parents seek outings their child can enjoy. | Under 2, parents want outings and occasions that work with a baby: the first trips out, a first birthday, a holiday |
-| patterns/pattern-02.md | Parents want a manageable daily routine. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Parents question how much attention and independence to allow. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Parents want music and screens they can enjoy too. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Parents want to enjoy the day themselves. | Under 2, parents need the child occupied so they can work, wash or rest, and some say the days bore them |
-| patterns/pattern-02.md | Parents need play their bodies can manage. | Under 2, parents need the child occupied so they can work, wash or rest, and some say the days bore them |
-| patterns/pattern-02.md | Parents want safe exploration without constant hovering. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Parents struggle to meet siblings’ different needs. | Under 2, parents need the child occupied so they can work, wash or rest, and some say the days bore them |
-| patterns/pattern-02.md | Parents want activities that match their child’s energy. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Parents need entertainment during journeys and ceremonies. | Under 2, parents want outings and occasions that work with a baby: the first trips out, a first birthday, a holiday |
-| patterns/pattern-02.md | Parents want reading to fit their child. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Parents question which toys and plans hold attention. | Under 2, parents run out of things to do, fear the day is not enough for development, and want a plan that tells them what to do |
-| patterns/pattern-02.md | Near posts | section title: Next to the niche |
-| patterns/pattern-02.md | Parents need sleep or quiet time to regain breathing room. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents need time for work and care. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents miss enjoyment and a life of their own. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents need support with emotional distress. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents need movement and entertainment during travel. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents expect outings and holidays to require hard work. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents want children to play without constant prompting. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents share homemade and product-based play ideas. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents want activities that support developmental progress. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents want play when pain or fatigue limits energy. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents weigh outdoor access against other family needs. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents find unconventional ways to use children’s energy. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents want to enjoy shared reading. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents juggle mobile babies and older children’s needs. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents want organised play spaces and prepared activities. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents need routines that fit meals and childcare. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents wonder when children can enjoy watching live sports. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Parents seek softer television they can enjoy too. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Other parents discuss clothes and a caring dog. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-02.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-02.md | Parents try varied play and ways to share time. | Most who ask what to do all day already try many kinds of play and routine |
-| patterns/pattern-02.md | Parents receive help and advice that may not fit. | Four in ten who ask what to do all day mention other people: help, or being told to enjoy it |
-| patterns/pattern-02.md | Parents pay for toys, equipment, outings and childcare. | Few who ask what to do all day mention paying, and those mostly for toys the child then ignores |
-| patterns/pattern-02.md | Parents describe guilt, boredom and exhaustion alongside love. | Half who ask what to do all day name guilt, boredom or exhaustion |
-| patterns/pattern-02.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-02.md | Limits | Limits |
-| patterns-2-3-years/pattern-02.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-02.md | They need fresh activities because familiar play no longer fills the day. | At 2 and 3, familiar play no longer fills the day, and parents ask for fresh activities, shows and ways to teach |
-| patterns-2-3-years/pattern-02.md | They seek connection through shared activities. | At 2 and 3, parents look for outings, rituals and shared activities the child can manage |
-| patterns-2-3-years/pattern-02.md | They question whether outings are accessible, safe and suitable. | At 2 and 3, parents look for outings, rituals and shared activities the child can manage |
-| patterns-2-3-years/pattern-02.md | They compare daily routines and ask whether they are doing enough. | At 2 and 3, familiar play no longer fills the day, and parents ask for fresh activities, shows and ways to teach |
-| patterns-2-3-years/pattern-02.md | They want memorable rituals their small child can join. | At 2 and 3, parents look for outings, rituals and shared activities the child can manage |
-| patterns-2-3-years/pattern-02.md | They need the child occupied during necessary tasks and rest. | At 2 and 3, the child wants the parent in every game, and parents want an hour to themselves |
-| patterns-2-3-years/pattern-02.md | They struggle with constant demands to join or direct play. | At 2 and 3, the child wants the parent in every game, and parents want an hour to themselves |
-| patterns-2-3-years/pattern-02.md | They ask which shows, songs or background media fit life with their child. | At 2 and 3, familiar play no longer fills the day, and parents ask for fresh activities, shows and ways to teach |
-| patterns-2-3-years/pattern-02.md | They need play that accommodates physical limits. | At 2 and 3, the child wants the parent in every game, and parents want an hour to themselves |
-| patterns-2-3-years/pattern-02.md | They need to keep the older child engaged while caring for a baby. | At 2 and 3, the child wants the parent in every game, and parents want an hour to themselves |
-| patterns-2-3-years/pattern-02.md | They want to support the child’s learning and reading in the right way. | At 2 and 3, familiar play no longer fills the day, and parents ask for fresh activities, shows and ways to teach |
-| patterns-2-3-years/pattern-02.md | They struggle to sustain play and want time for themselves. | At 2 and 3, the child wants the parent in every game, and parents want an hour to themselves |
-| patterns-2-3-years/pattern-02.md | They want to replace screen time with activities they can sustain. | At 2 and 3, familiar play no longer fills the day, and parents ask for fresh activities, shows and ways to teach |
-| patterns-2-3-years/pattern-02.md | They need entertainment during travel and meals out. | At 2 and 3, parents look for outings, rituals and shared activities the child can manage |
-| patterns-2-3-years/pattern-02.md | They question when to interrupt or stop offering quiet time. | At 2 and 3, the child wants the parent in every game, and parents want an hour to themselves |
-| patterns-2-3-years/pattern-02.md | They want to involve the child in chores without making every task harder. | At 2 and 3, familiar play no longer fills the day, and parents ask for fresh activities, shows and ways to teach |
-| patterns-2-3-years/pattern-02.md | They ask whether pretend fighting should be joined in or redirected. | At 2 and 3, familiar play no longer fills the day, and parents ask for fresh activities, shows and ways to teach |
-| patterns-2-3-years/pattern-02.md | Other posts concern a promised outing, a free app and fictional toddler humor. | At 2 and 3, familiar play no longer fills the day, and parents ask for fresh activities, shows and ways to teach |
-| patterns-2-3-years/pattern-02.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-02.md | They want to support the child’s learning and reading in the right way. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-02.md | They struggle with constant demands to join or direct play. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-02.md | They struggle to sustain play and want time for themselves. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-02.md | They want to teach sharing at outings without crossing another family’s food rules. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-02.md | They praise fathers who play, care and avoid repeating abusive treatment. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-02.md | They value staying home with the child but feel lost without work and independence. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-02.md | They want to encourage physical activity when the older child’s social life moves online. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-02.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-02.md | They have tried routines, toys and activities with mixed results. | Most who ask what to do all day already try many kinds of play and routine |
-| patterns-2-3-years/pattern-02.md | They encounter advice, disagreements and practical limits from other people. | Four in ten who ask what to do all day mention other people: help, or being told to enjoy it |
-| patterns-2-3-years/pattern-02.md | They report spending on membership and toys in only two posts. | Few who ask what to do all day mention paying, and those mostly for toys the child then ignores |
-| patterns-2-3-years/pattern-02.md | They describe strain and guilt as well as joy and gratitude. | Half who ask what to do all day name guilt, boredom or exhaustion |
-| patterns-2-3-years/pattern-02.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-09.md | Limits | Limits |
-| patterns/pattern-09.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-09.md | The parent wants daycare crying to ease. | Under 2, parents want the crying at daycare to ease, ask how to prepare the separation, and doubt the child is comforted there |
-| patterns/pattern-09.md | The parent wants protection and boundaries around peers. | Under 2, parents want the child safe among other children, and ask how much contact with other babies is enough |
-| patterns/pattern-09.md | The parent wants suitable classes. | Under 2, parents question baby classes and baby swimming: too much demanded, unclear purpose, or whether to wait |
-| patterns/pattern-09.md | The parent wants care suited to this child. | Under 2, parents want the crying at daycare to ease, ask how to prepare the separation, and doubt the child is comforted there |
-| patterns/pattern-09.md | The parent wants to prepare for separation. | Under 2, parents want the crying at daycare to ease, ask how to prepare the separation, and doubt the child is comforted there |
-| patterns/pattern-09.md | The parent weighs group learning against staying home. | Under 2, parents question baby classes and baby swimming: too much demanded, unclear purpose, or whether to wait |
-| patterns/pattern-09.md | The parent questions baby swimming’s purpose and safety. | Under 2, parents question baby classes and baby swimming: too much demanded, unclear purpose, or whether to wait |
-| patterns/pattern-09.md | The parent doubts daycare gives enough comfort. | Under 2, parents want the crying at daycare to ease, ask how to prepare the separation, and doubt the child is comforted there |
-| patterns/pattern-09.md | The parent worries peer contact is insufficient. | Under 2, parents want the child safe among other children, and ask how much contact with other babies is enough |
-| patterns/pattern-09.md | The parent finds home life harder after childcare. | Under 2, parents want the crying at daycare to ease, ask how to prepare the separation, and doubt the child is comforted there |
-| patterns/pattern-09.md | The parent wants suitable classmates and familiar friends. | Under 2, parents want the child safe among other children, and ask how much contact with other babies is enough |
-| patterns/pattern-09.md | The parent wants a slower introduction. | Under 2, parents want the crying at daycare to ease, ask how to prepare the separation, and doubt the child is comforted there |
-| patterns/pattern-09.md | The parent celebrates daycare learning and enjoyment. | Under 2, parents want the crying at daycare to ease, ask how to prepare the separation, and doubt the child is comforted there |
-| patterns/pattern-09.md | The parent wants contact with daycare friends’ parents. | Under 2, parents want the child safe among other children, and ask how much contact with other babies is enough |
-| patterns/pattern-09.md | The parent prefers relaxed groups to forced enthusiasm. | Under 2, parents question baby classes and baby swimming: too much demanded, unclear purpose, or whether to wait |
-| patterns/pattern-09.md | The parent questions the child’s social style. | Under 2, parents want the child safe among other children, and ask how much contact with other babies is enough |
-| patterns/pattern-09.md | The parent wants a closer sibling bond. | Under 2, parents want the child safe among other children, and ask how much contact with other babies is enough |
-| patterns/pattern-09.md | The parent wants meaningful nursery updates. | Under 2, parents want the crying at daycare to ease, ask how to prepare the separation, and doubt the child is comforted there |
-| patterns/pattern-09.md | Near posts | section title: Next to the niche |
-| patterns/pattern-09.md | The parent weighs developmental fit alongside safety. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent weighs social learning against home time. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent questions swimming lessons’ distress and value. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent wants safety, inclusion and self-advocacy. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent wants enjoyable activities without excessive pressure. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent needs reliable childcare and respite. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent questions classroom teaching and staffing. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent grieves losing familiar time together. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent prepares for first separation. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent questions basic care and emotional expectations. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent struggles with sleep disrupted by activities. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent struggles with playdate expectations. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent seeks childcare after distressing attempts. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent wants clear goodbyes and engaged caregivers. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent credits daycare with confidence and growth. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent fears adult isolation limits the child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent wants care logs and class explanations. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | The parent wants to prepare preschool skills. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | Other | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-09.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-09.md | The parent has tried care, outings or practical adjustments. | Nine in ten who write about daycare, classes or other children have tried something: a gradual start, practice at home |
-| patterns/pattern-09.md | The parent receives pressure alongside support from others. | In three of four posts about daycare, classes or other children, staff, relatives or other parents press or reassure |
-| patterns/pattern-09.md | The parent reports paying for swimming, nursery or class gifts. | Paying for care, lessons or classes is named more at 2 and 3 than under 2 |
-| patterns/pattern-09.md | The parent names guilt, distress, anger or social discomfort. | Seven in ten who write about daycare, classes or other children name guilt, distress or anger |
-| patterns/pattern-09.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-09.md | Limits | Limits |
-| patterns-2-3-years/pattern-09.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-09.md | Parents want easier daycare goodbyes. | At 2 and 3, parents choose a preschool, ask how much of it the child needs, prepare the start, and judge the care, some of it as neglect |
-| patterns-2-3-years/pattern-09.md | Parents question inadequate care. | At 2 and 3, parents choose a preschool, ask how much of it the child needs, prepare the start, and judge the care, some of it as neglect |
-| patterns-2-3-years/pattern-09.md | Parents seek suitable schools. | At 2 and 3, parents choose a preschool, ask how much of it the child needs, prepare the start, and judge the care, some of it as neglect |
-| patterns-2-3-years/pattern-09.md | Parents question distressing classes. | At 2 and 3, parents ask whether to keep up lessons the child fears, and what a child this age can learn in them |
-| patterns-2-3-years/pattern-09.md | Parents weigh preschool against home. | At 2 and 3, parents choose a preschool, ask how much of it the child needs, prepare the start, and judge the care, some of it as neglect |
-| patterns-2-3-years/pattern-09.md | Parents ask about school preparation. | At 2 and 3, parents choose a preschool, ask how much of it the child needs, prepare the start, and judge the care, some of it as neglect |
-| patterns-2-3-years/pattern-09.md | Parents want protection from rough children. | At 2 and 3, parents want the child safe from rough children, and work at friendships, sharing and being left out |
-| patterns-2-3-years/pattern-09.md | Parents question lessons’ value. | At 2 and 3, parents ask whether to keep up lessons the child fears, and what a child this age can learn in them |
-| patterns-2-3-years/pattern-09.md | Parents work to arrange friendships. | At 2 and 3, parents want the child safe from rough children, and work at friendships, sharing and being left out |
-| patterns-2-3-years/pattern-09.md | Parents want sociability without pressure. | At 2 and 3, parents want the child safe from rough children, and work at friendships, sharing and being left out |
-| patterns-2-3-years/pattern-09.md | Parents want sharing alongside boundaries. | At 2 and 3, parents want the child safe from rough children, and work at friendships, sharing and being left out |
-| patterns-2-3-years/pattern-09.md | Parents worry about exclusion. | At 2 and 3, parents want the child safe from rough children, and work at friendships, sharing and being left out |
-| patterns-2-3-years/pattern-09.md | Parents weigh classmates against teachers. | At 2 and 3, parents choose a preschool, ask how much of it the child needs, prepare the start, and judge the care, some of it as neglect |
-| patterns-2-3-years/pattern-09.md | Parents want clearer caregiver reports. | At 2 and 3, parents choose a preschool, ask how much of it the child needs, prepare the start, and judge the care, some of it as neglect |
-| patterns-2-3-years/pattern-09.md | Parents want cooperation with groups. | At 2 and 3, parents choose a preschool, ask how much of it the child needs, prepare the start, and judge the care, some of it as neglect |
-| patterns-2-3-years/pattern-09.md | Parents appreciate school support. | At 2 and 3, parents choose a preschool, ask how much of it the child needs, prepare the start, and judge the care, some of it as neglect |
-| patterns-2-3-years/pattern-09.md | A parent dreads their child pushing peers away. | At 2 and 3, parents want the child safe from rough children, and work at friendships, sharing and being left out |
-| patterns-2-3-years/pattern-09.md | Parents raise other questions about transitions, language and siblings. | At 2 and 3, parents want the child safe from rough children, and work at friendships, sharing and being left out |
-| patterns-2-3-years/pattern-09.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-09.md | Parents question school staffing and teaching. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | Parents weigh readiness against disruption. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | Parents want activities fitting family life. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | Writers question education’s purpose. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | Writers promote developmental promises. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | Parents consider less school attendance. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | Parents question forcing participation. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | Parents want activity instead of screens. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | A parent wants preschool nap cooperation. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | A parent seeks help for an excluded sixth-grader. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | A parent wants less friendship-organising responsibility. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | A parent fears the first daycare goodbye. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | A parent considers delaying daycare for travel. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | A mother wants confidence using preschool. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | A mother feels caregiving delays independence. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | A parent questions later childhood costs. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | A student teacher wants warmth and child-led learning. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | A bullied student seeks school advice. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | A parent wants to help teachers. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-09.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-09.md | Parents have tried preparation and routines. | Nine in ten who write about daycare, classes or other children have tried something: a gradual start, practice at home |
-| patterns-2-3-years/pattern-09.md | Parents encounter others’ advice and decisions. | In three of four posts about daycare, classes or other children, staff, relatives or other parents press or reassure |
-| patterns-2-3-years/pattern-09.md | Parents pay for care, classes or equipment. | Paying for care, lessons or classes is named more at 2 and 3 than under 2 |
-| patterns-2-3-years/pattern-09.md | Parents name distress and gratitude. | Seven in ten who write about daycare, classes or other children name guilt, distress or anger |
-| patterns-2-3-years/pattern-09.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-11.md | Limits | Limits |
-| patterns/pattern-11.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-11.md | They want gentle potty practice before full training. | Under 2, parents ask whether the child is ready and when to start: early signs, gentle practice, a new baby on the way |
-| patterns/pattern-11.md | They cannot tell whether early signs mean readiness. | Under 2, parents ask whether the child is ready and when to start: early signs, gentle practice, a new baby on the way |
-| patterns/pattern-11.md | They weigh training against a new baby and other transitions. | Under 2, parents ask whether the child is ready and when to start: early signs, gentle practice, a new baby on the way |
-| patterns/pattern-11.md | They find childcare conflicts with their potty routine. | Under 2, daycare rules and outings get in the way of the potty routine |
-| patterns/pattern-11.md | They struggle to turn cues into timely toileting. | Under 2, parents who have started meet late cues, accidents and refusal to sit, and ask whether to go on |
-| patterns/pattern-11.md | They question continuing when training brings accidents or resistance. | Under 2, parents who have started meet late cues, accidents and refusal to sit, and ask whether to go on |
-| patterns/pattern-11.md | They question other people’s instructions about starting age. | Under 2, parents ask whether the child is ready and when to start: early signs, gentle practice, a new baby on the way |
-| patterns/pattern-11.md | They struggle to fit training around outings and interruptions. | Under 2, daycare rules and outings get in the way of the potty routine |
-| patterns/pattern-11.md | They hear potty requests but meet resistance to sitting. | Under 2, parents who have started meet late cues, accidents and refusal to sit, and ask whether to go on |
-| patterns/pattern-11.md | They ask whether training underwear is worth buying. | Under 2, parents ask whether the child is ready and when to start: early signs, gentle practice, a new baby on the way |
-| patterns/pattern-11.md | They want potty requests to stop consuming the day. | Under 2, parents who have started meet late cues, accidents and refusal to sit, and ask whether to go on |
-| patterns/pattern-11.md | They find underwear disrupts otherwise successful toileting. | Under 2, parents who have started meet late cues, accidents and refusal to sit, and ask whether to go on |
-| patterns/pattern-11.md | They want bath-time pooping to stop becoming routine. | Under 2, parents who have started meet late cues, accidents and refusal to sit, and ask whether to go on |
-| patterns/pattern-11.md | They feel unsettled as potty learning changes the routine. | Under 2, parents ask whether the child is ready and when to start: early signs, gentle practice, a new baby on the way |
-| patterns/pattern-11.md | They need separate help with pooping despite successful peeing. | Under 2, parents who have started meet late cues, accidents and refusal to sit, and ask whether to go on |
-| patterns/pattern-11.md | Near posts | section title: Next to the niche |
-| patterns/pattern-11.md | They ask what readiness means and when others trained. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They want a workable way to start or motivate training. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They seek a way back after potty progress reverses. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They celebrate progress after finding something that helped. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They need a plan for toileting away from home. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They need clothing and toilet equipment that work practically. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They question continuing amid accidents and resistance. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They need separate help with poop after pee improves. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They weigh training before birth against managing a newborn. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They want limits on potty trips without denying bodily needs. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They still rely on reminders or get unproductive sits. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They vent about training feeling hard and messy. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They want less cleanup after toileting. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They want to teach toileting with limited speech. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They find underwear undoes pantsless success. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They need training to allow errands and outdoor play. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They worry that dry nights never seem closer. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They question starting training during illness and antibiotics. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They want to know when to stop potty rewards. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | They also recount infant diarrhea or dispute a removed meme. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-11.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-11.md | They have tried practice, methods or preparation for potty learning. | Nearly everyone writing about the potty has tried methods: naked days, a schedule, rewards, a break |
-| patterns/pattern-11.md | They receive conflicting advice and help from other people. | Half who write about the potty are told by others when to start, and the others do not agree |
-| patterns/pattern-11.md | They report buying potty equipment and protective underwear. | One potty post in twelve names a purchase: a potty or seat, training underwear, pull-ups, rewards |
-| patterns/pattern-11.md | They feel unprepared, pressured or overwhelmed by potty learning. | Parents writing about the potty name frustration, pressure and guilt, more at 2 and 3 than under 2 |
-| patterns/pattern-11.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-11.md | Limits | Limits |
-| patterns-2-3-years/pattern-11.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-11.md | They need potty learning to work across caregivers. | At 2 and 3, the potty has to work for other people too: at daycare, by a preschool deadline, on outings, in public toilets |
-| patterns-2-3-years/pattern-11.md | They want to recover lost potty progress. | At 2 and 3, training is stuck: the child refuses, holds it in, loses the progress made, and poop is a problem of its own |
-| patterns-2-3-years/pattern-11.md | They struggle to fit starting potty training around family life. | At 2 and 3, smaller forms about the potty: where to start, dry nights, the parent's own anger, how much to help |
-| patterns-2-3-years/pattern-11.md | They face a separate hurdle with potty poops. | At 2 and 3, training is stuck: the child refuses, holds it in, loses the progress made, and poop is a problem of its own |
-| patterns-2-3-years/pattern-11.md | They keep meeting refusal despite trying several methods. | At 2 and 3, training is stuck: the child refuses, holds it in, loses the progress made, and poop is a problem of its own |
-| patterns-2-3-years/pattern-11.md | They cannot get their child to release on the potty. | At 2 and 3, training is stuck: the child refuses, holds it in, loses the progress made, and poop is a problem of its own |
-| patterns-2-3-years/pattern-11.md | They face school deadlines for toilet independence. | At 2 and 3, the potty has to work for other people too: at daycare, by a preschool deadline, on outings, in public toilets |
-| patterns-2-3-years/pattern-11.md | They question whether to pause an overwhelming training attempt. | At 2 and 3, training is stuck: the child refuses, holds it in, loses the progress made, and poop is a problem of its own |
-| patterns-2-3-years/pattern-11.md | They keep cleaning poop from clothes or nap diapers. | At 2 and 3, training is stuck: the child refuses, holds it in, loses the progress made, and poop is a problem of its own |
-| patterns-2-3-years/pattern-11.md | They want toileting to fit outings and daily routines. | At 2 and 3, the potty has to work for other people too: at daycare, by a preschool deadline, on outings, in public toilets |
-| patterns-2-3-years/pattern-11.md | They struggle with painful holding and repeated cleanup. | At 2 and 3, training is stuck: the child refuses, holds it in, loses the progress made, and poop is a problem of its own |
-| patterns-2-3-years/pattern-11.md | They want dry sleep without exhausting night routines. | At 2 and 3, smaller forms about the potty: where to start, dry nights, the parent's own anger, how much to help |
-| patterns-2-3-years/pattern-11.md | They worry their reactions or delays hurt potty learning. | At 2 and 3, smaller forms about the potty: where to start, dry nights, the parent's own anger, how much to help |
-| patterns-2-3-years/pattern-11.md | They lose naked potty success when clothes go on. | At 2 and 3, training is stuck: the child refuses, holds it in, loses the progress made, and poop is a problem of its own |
-| patterns-2-3-years/pattern-11.md | They want their child to stop playing before accidents. | At 2 and 3, training is stuck: the child refuses, holds it in, loses the progress made, and poop is a problem of its own |
-| patterns-2-3-years/pattern-11.md | They want public toilet visits without panic. | At 2 and 3, the potty has to work for other people too: at daycare, by a preschool deadline, on outings, in public toilets |
-| patterns-2-3-years/pattern-11.md | They question how much toileting help to give. | At 2 and 3, smaller forms about the potty: where to start, dry nights, the parent's own anger, how much to help |
-| patterns-2-3-years/pattern-11.md | They want potty teaching that suits their child’s communication. | At 2 and 3, smaller forms about the potty: where to start, dry nights, the parent's own anger, how much to help |
-| patterns-2-3-years/pattern-11.md | They share progress after adapting their approach. | At 2 and 3, training is stuck: the child refuses, holds it in, loses the progress made, and poop is a problem of its own |
-| patterns-2-3-years/pattern-11.md | Other: they offer satire or professional criticism about potty learning. | At 2 and 3, smaller forms about the potty: where to start, dry nights, the parent's own anger, how much to help |
-| patterns-2-3-years/pattern-11.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-11.md | They want sleep back during toileting and other changes. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-11.md | They promote expert potty advice and support resources. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-11.md | They want bowel relief before potty learning. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-11.md | Fathers question which public restroom to enter with daughters. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-11.md | A mother seeks reassurance about a male teacher’s toileting duties. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-11.md | A parent wants overnight protection against soaked bedding. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-11.md | A parent fears retrying after misjudging potty readiness. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-11.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-11.md | They try prompts, rewards and changes of approach. | Nearly everyone writing about the potty has tried methods: naked days, a schedule, rewards, a break |
-| patterns-2-3-years/pattern-11.md | They receive conflicting advice and demands about potty learning. | Half who write about the potty are told by others when to start, and the others do not agree |
-| patterns-2-3-years/pattern-11.md | They buy potty equipment, clothing, incentives and diapers. | One potty post in twelve names a purchase: a potty or seat, training underwear, pull-ups, rewards |
-| patterns-2-3-years/pattern-11.md | They name frustration, anxiety and guilt alongside some optimism. | Parents writing about the potty name frustration, pressure and guilt, more at 2 and 3 than under 2 |
-| patterns-2-3-years/pattern-11.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-05.md | Limits | Limits |
-| patterns/pattern-05.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-05.md | They weigh screen risks against learning and respite. | Under 2, parents weigh the harm of screens against the break and the learning they give |
-| patterns/pattern-05.md | They fear crying, scares or anger leave lasting harm. | Under 2, parents fear lasting harm from what they did: crying left unanswered, anger, time apart, too much comforting, a seat, a feeding choice |
-| patterns/pattern-05.md | They fear separation or changed care damages their bond. | Under 2, parents fear lasting harm from what they did: crying left unanswered, anger, time apart, too much comforting, a seat, a feeding choice |
-| patterns/pattern-05.md | They doubt their daily activities and routines are enough. | Under 2, parents fear they are not doing enough: too little enrichment, tummy time, talking, outings or attention |
-| patterns/pattern-05.md | They fear competing demands leave too little attention. | Under 2, parents fear they are not doing enough: too little enrichment, tummy time, talking, outings or attention |
-| patterns/pattern-05.md | They blame their parenting for slower milestones. | Under 2, parents fear they are not doing enough: too little enrichment, tummy time, talking, outings or attention |
-| patterns/pattern-05.md | They feel guilty letting their baby play or wait alone. | Under 2, parents fear they are not doing enough: too little enrichment, tummy time, talking, outings or attention |
-| patterns/pattern-05.md | They fear positioning or soothing harms physical development. | Under 2, parents fear lasting harm from what they did: crying left unanswered, anger, time apart, too much comforting, a seat, a feeding choice |
-| patterns/pattern-05.md | They fear too little movement holds their baby back. | Under 2, parents fear they are not doing enough: too little enrichment, tummy time, talking, outings or attention |
-| patterns/pattern-05.md | They fear comforting their child has created dependence. | Under 2, parents fear lasting harm from what they did: crying left unanswered, anger, time apart, too much comforting, a seat, a feeding choice |
-| patterns/pattern-05.md | They fear their words and example teach unwanted habits. | Under 2, parents fear lasting harm from what they did: crying left unanswered, anger, time apart, too much comforting, a seat, a feeding choice |
-| patterns/pattern-05.md | They fear feeding or health choices could damage development. | Under 2, parents fear lasting harm from what they did: crying left unanswered, anger, time apart, too much comforting, a seat, a feeding choice |
-| patterns/pattern-05.md | They fear home care or limited outings impair sociability. | Under 2, parents fear they are not doing enough: too little enrichment, tummy time, talking, outings or attention |
-| patterns/pattern-05.md | They worry they talk or read too little. | Under 2, parents fear they are not doing enough: too little enrichment, tummy time, talking, outings or attention |
-| patterns/pattern-05.md | They blame themselves for temperament or changed responses. | Under 2, parents fear they are not doing enough: too little enrichment, tummy time, talking, outings or attention |
-| patterns/pattern-05.md | They fear multiple languages confuse or delay speech. | Under 2, parents fear lasting harm from what they did: crying left unanswered, anger, time apart, too much comforting, a seat, a feeding choice |
-| patterns/pattern-05.md | Near posts | section title: Next to the niche |
-| patterns/pattern-05.md | They fear comfort or help prevents independence. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear unanswered crying or sleep training harms attachment. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear passing on habits, fears or emotional burdens. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear exhaustion or distress makes their care inadequate. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear time apart will weaken their bond. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They weigh digital exposure against lost skills or stimulation. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear too little sleep or disrupted rhythms harm development. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear feeding choices impair growth, skills or connection. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They doubt their everyday care and routines are enough. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear exposures, treatment or equipment cause hidden harm. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear frightening interactions damage trust or emotional development. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They question when help or discomfort supports independence. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear multiple languages will delay or confuse communication. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They feel guilty leaving a content child occupied alone. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear parental separation harms their child’s future. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear a sibling divides attention too far. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They question whether closeness or protection changes sociability. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear vaccination could harm development. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They reassure parents that imperfect care can be enough. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They fear reflux care limits movement and learning. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | They blame themselves for unfavourable skill comparisons. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | Other: they question family size and caregiver trust. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-05.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-05.md | They already try activities, soothing and care changes. | Nearly all who fear doing harm are already trying: reading, activities, changed routines, apologies |
-| patterns/pattern-05.md | They hear warnings and criticism about their choices. | Most who fear doing harm have been warned or criticised by a partner, relatives, doctors or what they read |
-| patterns/pattern-05.md | They report purchases for care, activities and family life. | Few who fear doing harm mention paying: sensory materials, carriers, an app, streaming, a doula |
-| patterns/pattern-05.md | They describe guilt, fear and exhaustion. | More than eight in ten who fear doing harm name guilt, fear or exhaustion |
-| patterns/pattern-05.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-05.md | Limits | Limits |
-| patterns-2-3-years/pattern-05.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-05.md | They need screens to get through the day and wonder how much is too much. | At 2 and 3, parents use screens to get through the day and ask how much is too much |
-| patterns-2-3-years/pattern-05.md | They fear their anger has damaged the child and want to repair it. | At 2 and 3, parents fear their anger, an absence, daycare or a hard event has hurt the child, and want to repair it |
-| patterns-2-3-years/pattern-05.md | They fear teaching too little, too early or incorrectly. | At 2 and 3, parents fear teaching the wrong thing: too little or too early, a spoiled child or a pushover, praise that backfires |
-| patterns-2-3-years/pattern-05.md | They want closeness and generosity without raising a pushover or a spoiled child. | At 2 and 3, parents fear teaching the wrong thing: too little or too early, a spoiled child or a pushover, praise that backfires |
-| patterns-2-3-years/pattern-05.md | They fear daycare or preschool will hurt the child psychologically. | At 2 and 3, parents fear their anger, an absence, daycare or a hard event has hurt the child, and want to repair it |
-| patterns-2-3-years/pattern-05.md | They want to explain frightening changes without overwhelming the child. | At 2 and 3, parents fear their anger, an absence, daycare or a hard event has hurt the child, and want to repair it |
-| patterns-2-3-years/pattern-05.md | They worry their well-meant responses teach an unintended message. | At 2 and 3, parents fear teaching the wrong thing: too little or too early, a spoiled child or a pushover, praise that backfires |
-| patterns-2-3-years/pattern-05.md | They want control over videos without removing screens completely. | At 2 and 3, parents use screens to get through the day and ask how much is too much |
-| patterns-2-3-years/pattern-05.md | They question whether staying screen-free protects or deprives the child. | At 2 and 3, parents use screens to get through the day and ask how much is too much |
-| patterns-2-3-years/pattern-05.md | They fear an extended absence will feel like abandonment. | At 2 and 3, parents fear their anger, an absence, daycare or a hard event has hurt the child, and want to repair it |
-| patterns-2-3-years/pattern-05.md | They fear their choices caused speech difficulties or developmental signs. | At 2 and 3, parents fear teaching the wrong thing: too little or too early, a spoiled child or a pushover, praise that backfires |
-| patterns-2-3-years/pattern-05.md | They judge themselves for missing a daily outdoor trip. | At 2 and 3, parents fear teaching the wrong thing: too little or too early, a spoiled child or a pushover, praise that backfires |
-| patterns-2-3-years/pattern-05.md | They question using fear to secure bedtime cooperation. | At 2 and 3, parents fear their anger, an absence, daycare or a hard event has hurt the child, and want to repair it |
-| patterns-2-3-years/pattern-05.md | They want to remove a pacifier without emotional harm. | At 2 and 3, parents fear their anger, an absence, daycare or a hard event has hurt the child, and want to repair it |
-| patterns-2-3-years/pattern-05.md | They want to end shared showers at the right developmental stage. | At 2 and 3, parents fear teaching the wrong thing: too little or too early, a spoiled child or a pushover, praise that backfires |
-| patterns-2-3-years/pattern-05.md | Other: They share research about screen harms rather than their own experience. | At 2 and 3, parents use screens to get through the day and ask how much is too much |
-| patterns-2-3-years/pattern-05.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-05.md | They want to break inherited parenting patterns and build a warmer relationship. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They want to comfort the child at sleep without preventing independence. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They fear their anger will leave lasting damage and want more patience. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They question which screens to exclude and which might be useful. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They fear another parent’s reactions or couple conflict teach harmful lessons. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They feel guilty about limited attention even when they provide activities. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They fear their work choice denies the child time, resources or a role model. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They fear both food pressure and insufficient eating will harm growth. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They question whether school screens teach and seek alternatives. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They regret school decisions that upset the child or disrupt transition. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They blame possible exposures for physical or brain harm. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They fear changing or abandoning naps will harm sleep or growth. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They seek evidence against claims that routine healthcare harms development. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They fear childcare separation harms attachment despite needing respite. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They want to explain paternity without repeating their own hurt. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They wonder whether few parental friendships set a poor example. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They want discipline after a technology disaster to avoid trauma. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They say they plan to abandon the family to avoid raising a gamer. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | They wonder whether an only child loses something essential without a sibling. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-05.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-05.md | They already try practical changes, explanations and professional help. | Nearly all who fear doing harm are already trying: reading, activities, changed routines, apologies |
-| patterns-2-3-years/pattern-05.md | Other people add pressure, criticism or harm, and sometimes practical support. | Most who fear doing harm have been warned or criticised by a partner, relatives, doctors or what they read |
-| patterns-2-3-years/pattern-05.md | They report paying for streaming, food pouches, books and doula support. | Few who fear doing harm mention paying: sensory materials, carriers, an app, streaming, a doula |
-| patterns-2-3-years/pattern-05.md | They describe guilt, regret, grief and feeling overwhelmed. | More than eight in ten who fear doing harm name guilt, fear or exhaustion |
-| patterns-2-3-years/pattern-05.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-08.md | Limits | Limits |
-| patterns/pattern-08.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-08.md | They find the child's noises and mischief funny. | Under 2, parents laugh at the child's noises, mischief, favourites and will |
-| patterns/pattern-08.md | They feel loved when the child seeks them out. | Under 2, parents feel loved when the child seeks them out, enjoy the child more as it answers back, and grieve the baby that is passing |
-| patterns/pattern-08.md | They enjoy growth and grieve passing babyhood. | Under 2, parents feel loved when the child seeks them out, enjoy the child more as it answers back, and grieve the baby that is passing |
-| patterns/pattern-08.md | They enjoy parenting more as interaction grows. | Under 2, parents feel loved when the child seeks them out, enjoy the child more as it answers back, and grieve the baby that is passing |
-| patterns/pattern-08.md | They celebrate and decode new words and signs. | Under 2, parents celebrate firsts and new skills: a smile, a tooth, standing, a first word, a skill they feared would never come |
-| patterns/pattern-08.md | They want to understand and support remarkable abilities. | Under 2, parents celebrate firsts and new skills: a smile, a tooth, standing, a first word, a skill they feared would never come |
-| patterns/pattern-08.md | They enjoy discovering the child's particular favourites. | Under 2, parents laugh at the child's noises, mischief, favourites and will |
-| patterns/pattern-08.md | They delight in will and imitation despite surprises. | Under 2, parents laugh at the child's noises, mischief, favourites and will |
-| patterns/pattern-08.md | They celebrate receiving first smiles and laughs. | Under 2, parents celebrate firsts and new skills: a smile, a tooth, standing, a first word, a skill they feared would never come |
-| patterns/pattern-08.md | They marvel at new physical milestones. | Under 2, parents celebrate firsts and new skills: a smile, a tooth, standing, a first word, a skill they feared would never come |
-| patterns/pattern-08.md | They celebrate skills they feared might never come. | Under 2, parents celebrate firsts and new skills: a smile, a tooth, standing, a first word, a skill they feared would never come |
-| patterns/pattern-08.md | They enjoy new abilities and face new worries. | Under 2, parents celebrate firsts and new skills: a smile, a tooth, standing, a first word, a skill they feared would never come |
-| patterns/pattern-08.md | They celebrate small skills that make care easier. | Under 2, parents celebrate firsts and new skills: a smile, a tooth, standing, a first word, a skill they feared would never come |
-| patterns/pattern-08.md | They wonder whether today's easy temperament will last. | Under 2, parents feel loved when the child seeks them out, enjoy the child more as it answers back, and grieve the baby that is passing |
-| patterns/pattern-08.md | They reclaim time through the child's independent play. | Under 2, parents celebrate firsts and new skills: a smile, a tooth, standing, a first word, a skill they feared would never come |
-| patterns/pattern-08.md | Near posts | section title: Next to the niche |
-| patterns/pattern-08.md | They enjoy speech expanding in unexpected ways. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They hope new sleep independence will last. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They take pride in teaching and shared learning. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They feel proud and need sleep. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They love the child's progress while struggling themselves. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They need feeding guidance despite happy behaviour and milestones. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They feel chosen and comforted by affection. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They weigh another child against the stage they now enjoy. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They enjoy the child's particular interests and preferences. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They enjoy growth and grieve fading babyhood. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They celebrate everyday independence that eases care. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They need support even while enjoying progress. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They laugh at new behaviour despite its physical impact. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They cherish child–pet affection while missing their earlier pet bond. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They treasure new affection while managing its consequences. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They find parenting more rewarding as responses emerge. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | They question parenting's contribution to good behaviour. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-08.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-08.md | They have tried care, play, teaching, research or treatment. | Behind much of the delight is something the parent did: teaching, practice, therapy |
-| patterns/pattern-08.md | They receive help, advice and reactions from other people. | In four of ten posts of delight other people appear: praising, helping, or dismissing |
-| patterns/pattern-08.md | They report acquiring clothes, Play-Doh or a costume. | Almost no post of delight mentions a purchase: clothes, Play-Doh, a costume, tracing books |
-| patterns/pattern-08.md | They express pride, love and relief alongside grief or worry. | Posts of delight name pride, love and relief, with grief at growing up beside them |
-| patterns/pattern-08.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-08.md | Limits | Limits |
-| patterns-2-3-years/pattern-08.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-08.md | The parent enjoys the surprising explanations their child gives the world. | At 2 and 3, parents delight in what the child says: explanations of the world, imaginary worlds, talking back, phrases copied from adults |
-| patterns-2-3-years/pattern-08.md | The parent enjoys games, music and interests they can share with their child. | At 2 and 3, parents are proud of the child's character: choosing them, comforting others, kindness, speaking up, calming down |
-| patterns-2-3-years/pattern-08.md | The parent enjoys the imaginary worlds their child builds from ordinary things. | At 2 and 3, parents delight in what the child says: explanations of the world, imaginary worlds, talking back, phrases copied from adults |
-| patterns-2-3-years/pattern-08.md | The parent celebrates speech progress after worrying about how little their child could say. | At 2 and 3, parents delight in what the child says: explanations of the world, imaginary worlds, talking back, phrases copied from adults |
-| patterns-2-3-years/pattern-08.md | The parent marvels at what their child remembers, understands or creates. | At 2 and 3, parents delight in what the child says: explanations of the world, imaginary worlds, talking back, phrases copied from adults |
-| patterns-2-3-years/pattern-08.md | The parent laughs when their child talks back or gets around an instruction. | At 2 and 3, parents delight in what the child says: explanations of the world, imaginary worlds, talking back, phrases copied from adults |
-| patterns-2-3-years/pattern-08.md | The parent feels loved when their child chooses or trusts them. | At 2 and 3, parents are proud of the child's character: choosing them, comforting others, kindness, speaking up, calming down |
-| patterns-2-3-years/pattern-08.md | The parent hears familiar people and phrases coming back through their child. | At 2 and 3, parents delight in what the child says: explanations of the world, imaginary worlds, talking back, phrases copied from adults |
-| patterns-2-3-years/pattern-08.md | The parent is moved when their child notices distress and offers comfort. | At 2 and 3, parents are proud of the child's character: choosing them, comforting others, kindness, speaking up, calming down |
-| patterns-2-3-years/pattern-08.md | The parent celebrates their child doing more to care for themselves or the home. | At 2 and 3, parents celebrate the child doing things alone, laugh at the mess, and feel sad that the baby is gone |
-| patterns-2-3-years/pattern-08.md | The parent feels sad as their child leaves babyhood behind. | At 2 and 3, parents celebrate the child doing things alone, laugh at the mess, and feel sad that the baby is gone |
-| patterns-2-3-years/pattern-08.md | The parent laughs at the odd and messy things their child does. | At 2 and 3, parents celebrate the child doing things alone, laugh at the mess, and feel sad that the baby is gone |
-| patterns-2-3-years/pattern-08.md | The parent sees their child learning to manage feelings through their example. | At 2 and 3, parents are proud of the child's character: choosing them, comforting others, kindness, speaking up, calming down |
-| patterns-2-3-years/pattern-08.md | The parent is proud when their child shows kindness or speaks up for themselves. | At 2 and 3, parents are proud of the child's character: choosing them, comforting others, kindness, speaking up, calming down |
-| patterns-2-3-years/pattern-08.md | The parent is delighted to discover their child can enjoy playing without them. | At 2 and 3, parents celebrate the child doing things alone, laugh at the mess, and feel sad that the baby is gone |
-| patterns-2-3-years/pattern-08.md | The parent deliberately looks for good in a toddler stage they find hard. | At 2 and 3, parents celebrate the child doing things alone, laugh at the mess, and feel sad that the baby is gone |
-| patterns-2-3-years/pattern-08.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-08.md | The parent is proud of their child’s effort and progress in learning. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-08.md | The parent celebrates a bedtime change that helps their child settle. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-08.md | The parent loves raising this child but is uncertain about having another. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-08.md | The parent enjoys seeing their child’s creative work develop. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-08.md | The parent grieves leaving earlier stages of childhood behind. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-08.md | The parent finds that reading with their child brings back grief. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-08.md | The parent celebrates their child following a repeated safety lesson. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-08.md | The parent is overwhelmed when their child begins saying “I love you.” | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-08.md | The parent celebrates feeding progress after a difficult beginning. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-08.md | The parent enjoys their child’s growing skills but struggles to care for themselves. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-08.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-08.md | The parent has tried teaching, practice, routines or therapy. | Behind much of the delight is something the parent did: teaching, practice, therapy |
-| patterns-2-3-years/pattern-08.md | The parent encounters other people’s concern, praise, help or dismissal. | In four of ten posts of delight other people appear: praising, helping, or dismissing |
-| patterns-2-3-years/pattern-08.md | The parent reports buying learning books or supplies to organise the home. | Almost no post of delight mentions a purchase: clothes, Play-Doh, a costume, tracing books |
-| patterns-2-3-years/pattern-08.md | The parent expresses pride, love or relief alongside harder feelings. | Posts of delight name pride, love and relief, with grief at growing up beside them |
-| patterns-2-3-years/pattern-08.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-07.md | Limits | Limits |
-| patterns/pattern-07.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-07.md | The parent keeps offering food that barely gets eaten. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | The parent struggles to move beyond purées. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | The parent seeks help with latch, sucking and milk flow. | Under 2, parents of young babies need help with latch and sucking, and need the baby to take milk from someone else |
-| patterns/pattern-07.md | The parent fears offering solids. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | The parent needs another person to give milk. | Under 2, parents of young babies need help with latch and sucking, and need the baby to take milk from someone else |
-| patterns/pattern-07.md | The parent needs a cup the child can actually operate. | Under 2, parents need a cup the child can work, and a way off the bottle that keeps the comfort |
-| patterns/pattern-07.md | The parent needs solids to replace milk. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | The parent sees milk refused from otherwise usable cups. | Under 2, parents need a cup the child can work, and a way off the bottle that keeps the comfort |
-| patterns/pattern-07.md | The parent wants to stop bottles without losing comfort. | Under 2, parents need a cup the child can work, and a way off the bottle that keeps the comfort |
-| patterns/pattern-07.md | The parent questions readiness for solids. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | The parent worries when previously accepted food is refused. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | The parent worries about teaching dependence on being fed. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | The parent asks when utensils should replace hands. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | The parent needs help starting solids. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | The parent needs foods suited to the baby’s skills. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | The parent wants drinking beyond playful sips. | Under 2, parents need a cup the child can work, and a way off the bottle that keeps the comfort |
-| patterns/pattern-07.md | The parent wants chewing and slower bites. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | The parent wants calmer practice at meals. | Under 2, parents do not know how to start solids, fear choking, and then the food does not go in: the baby plays, gags on texture, or eats only when fed |
-| patterns/pattern-07.md | Near posts | section title: Next to the niche |
-| patterns/pattern-07.md | The parent needs milk accepted away from the breast. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent faces latch problems alongside wider feeding concerns. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent needs meals matching limited eating skills. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent asks about portions and schedules. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent fears a medical problem is limiting eating. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent struggles when earlier eating success disappears. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent wants to remove comfort bottles without distress. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent doubts readiness for solids. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent fears dropping milk before solids are sufficient. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent wants cup teaching that works in daily life. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent offers meals that yield only a few bites. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent struggles to get enough water drunk. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent wants a clear order for introducing solids. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent fears undoing a habit of feeding the child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | The parent makes a game of a difficult meal. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | Other: the parent’s main concern extends beyond eating skills. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-07.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-07.md | The parent keeps adjusting feeding and practising. | Nearly every parent writing about eating and drinking keeps trying new cups, bottles and ways |
-| patterns/pattern-07.md | The parent hears conflicting advice and deadlines. | Half the parents of under-2s writing about eating are given advice and deadlines, and the advice conflicts |
-| patterns/pattern-07.md | The parent buys equipment, food and private help. | One post in eleven about eating and drinking names a purchase: bottles, cups, baby food, a feeding therapist |
-| patterns/pattern-07.md | The parent feels fear, guilt and exhaustion. | Six in ten writing about eating and drinking name fear, guilt or exhaustion |
-| patterns/pattern-07.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-07.md | Limits | Limits |
-| patterns-2-3-years/pattern-07.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-07.md | The parent wants to end comfort bottles even though the child can already drink from cups. | At 2, the child can drink from a cup but will not give up the bottle, and parents ask whether to stop it at once |
-| patterns-2-3-years/pattern-07.md | The parent wants to replace bottles with cups but the child refuses the alternatives. | At 2, the child can drink from a cup but will not give up the bottle, and parents ask whether to stop it at once |
-| patterns-2-3-years/pattern-07.md | The parent wants to teach straw drinking after attempts have failed. | At 2, the child can drink from a cup but will not give up the bottle, and parents ask whether to stop it at once |
-| patterns-2-3-years/pattern-07.md | The parent wants independent eating after hospital stays made feeding the child a habit. | At 2, parents still feed a child who can feed himself, or fear he will choke on what he stuffs in |
-| patterns-2-3-years/pattern-07.md | The parent needs a breastfed baby to accept bottles and asks what else to try. | Five feeding posts found in the second reading are about babies of 2 to 4 months: bottle refusal, latch, pumping |
-| patterns-2-3-years/pattern-07.md | The parent wonders whether feeding a formerly independent child provides connection. | At 2, parents still feed a child who can feed himself, or fear he will choke on what he stuffs in |
-| patterns-2-3-years/pattern-07.md | The parent wants direct breastfeeding to work because pumping is wearing them down. | Five feeding posts found in the second reading are about babies of 2 to 4 months: bottle refusal, latch, pumping |
-| patterns-2-3-years/pattern-07.md | The parent shares a later move from bottles to breastfeeding to challenge early pressure. | Five feeding posts found in the second reading are about babies of 2 to 4 months: bottle refusal, latch, pumping |
-| patterns-2-3-years/pattern-07.md | The parent wants a bottle flow that lets the baby feed without falling asleep or choking. | Five feeding posts found in the second reading are about babies of 2 to 4 months: bottle refusal, latch, pumping |
-| patterns-2-3-years/pattern-07.md | The parent fears choking when a capable eater stuffs too much food into the mouth. | At 2, parents still feed a child who can feed himself, or fear he will choke on what he stuffs in |
-| patterns-2-3-years/pattern-07.md | The parent questions choking warnings after seeing other parents offer whole meat sticks. | At 2, parents still feed a child who can feed himself, or fear he will choke on what he stuffs in |
-| patterns-2-3-years/pattern-07.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-07.md | The parent wants more food accepted but worries about withholding alternatives. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-07.md | The parent wants possible allergy investigated after feeding improved and then became uncomfortable. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-07.md | The parent wants direct breastfeeding to work because pumping is wearing them down. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-07.md | The parent asks whether painful newborn breastfeeding means the latch needs help or feeding should change. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-07.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-07.md | Parents have already changed feeding techniques, equipment or routines. | Nearly every parent writing about eating and drinking keeps trying new cups, bottles and ways |
-| patterns-2-3-years/pattern-07.md | Parents receive feeding advice and pressure, and ask family to help with feeds. | Half the parents of under-2s writing about eating are given advice and deadlines, and the advice conflicts |
-| patterns-2-3-years/pattern-07.md | One parent has bought more than fifty kinds of cup without displacing the bottle. | One post in eleven about eating and drinking names a purchase: bottles, cups, baby food, a feeding therapist |
-| patterns-2-3-years/pattern-07.md | Parents describe fear and strain around feeding, alongside curiosity and hope. | Six in ten writing about eating and drinking name fear, guilt or exhaustion |
-| patterns-2-3-years/pattern-07.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-06.md | Limits | Limits |
-| patterns/pattern-06.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-06.md | Parents feel rejected when the other parent receives the affection they want. | Under 2, the parent who is not preferred feels rejected, unable to soothe their own baby, and fears the bond was damaged |
-| patterns/pattern-06.md | Parents cannot get a break when the child demands their presence. | Under 2, the preferred parent cannot get a break, share the nights or leave the house |
-| patterns/pattern-06.md | Caregivers feel displaced or caught between adults when a relative is preferred. | Under 2, the parent who is not preferred feels rejected, unable to soothe their own baby, and fears the bond was damaged |
-| patterns/pattern-06.md | Parents want to support a partner who feels rejected. | Under 2, parents look for ways to help the child accept the other parent, a grandparent or a nanny |
-| patterns/pattern-06.md | Parents want to share bedtime or night waking again. | Under 2, the preferred parent cannot get a break, share the nights or leave the house |
-| patterns/pattern-06.md | Parents fear that a difficult start or shared care damaged attachment. | Under 2, the parent who is not preferred feels rejected, unable to soothe their own baby, and fears the bond was damaged |
-| patterns/pattern-06.md | Parents feel unable to comfort a baby whom others can soothe. | Under 2, the parent who is not preferred feels rejected, unable to soothe their own baby, and fears the bond was damaged |
-| patterns/pattern-06.md | Parents feel overlooked when their baby smiles or performs skills for others. | Under 2, the parent who is not preferred feels rejected, unable to soothe their own baby, and fears the bond was damaged |
-| patterns/pattern-06.md | Parents want to preserve or rebuild their bond across absences. | Under 2, the preferred parent cannot get a break, share the nights or leave the house |
-| patterns/pattern-06.md | Parents want their baby to accept the other parent’s comfort. | Under 2, parents look for ways to help the child accept the other parent, a grandparent or a nanny |
-| patterns/pattern-06.md | Caregivers want the child to accept a familiar relative they reject. | Under 2, parents look for ways to help the child accept the other parent, a grandparent or a nanny |
-| patterns/pattern-06.md | Parents say care goes well until the preferred parent appears. | Under 2, the preferred parent cannot get a break, share the nights or leave the house |
-| patterns/pattern-06.md | Parents fear leaving because separations bring prolonged distress. | Under 2, the preferred parent cannot get a break, share the nights or leave the house |
-| patterns/pattern-06.md | Nursing parents feel wanted for milk while missing other affection. | Under 2, the parent who is not preferred feels rejected, unable to soothe their own baby, and fears the bond was damaged |
-| patterns/pattern-06.md | Parents are unsure when to intervene in the other parent’s soothing. | Under 2, parents look for ways to help the child accept the other parent, a grandparent or a nanny |
-| patterns/pattern-06.md | Parents feel displaced when their child appears to prefer childcare staff. | Under 2, the parent who is not preferred feels rejected, unable to soothe their own baby, and fears the bond was damaged |
-| patterns/pattern-06.md | Parents find affection or soothing success after feeling rejected. | Under 2, the parent who is not preferred feels rejected, unable to soothe their own baby, and fears the bond was damaged |
-| patterns/pattern-06.md | Parents worry about their own connection to a child who prefers others. | Under 2, the parent who is not preferred feels rejected, unable to soothe their own baby, and fears the bond was damaged |
-| patterns/pattern-06.md | A parent questions whether a new nanny can bond while family intervene. | Under 2, parents look for ways to help the child accept the other parent, a grandparent or a nanny |
-| patterns/pattern-06.md | Near posts | section title: Next to the niche |
-| patterns/pattern-06.md | Parents want to share bedtime or night waking again. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | Parents feel unable to settle a baby whom others settle faster. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | Parents cannot get a break when the child demands their presence. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | Fathers miss affection when their child chooses mom. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | A mother fears that birth and feeding difficulties damaged attachment. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | A parent feels shut out when offering help with evening crying. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | A mother wants to manage her emotions when her child calls for dad. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | A parent fears a trip because the child screams for her at bedtime. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | A parent considers ending night-nanny care to receive nighttime affection. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | A parent wonders whether attachment will allow working from home with shared care. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | A father waits for his daughter to recognise and appreciate him. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | A father misses sex and intimacy while struggling to bond with the baby. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-06.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-06.md | Parents try shared care, soothing and repeated contact to build comfort. | Nine in ten whose child prefers someone else have tried to change it |
-| patterns/pattern-06.md | Other adults’ help and comments shape parents’ experience of preference. | Other adults are in nearly every post about a child's preference: helping, gloating, explaining |
-| patterns/pattern-06.md | Parents mention nanny care, purses or unspecified purchases. | The few purchases named where a child prefers someone else are not bought to solve it: a nanny, a trip, purses |
-| patterns/pattern-06.md | Parents describe rejection, resentment or exhaustion alongside love and pride. | Nearly nine in ten whose child prefers someone else name rejection, jealousy, shame or exhaustion |
-| patterns/pattern-06.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-06.md | Limits | Limits |
-| patterns-2-3-years/pattern-06.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-06.md | The parent feels unloved despite doing the daily care. | At 2 and 3, the parent who is not preferred hears it said aloud, and explains it by who sets the limits, a pregnancy, work or illness |
-| patterns-2-3-years/pattern-06.md | The parent thinks fewer limits make another adult more appealing. | At 2 and 3, the parent who is not preferred hears it said aloud, and explains it by who sets the limits, a pregnancy, work or illness |
-| patterns-2-3-years/pattern-06.md | The parent struggles to share care or separate briefly. | At 2 and 3, the preferred parent cannot hand over bedtime or go away, and some are pregnant again |
-| patterns-2-3-years/pattern-06.md | The parent needs help coping with the child’s rejecting words. | At 2 and 3, the parent who is not preferred hears it said aloud, and explains it by who sets the limits, a pregnancy, work or illness |
-| patterns-2-3-years/pattern-06.md | The preferred parent wants the rejected partner to feel wanted. | At 2 and 3, the child's preference becomes a matter between the adults: a partner to reassure or convince, grandparents who are strangers |
-| patterns-2-3-years/pattern-06.md | The father or new caregiver wants to build a bond. | At 2 and 3, the parent who is not preferred hears it said aloud, and explains it by who sets the limits, a pregnancy, work or illness |
-| patterns-2-3-years/pattern-06.md | The father enjoys time alone together but is rejected around mother. | At 2 and 3, the parent who is not preferred hears it said aloud, and explains it by who sets the limits, a pregnancy, work or illness |
-| patterns-2-3-years/pattern-06.md | The mother fears managing another baby while being the only acceptable caregiver. | At 2 and 3, the preferred parent cannot hand over bedtime or go away, and some are pregnant again |
-| patterns-2-3-years/pattern-06.md | The mother fears pregnancy or a new baby is weakening their closeness. | At 2 and 3, the parent who is not preferred hears it said aloud, and explains it by who sets the limits, a pregnancy, work or illness |
-| patterns-2-3-years/pattern-06.md | The mother worries illness or demanding work has damaged the bond. | At 2 and 3, the parent who is not preferred hears it said aloud, and explains it by who sets the limits, a pregnancy, work or illness |
-| patterns-2-3-years/pattern-06.md | The parent feels hurt when the child prefers grandparents to home. | At 2 and 3, the parent who is not preferred hears it said aloud, and explains it by who sets the limits, a pregnancy, work or illness |
-| patterns-2-3-years/pattern-06.md | The parent needs to prepare the child for overnight separation. | At 2 and 3, the preferred parent cannot hand over bedtime or go away, and some are pregnant again |
-| patterns-2-3-years/pattern-06.md | The parent wants the partner to trust their care. | At 2 and 3, the child's preference becomes a matter between the adults: a partner to reassure or convince, grandparents who are strangers |
-| patterns-2-3-years/pattern-06.md | The mother repeats care her husband already gave to calm their child. | At 2 and 3, the preferred parent cannot hand over bedtime or go away, and some are pregnant again |
-| patterns-2-3-years/pattern-06.md | The caregiver is exhausted by the child wanting a largely absent parent. | At 2 and 3, the parent who is not preferred hears it said aloud, and explains it by who sets the limits, a pregnancy, work or illness |
-| patterns-2-3-years/pattern-06.md | The parent wants grandparents to become familiar enough to care for the child. | At 2 and 3, the child's preference becomes a matter between the adults: a partner to reassure or convince, grandparents who are strangers |
-| patterns-2-3-years/pattern-06.md | The mother accepts dad’s appeal but questions the tantrums when he returns. | At 2 and 3, the preferred parent cannot hand over bedtime or go away, and some are pregnant again |
-| patterns-2-3-years/pattern-06.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-06.md | The father seeks help regulating his hurt at the child’s rejecting words. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-06.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-06.md | The parent tries shared care, special time and explanations. | Nine in ten whose child prefers someone else have tried to change it |
-| patterns-2-3-years/pattern-06.md | The parent gets help, conflicting explanations or resistance from other adults. | Other adults are in nearly every post about a child's preference: helping, gloating, explaining |
-| patterns-2-3-years/pattern-06.md | The parent reports ordinary purchases and relatives’ spending. | The few purchases named where a child prefers someone else are not bought to solve it: a nanny, a trip, purses |
-| patterns-2-3-years/pattern-06.md | The parent feels rejected, jealous, guilty or overwhelmed. | Nearly nine in ten whose child prefers someone else name rejection, jealousy, shame or exhaustion |
-| patterns-2-3-years/pattern-06.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-12.md | Limits | Limits |
-| patterns/pattern-12.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-12.md | Parents need workable movement and positioning practice at home. | Under 2, the known problem is often of the body: late movement, a tight neck, a helmet, feeding that does not work, serious medical news |
-| patterns/pattern-12.md | Parents wait for delayed speech or understanding to catch up. | Under 2, parents wait for speech to catch up, notice more missing skills, ask whether it is autism, and doubt what assessment and therapy show |
-| patterns/pattern-12.md | Parents notice additional missing skills during existing care. | Under 2, parents wait for speech to catch up, notice more missing skills, ask whether it is autism, and doubt what assessment and therapy show |
-| patterns/pattern-12.md | Parents wonder whether delays and other behaviours mean autism. | Under 2, parents wait for speech to catch up, notice more missing skills, ask whether it is autism, and doubt what assessment and therapy show |
-| patterns/pattern-12.md | Parents blame themselves or fear blame for the delay. | Under 2, parents of a child with a delay blame themselves, are hurt by comparisons, struggle to get therapy, and want the child included |
-| patterns/pattern-12.md | Parents question helmet necessity and worry about wearing one. | Under 2, the known problem is often of the body: late movement, a tight neck, a helmet, feeding that does not work, serious medical news |
-| patterns/pattern-12.md | Parents need solids to become a workable source of nutrition. | Under 2, the known problem is often of the body: late movement, a tight neck, a helmet, feeding that does not work, serious medical news |
-| patterns/pattern-12.md | Parents find assessment results hard to reconcile with home life. | Under 2, parents wait for speech to catch up, notice more missing skills, ask whether it is autism, and doubt what assessment and therapy show |
-| patterns/pattern-12.md | Parents want stories of delayed movement eventually improving. | Under 2, the known problem is often of the body: late movement, a tight neck, a helmet, feeding that does not work, serious medical news |
-| patterns/pattern-12.md | Parents want more ways to encourage speech and gestures. | Under 2, parents wait for speech to catch up, notice more missing skills, ask whether it is autism, and doubt what assessment and therapy show |
-| patterns/pattern-12.md | Parents face uncertain futures after serious medical news. | Under 2, the known problem is often of the body: late movement, a tight neck, a helmet, feeding that does not work, serious medical news |
-| patterns/pattern-12.md | Parents question what speech therapy is accomplishing. | Under 2, parents wait for speech to catch up, notice more missing skills, ask whether it is autism, and doubt what assessment and therapy show |
-| patterns/pattern-12.md | Parents want clearer instructions and reassurance about torticollis. | Under 2, the known problem is often of the body: late movement, a tight neck, a helmet, feeding that does not work, serious medical news |
-| patterns/pattern-12.md | Parents need milk feeding to work despite oral difficulties. | Under 2, the known problem is often of the body: late movement, a tight neck, a helmet, feeding that does not work, serious medical news |
-| patterns/pattern-12.md | Parents struggle to obtain or keep therapy. | Under 2, parents of a child with a delay blame themselves, are hurt by comparisons, struggle to get therapy, and want the child included |
-| patterns/pattern-12.md | Parents find comparisons with other children painful. | Under 2, parents of a child with a delay blame themselves, are hurt by comparisons, struggle to get therapy, and want the child included |
-| patterns/pattern-12.md | Parents want care and friendships to include their child. | Under 2, parents of a child with a delay blame themselves, are hurt by comparisons, struggle to get therapy, and want the child included |
-| patterns/pattern-12.md | Parents ask whether hearing or oral conditions explain delayed speech. | Under 2, parents wait for speech to catch up, notice more missing skills, ask whether it is autism, and doubt what assessment and therapy show |
-| patterns/pattern-12.md | A parent wants their caregiving role respected. | Under 2, parents of a child with a delay blame themselves, are hurt by comparisons, struggle to get therapy, and want the child included |
-| patterns/pattern-12.md | Other concerns leave parents seeking explanations or next steps. | Under 2, the known problem is often of the body: late movement, a tight neck, a helmet, feeding that does not work, serious medical news |
-| patterns/pattern-12.md | Near posts | section title: Next to the niche |
-| patterns/pattern-12.md | Parents need relief from exhausting caregiving. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Parents grieve expected babyhood or regret another child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Parents struggle with milk feeds despite trying many changes. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Parents struggle to make solids work. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Caregivers share aids or activities they found helpful. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Caregivers want sleep to work around developmental needs. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Parents want family visits and childcare to accommodate needs. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Parents want adults and institutions to protect their child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Parents weigh work and family plans around care needs. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Parents want friendship and an identity beyond caregiving. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Parents question which therapy approach will suit their child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | A parent wants to stop pumping but feels guilty. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | A parent seeks candid accounts of possible speech apraxia. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | A parent wants help encouraging independent walking. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | A father feels blamed and misrepresented by an evaluator. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | A parent wants understanding for imperfect responses to aggression. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | A parent wonders whether speech delay and repetition mean autism. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | A parent wants to understand apparently contradictory assessment scores. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Other worries concern teething, a surgical splint and lymph nodes. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-12.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-12.md | Parents have already tried home practice and professional treatment. | All but three parents of a child with a known delay already practise at home or use professional treatment |
-| patterns/pattern-12.md | Parents receive conflicting advice and sometimes feel undermined. | Professionals disagree with each other and with what parents of a child with a delay see at home |
-| patterns/pattern-12.md | Parents report paying for therapy, equipment and helmets. | A few parents of a child with a delay name what they pay: therapy by the session, a helmet, osteopathy, materials |
-| patterns/pattern-12.md | Parents describe fear, grief and helplessness alongside love. | Three in four parents of a child with a delay name fear, grief, guilt or exhaustion |
-| patterns/pattern-12.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-12.md | Limits | Limits |
-| patterns-2-3-years/pattern-12.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-12.md | They want to know when their child’s speech will catch up. | At 2 and 3, parents of a late talker ask when speech will catch up, and feel they are failing when practice at home does not work |
-| patterns-2-3-years/pattern-12.md | They want daily life with their child to feel less exhausting. | At 2 and 3, daily life and preschool with a child in therapy wear parents down: refusal, aggression, hard changes of routine |
-| patterns-2-3-years/pattern-12.md | They want to know which therapy to choose and what happens there. | At 2 and 3, parents ask which therapy to choose, what happens in it, and whether a new behaviour needs another assessment |
-| patterns-2-3-years/pattern-12.md | They wonder whether new troubling behavior needs another assessment. | At 2 and 3, parents ask which therapy to choose, what happens in it, and whether a new behaviour needs another assessment |
-| patterns-2-3-years/pattern-12.md | They feel they are failing when home speech practice does not work. | At 2 and 3, parents of a late talker ask when speech will catch up, and feel they are failing when practice at home does not work |
-| patterns-2-3-years/pattern-12.md | They want to ease changes in preschool or family routines. | At 2 and 3, daily life and preschool with a child in therapy wear parents down: refusal, aggression, hard changes of routine |
-| patterns-2-3-years/pattern-12.md | They seek help for daycare aggression largely absent at home. | At 2 and 3, daily life and preschool with a child in therapy wear parents down: refusal, aggression, hard changes of routine |
-| patterns-2-3-years/pattern-12.md | They want their child to keep wearing orthotics around friends. | At 2 and 3, daily life and preschool with a child in therapy wear parents down: refusal, aggression, hard changes of routine |
-| patterns-2-3-years/pattern-12.md | They want their child prepared to stay safe in therapy without them. | At 2 and 3, parents ask which therapy to choose, what happens in it, and whether a new behaviour needs another assessment |
-| patterns-2-3-years/pattern-12.md | They worry a phone is becoming their toddler’s way to calm down. | At 2 and 3, daily life and preschool with a child in therapy wear parents down: refusal, aggression, hard changes of routine |
-| patterns-2-3-years/pattern-12.md | They fear constant eating will harm their child’s relationship with food. | At 2 and 3, daily life and preschool with a child in therapy wear parents down: refusal, aggression, hard changes of routine |
-| patterns-2-3-years/pattern-12.md | They ask how unusual their speech-delayed child’s letter skills are. | At 2 and 3, parents of a late talker ask when speech will catch up, and feel they are failing when practice at home does not work |
-| patterns-2-3-years/pattern-12.md | They want a speech explanation without making childhood entirely therapy. | At 2 and 3, parents of a late talker ask when speech will catch up, and feel they are failing when practice at home does not work |
-| patterns-2-3-years/pattern-12.md | They want an accurate assessment without holding back their child’s skills. | At 2 and 3, parents ask which therapy to choose, what happens in it, and whether a new behaviour needs another assessment |
-| patterns-2-3-years/pattern-12.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-12.md | They struggle to fit work and family hopes around support needs. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-12.md | They want sleep to become less distressing or fit new care. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-12.md | They wonder whether travel or daycare can meet their toddler’s needs. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-12.md | They seek reassurance about literacy intervention despite reading at home. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-12.md | They want practical ways to give iron to a picky toddler. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-12.md | They seek reassurance before surgery for locked thumbs and weak grasp. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-12.md | They warn that a school-aged child’s apraxia diagnosis came too late. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-12.md | Parents are asked whether home speech practice would help or burden them. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-12.md | They celebrate motor gains while facing their child’s recurrent cancer. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-12.md | They blame themselves for freezing when an adult hurt their child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-12.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-12.md | They have tried home activities, professional support, or changes in care. | All but three parents of a child with a known delay already practise at home or use professional treatment |
-| patterns-2-3-years/pattern-12.md | They receive professional advice that can conflict with their own observations. | Professionals disagree with each other and with what parents of a child with a delay see at home |
-| patterns-2-3-years/pattern-12.md | They pay for therapy or materials, sometimes stopping over cost and usefulness. | A few parents of a child with a delay name what they pay: therapy by the session, a helmet, osteopathy, materials |
-| patterns-2-3-years/pattern-12.md | They describe guilt, exhaustion, and fear about helping enough. | Three in four parents of a child with a delay name fear, grief, guilt or exhaustion |
-| patterns-2-3-years/pattern-12.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-10.md | Limits | Limits |
-| patterns/pattern-10.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-10.md | Parents want relatives to respect tired cues. | Under 2, relatives and partners override the parent's rules: tired cues, screens, feeding and safety, rough handling, forced kisses, who is "mum" |
-| patterns/pattern-10.md | Parents feel blamed for crying or avoiding interaction. | Under 2, others blame the parent or label the baby: the crying is her fault, comforting spoils, the baby is "behind" |
-| patterns/pattern-10.md | Parents reject claims that comforting teaches manipulation. | Under 2, others blame the parent or label the baby: the crying is her fault, comforting spoils, the baby is "behind" |
-| patterns/pattern-10.md | Parents resent developmental labels and comparisons. | Under 2, others blame the parent or label the baby: the crying is her fault, comforting spoils, the baby is "behind" |
-| patterns/pattern-10.md | Parents want caregivers to respect screen limits. | Under 2, relatives and partners override the parent's rules: tired cues, screens, feeding and safety, rough handling, forced kisses, who is "mum" |
-| patterns/pattern-10.md | Parents want harsh treatment stopped. | Under 2, relatives and partners override the parent's rules: tired cues, screens, feeding and safety, rough handling, forced kisses, who is "mum" |
-| patterns/pattern-10.md | Parents want the child’s refusal of contact respected. | Under 2, relatives and partners override the parent's rules: tired cues, screens, feeding and safety, rough handling, forced kisses, who is "mum" |
-| patterns/pattern-10.md | Parents reject gender restrictions on play and temperament. | Under 2, adults disagree about rules: what a boy may play with, how to answer a tantrum, what is safe, who may correct whose child |
-| patterns/pattern-10.md | Parents want feeding and safety instructions followed. | Under 2, relatives and partners override the parent's rules: tired cues, screens, feeding and safety, rough handling, forced kisses, who is "mum" |
-| patterns/pattern-10.md | Parents want agreement about toddler behaviour. | Under 2, adults disagree about rules: what a boy may play with, how to answer a tantrum, what is safe, who may correct whose child |
-| patterns/pattern-10.md | Parents question others’ judgement about safe play. | Under 2, adults disagree about rules: what a boy may play with, how to answer a tantrum, what is safe, who may correct whose child |
-| patterns/pattern-10.md | Parents want affection and progress enjoyed without dismissal. | Under 2, others blame the parent or label the baby: the crying is her fault, comforting spoils, the baby is "behind" |
-| patterns/pattern-10.md | Parents feel worn down defending everyday care. | Under 2, others blame the parent or label the baby: the crying is her fault, comforting spoils, the baby is "behind" |
-| patterns/pattern-10.md | Parents want size comments stopped. | Under 2, others blame the parent or label the baby: the crying is her fault, comforting spoils, the baby is "behind" |
-| patterns/pattern-10.md | Parents leave professional feedback doubting their care. | Under 2, others blame the parent or label the baby: the crying is her fault, comforting spoils, the baby is "behind" |
-| patterns/pattern-10.md | Parents want grandparents to leave the parental role intact. | Under 2, relatives and partners override the parent's rules: tired cues, screens, feeding and safety, rough handling, forced kisses, who is "mum" |
-| patterns/pattern-10.md | Parents want separation choices respected. | Under 2, relatives and partners override the parent's rules: tired cues, screens, feeding and safety, rough handling, forced kisses, who is "mum" |
-| patterns/pattern-10.md | Parents question who should intervene with other children. | Under 2, adults disagree about rules: what a boy may play with, how to answer a tantrum, what is safe, who may correct whose child |
-| patterns/pattern-10.md | Parents want unwanted toy gifts stopped. | Under 2, relatives and partners override the parent's rules: tired cues, screens, feeding and safety, rough handling, forced kisses, who is "mum" |
-| patterns/pattern-10.md | Near posts | section title: Next to the niche |
-| patterns/pattern-10.md | Parents want frightening adult behaviour stopped. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents feel undermined by unsolicited advice. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents resist pressure to stop comforting. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents want control over access to their baby. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents want sleep advice to fit their baby. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents want feeding decisions to fit the child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents want work and family choices understood. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents question others’ expectations in shared spaces. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents want caregiving work recognised and shared. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents want safe movement arrangements respected. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents want childcare sleep expectations to fit their child. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents want settling and naps protected. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents want bodily boundaries respected. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents challenge negative behaviour and sleep labels. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents feel judged when sharing celebratory moments. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents want sleep changes agreed while carrying wake-ups. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents disagree about when children need help. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents feel insecure about strangers’ size comments. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents want screen content selected carefully. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Parents gain conditional agreement about a boy’s doll. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-10.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-10.md | Parents have tried care changes, explanations and boundaries. | Most parents facing interference have already explained, set a rule or left |
-| patterns/pattern-10.md | Parents report others overriding their judgement. | In every post about interference another adult overrides or challenges the parent |
-| patterns/pattern-10.md | Parents report purchases supporting or conflicting with care. | Few posts about interference name a purchase: parenting books, a doll, and things relatives buy against the parent's wish |
-| patterns/pattern-10.md | Parents describe anger, shame, guilt and exhaustion. | Parents facing interference name anger, shame and guilt, more often under 2 |
-| patterns/pattern-10.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-10.md | Limits | Limits |
-| patterns-2-3-years/pattern-10.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-10.md | The parent wants relatives to stop shaming normal toddler behaviour. | At 2 and 3, relatives, strangers and staff shame the child's ordinary behaviour, and the parent feels judged |
-| patterns-2-3-years/pattern-10.md | The parent wants grandmothers to respect what the family teaches. | At 2 and 3, other adults undo what the family teaches: religion, a boy's doll, safety rules, limits nobody else enforces, a television always on |
-| patterns-2-3-years/pattern-10.md | The parent feels judged over daily care and behaviour. | At 2 and 3, relatives, strangers and staff shame the child's ordinary behaviour, and the parent feels judged |
-| patterns-2-3-years/pattern-10.md | The parent challenges punishment that hurts or frightens the toddler. | At 2 and 3, three posts are about an adult's treatment that hurts or frightens the child: a father's punishments, and daycare staff |
-| patterns-2-3-years/pattern-10.md | The parent feels left enforcing limits when caregivers give in. | At 2 and 3, other adults undo what the family teaches: religion, a boy's doll, safety rules, limits nobody else enforces, a television always on |
-| patterns-2-3-years/pattern-10.md | The parent questions strangers’ expectations of toddler self-control. | At 2 and 3, relatives, strangers and staff shame the child's ordinary behaviour, and the parent feels judged |
-| patterns-2-3-years/pattern-10.md | The parent wants to set the child’s physical safety rules. | At 2 and 3, other adults undo what the family teaches: religion, a boy's doll, safety rules, limits nobody else enforces, a television always on |
-| patterns-2-3-years/pattern-10.md | The parent wants adult television habits to stop disrupting play. | At 2 and 3, other adults undo what the family teaches: religion, a boy's doll, safety rules, limits nobody else enforces, a television always on |
-| patterns-2-3-years/pattern-10.md | The parent challenges caregivers’ negative descriptions of the toddler. | At 2 and 3, relatives, strangers and staff shame the child's ordinary behaviour, and the parent feels judged |
-| patterns-2-3-years/pattern-10.md | The parent defends the son’s choice of a girls’ toy. | At 2 and 3, other adults undo what the family teaches: religion, a boy's doll, safety rules, limits nobody else enforces, a television always on |
-| patterns-2-3-years/pattern-10.md | The parent defends the child’s right to refuse touching. | At 2 and 3, other adults undo what the family teaches: religion, a boy's doll, safety rules, limits nobody else enforces, a television always on |
-| patterns-2-3-years/pattern-10.md | The parent wants answers about mistreatment reported by CPS. | At 2 and 3, three posts are about an adult's treatment that hurts or frightens the child: a father's punishments, and daycare staff |
-| patterns-2-3-years/pattern-10.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-10.md | The parent defends the child’s right to refuse touching. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-10.md | The parent feels undermined by inconsistent routines and treats. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-10.md | The parent resists pressure to change the child’s sleep support. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-10.md | The parent wants the partner to stop mocking the toddler. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-10.md | The parent wants grandparents to recognise therapy efforts and parental authority. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-10.md | The parent considers ending a friendship over parenting criticism. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-10.md | The parent feels worn down by a partner’s questioning. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-10.md | The speaker objects to a child’s coached dismissive replies. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-10.md | The parent objects to pressure during a public school race. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-10.md | The parent refuses pressure to fund participation medals. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-10.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-10.md | Parents have already acted on the child’s care or tried to change the situation. | Most parents facing interference have already explained, set a rule or left |
-| patterns-2-3-years/pattern-10.md | Parents report other adults challenging their choices or shaping the child’s care. | In every post about interference another adult overrides or challenges the parent |
-| patterns-2-3-years/pattern-10.md | Parents identify buying a plushie or booking a flight home. | Few posts about interference name a purchase: parenting books, a doll, and things relatives buy against the parent's wish |
-| patterns-2-3-years/pattern-10.md | Parents name humiliation, resentment, anger or guilt around these conflicts. | Parents facing interference name anger, shame and guilt, more often under 2 |
-| patterns-2-3-years/pattern-10.md | Coverage | not about her: the section's own coverage table |
-| patterns/pattern-00.md | Limits | Limits |
-| patterns/pattern-00.md | On-niche posts | section title: the pattern's group |
-| patterns/pattern-00.md | Parents worry about ending sucking habits. | Under 2, outside the patterns: ending the pacifier or thumb, calming a crying newborn, and a baby who must always be held |
-| patterns/pattern-00.md | Parents want safe exploration. | Under 2, outside the patterns: keeping a newly mobile baby from harm, and food, textures and seats the child rejects |
-| patterns/pattern-00.md | Parents seek ways to calm crying. | Under 2, outside the patterns: ending the pacifier or thumb, calming a crying newborn, and a baby who must always be held |
-| patterns/pattern-00.md | Parents want to picture toddlerhood. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents seek reassurance about temperament. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents need relief from holding. | Under 2, outside the patterns: ending the pacifier or thumb, calming a crying newborn, and a baby who must always be held |
-| patterns/pattern-00.md | Parents treasure cuddles and miss them. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents want easier, more varied eating. | Under 2, outside the patterns: keeping a newly mobile baby from harm, and food, textures and seats the child rejects |
-| patterns/pattern-00.md | Parents want to share language and heritage. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents want sensations to become tolerable. | Under 2, outside the patterns: keeping a newly mobile baby from harm, and food, textures and seats the child rejects |
-| patterns/pattern-00.md | Parents ask how to teach skills. | Under 2, outside the patterns: keeping a newly mobile baby from harm, and food, textures and seats the child rejects |
-| patterns/pattern-00.md | Parents wonder how inherited features develop. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents want separations to feel manageable. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents ask where bodily boundaries begin. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents grieve babyhood passing. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents want outings despite rejected seats. | Under 2, outside the patterns: keeping a newly mobile baby from harm, and food, textures and seats the child rejects |
-| patterns/pattern-00.md | Parents adjust to first teeth. | Under 2, outside the patterns: keeping a newly mobile baby from harm, and food, textures and seats the child rejects |
-| patterns/pattern-00.md | Parents question how books or videos help. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents ask who checks development. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents worry about introducing a newborn. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents seek relief for difficult stool passage. | Under 2, outside the patterns: ending the pacifier or thumb, calming a crying newborn, and a baby who must always be held |
-| patterns/pattern-00.md | Parents wonder how much babies remember. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents want to understand toddler signs. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Parents want clean hair without removing comfort. | Under 2, outside the patterns: ending the pacifier or thumb, calming a crying newborn, and a baby who must always be held |
-| patterns/pattern-00.md | Parents fear lasting phobias after incidents. | Under 2, outside the patterns: keeping a newly mobile baby from harm, and food, textures and seats the child rejects |
-| patterns/pattern-00.md | Parents prepare fathers for parental leave. | Under 2, smaller forms outside the patterns: what the baby will become, babyhood passing, language, absence, the body |
-| patterns/pattern-00.md | Near posts | section title: Next to the niche |
-| patterns/pattern-00.md | Parents want sleep explained and rest restored. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents want safe, workable sleep arrangements. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents need sleep without continuous holding. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents struggle with autonomy and mental distress. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents adjust naps and bedtime. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents weigh independent settling against crying. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents want exploration without lasting harm. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents want comfortable, adequate feeding. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents need workable care arrangements. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents ask how teaching shapes children. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents want safe, fair shared care. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents question feeding dependence at night. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents want illness or discomfort relieved. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents want trips to be manageable. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents grieve passing or missed experiences. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents want clear information and tools. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents struggle with dogs and children. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents want trustworthy, safe care. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents want manageable comfort habits. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Parents wonder what toddlerhood brings. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Other | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns/pattern-00.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns/pattern-00.md | Parents have tried changing care. | Two in three whose post fits no pattern have tried something |
-| patterns/pattern-00.md | Others’ actions influence parents. | One in three whose post fits no pattern mentions another person's advice or behaviour |
-| patterns/pattern-00.md | Parents explicitly report few purchases. | Three posts that fit no pattern name a purchase: floor mats, a head protector, a Disney breakfast |
-| patterns/pattern-00.md | Parents feel distress, curiosity and pleasure. | Under half whose post fits no pattern name a feeling: anxiety, grief, and sometimes joy |
-| patterns/pattern-00.md | Coverage | not about her: the section's own coverage table |
-| patterns-2-3-years/pattern-00.md | Limits | Limits |
-| patterns-2-3-years/pattern-00.md | On-niche posts | section title: the pattern's group |
-| patterns-2-3-years/pattern-00.md | Parents want comfort habits to end gently. | At 2 and 3, outside the patterns: ending the pacifier, thumb or picking, and getting dressed, waiting and asking without tears |
-| patterns-2-3-years/pattern-00.md | Parents need honest, gentle words for death. | At 2 and 3, outside the patterns: parents look for words for death, an absent adult, body privacy, consent and unfairness |
-| patterns-2-3-years/pattern-00.md | Parents want the child safe and assertive. | At 2 and 3, outside the patterns: parents look for words for death, an absent adult, body privacy, consent and unfairness |
-| patterns-2-3-years/pattern-00.md | Parents want everyday independence without tears. | At 2 and 3, outside the patterns: ending the pacifier, thumb or picking, and getting dressed, waiting and asking without tears |
-| patterns-2-3-years/pattern-00.md | Parents want genital privacy without body shame. | At 2 and 3, outside the patterns: parents look for words for death, an absent adult, body privacy, consent and unfairness |
-| patterns-2-3-years/pattern-00.md | Caregivers need clearer or less exhausting communication. | At 2 and 3, outside the patterns: ending the pacifier, thumb or picking, and getting dressed, waiting and asking without tears |
-| patterns-2-3-years/pattern-00.md | Parents need words for unavailable loved adults. | At 2 and 3, outside the patterns: parents look for words for death, an absent adult, body privacy, consent and unfairness |
-| patterns-2-3-years/pattern-00.md | Parents want departures to feel safe. | At 2 and 3, outside the patterns: parents look for words for death, an absent adult, body privacy, consent and unfairness |
-| patterns-2-3-years/pattern-00.md | Parents wonder when to teach literacy. | At 2 and 3, smaller forms outside the patterns: reading, television and food rules, outings |
-| patterns-2-3-years/pattern-00.md | Parents wonder what quiet children are thinking. | At 2 and 3, smaller forms outside the patterns: reading, television and food rules, outings |
-| patterns-2-3-years/pattern-00.md | Parents set limits around television. | At 2 and 3, smaller forms outside the patterns: reading, television and food rules, outings |
-| patterns-2-3-years/pattern-00.md | Parents balance food limits and choice. | At 2 and 3, smaller forms outside the patterns: reading, television and food rules, outings |
-| patterns-2-3-years/pattern-00.md | Parents test what outings a toddler enjoys. | At 2 and 3, smaller forms outside the patterns: reading, television and food rules, outings |
-| patterns-2-3-years/pattern-00.md | Parents wonder how to address social harm. | At 2 and 3, outside the patterns: parents look for words for death, an absent adult, body privacy, consent and unfairness |
-| patterns-2-3-years/pattern-00.md | Parents want to prepare the child for a sibling. | At 2 and 3, outside the patterns: parents look for words for death, an absent adult, body privacy, consent and unfairness |
-| patterns-2-3-years/pattern-00.md | Parents hunt missing independent-play pieces. | At 2 and 3, smaller forms outside the patterns: reading, television and food rules, outings |
-| patterns-2-3-years/pattern-00.md | Parents want later to mean something. | At 2 and 3, outside the patterns: ending the pacifier, thumb or picking, and getting dressed, waiting and asking without tears |
-| patterns-2-3-years/pattern-00.md | Parents want prescribed glasses kept on. | At 2 and 3, outside the patterns: ending the pacifier, thumb or picking, and getting dressed, waiting and asking without tears |
-| patterns-2-3-years/pattern-00.md | Parents fear the newborn’s colic. | At 2 and 3, smaller forms outside the patterns: reading, television and food rules, outings |
-| patterns-2-3-years/pattern-00.md | Parents seek solidarity after a gross bath. | At 2 and 3, smaller forms outside the patterns: reading, television and food rules, outings |
-| patterns-2-3-years/pattern-00.md | Near posts | section title: Next to the niche |
-| patterns-2-3-years/pattern-00.md | Parents need less distress at bedtime. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents weigh safety against independence. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Adults want learning without constant pressure. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents adjust naps and sleep times. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Makers ask parents to shape family tools. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents teach values and practical knowledge. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents weigh age-related health decisions. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents question whether night feeds remain necessary. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents want enough food without distress. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents want relatives to show up. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents weigh the strain of family size. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents want work compatible with care. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Adults want reassuring words about puberty. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents grieve childhood and memories passing. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Posters share claims about developmental exposures. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents want a manageable, memorable trip. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents anticipate questions about self-harm scars. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents want to hear about school. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Parents resent fictional AI baby videos. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | A poster encourages parents to seek specialist help. | Among the near posts sorted into forms, sleep comes first at both ages |
-| patterns-2-3-years/pattern-00.md | Across the on-niche posts | section title: the four across findings of the pattern's group |
-| patterns-2-3-years/pattern-00.md | Parents have tried routines, advice and practical changes. | Two in three whose post fits no pattern have tried something |
-| patterns-2-3-years/pattern-00.md | Parents express grief, guilt or depleted patience. | Under half whose post fits no pattern name a feeling: anxiety, grief, and sometimes joy |
-| patterns-2-3-years/pattern-00.md | Other adults influence care through advice and actions. | One in three whose post fits no pattern mentions another person's advice or behaviour |
-| patterns-2-3-years/pattern-00.md | A parent explicitly reports paying for Disney. | Three posts that fit no pattern name a purchase: floor mats, a head protector, a Disney breakfast |
-| patterns-2-3-years/pattern-00.md | Coverage | not about her: the section's own coverage table |
-| counts.md | Read this first | Limits |
-| counts.md | Marks | Limits |
-| counts.md | On-niche posts (yes) by pattern | the first finding of each pattern's group |
-| counts.md | Near posts by border | Next to the niche: the four findings by border |
-| counts.md | Yes posts by child's stage | What changes with the child's age: the table |
-| counts.md | Yes posts: main pattern by child's stage | What changes with the child's age: the table and its seven findings |
-| counts.md | Near posts by border and child's stage | A quarter of the near posts are on the same subjects but about a child older than 48 months |
-| counts.md | Yes posts by speaker | Four in five writers do not say whether they are a mother |
-| counts.md | By subreddit | A third of the on-niche posts come from r/toddlers, and the subreddit follows the child's age |
-| counts.md | Paying | One on-niche post in twenty-eight says the writer paid for something, and what is paid for is mostly things, then people and places |
-| counts.md | Yes posts that fit no pattern (all of them) | None of these: the group's findings |
-| counts.md | Files | not about her: a list of files |
+### One near post in three links its subject to the child's development
 
-</details>
+**What "links to the child's development" covers:** The reader recorded a yes when the writer, in their own words, ties what the post is about to the child's development, skills or milestones, or to a "regression" or a "leap".
+
+**How many:** 2,805 of the 8,476 near posts (33%).
+
+By the reason the post is near (posts with this link, out of all near posts with that reason):
+
+- mainly about sleep: 769 of 1,440 posts (53%)
+- the child is older than 48 months: 740 of 1,976 posts (37%)
+- mainly about nutrition or how much the child eats: 184 of 649 posts (28%)
+- the child's age is not stated: 512 of 1,879 posts (27%)
+- mainly about equipment, travel or childcare arrangements: 146 of 591 posts (25%)
+- another reason: 107 of 436 posts (25%)
+- mainly about the parent's own state: 347 of 1,505 posts (23%)
+
+**What it looks like:**
+
+- Sleep is the one subject next to the niche that parents themselves tie to development in more than half of the posts.
+- One way the link is made is the word "regression": a baby who slept and now does not, at an age at which the parent has read that a regression is due.
+- Parents ask whether the bad nights are a stage of development, something they caused, or something else.
+- For comparison, the readers recorded the same link in 2,153 of the 3,811 on-niche posts (56%). Posts mainly about sleep make the link about as often as posts on the niche do.
+
+**In their words:**
+
+- A baby of almost 8 weeks: "My baby is nearing 8 weeks old, he has never ever been a good sleeper- and I keep seeing things about 3/4 month sleep regression and I’m honestly terrified." [sr108-0001]
+- A child of 18 to 24 months: "Is she stuck in an overtired cycle? Is this just developmental? I’m just so sleepy from early morning wakes and my mind immediately being on overdrive thinking I broke her by letting her stay up 😭" [sr046-0009]
+
+**Do not read this as:** This does not make the sleep posts part of the niche. The readers kept them out because their main subject is sleep, and where the niche ends is the owner's decision. The number says only how often the writer's own words make the link. The readers pulled quotes from a near post only where they recorded this link, so the quotes from near posts on this page come from that third.
+

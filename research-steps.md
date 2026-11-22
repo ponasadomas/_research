@@ -31,7 +31,7 @@ step is started with one command and can go wrong in fewer ways.
 | 5f | Counts page | Posts per pattern, per stage, per border | Yes | Script | `count_patterns.py`, general |
 | 5g | Digests | Find the forms inside each pattern | Yes: 34 | Digest readers | `make_digest_shares.py`, `run_digests.sh`; the brief still names the niche in its text |
 | 5h | Sections | One short page per pattern | Yes: 26 | Section writers | `run_sections.sh`; same remark on the brief |
-| 5i | Findings page and her words | The whole range in one sitting | Yes | Findings writer | Skill `write-findings`. Next time: one writer per pattern group, then one to join (see the post-mortem) |
+| 5i | Findings and her words | A main page a person reads in one sitting, and one page per pattern in full | Yes, twice: first by one writer (unreadable, see the post-mortem), then by 14 | Findings writers | One writer per pattern and one for the parts that cut across; a numbers sheet per writer made by script; `join_findings_parts.py` joins them. Briefs: `baby-development/_work/2026-11/findings-parts/`. To do: make this the `write-findings` skill's own procedure |
 | 5j | Owner reviews | Nothing counts as known until the owner has read it | Not yet | Owner | A line on the page: "Reviewed by the owner: <date>" |
 | | **After research: the avatar** | Who she is, from the reviewed findings | Not yet | Avatar writer | Skill `write-avatar` |
 
@@ -83,7 +83,10 @@ today; "to do" means it does not.
 | 16 | A page-wide word limit made section writers clip quotes to fragments | 416 quotes repaired by script | A limit per finding, and "fewer quotes, not shorter ones" | In the brief |
 | 17 | I said "about 9" agents before cutting the shares; it was 14 | One extra question | Cut the shares first, then ask with the exact number | Rule: to write into the runner |
 | 18 | A new brief made "near" cover two thirds of all posts | Caught in the trial | The first block of every reading is a trial | In place |
-| 19 | One findings writer was given 26 sections; it read 2 whole and skimmed 24 through a script | A thinner findings page than asked for | One writer per pattern group, each reading only its own sections whole; then one writer joins | To do |
+| 19 | One findings writer was given 26 sections; it read 2 whole and skimmed 24 through a script | A thinner findings page than asked for | One writer per pattern, each reading only its own two sections whole; one more for the parts that cut across; a script joins them | Done 2026-11-22; to write into the skill |
+| 19a | The findings page was written to pass a checker and fit a word limit, not for a person: ages without units, runs of numbers in a sentence, shorthand names, a "But:" nobody could interpret | The owner could not read it; the page was rewritten by 14 writers | The form of 2026-11-21 in `FINDINGS-FORMAT.md` (How many; by stage as a list; In their words; Do not read this as / Some say the opposite), tested by the checker; the brief opens with who reads the page; no word limit | In place |
+| 19b | Three times a word limit of mine damaged the writing (clipped quotes, then shorthand) | Two repairs and one rewrite | No word limits on pages. Length is handled by structure: a main page and detail pages | In place |
+| 19c | The checker verified only the end of a quote when a bullet named the writer first, and applied the unit rule inside quotes | Writers avoided good quotes | Fixed in the checker; found only because writers reported it, so briefs ask writers to report checker faults | In place |
 | 20 | A finding used a keyword scan for one number | One sentence to remove | The brief says: no number that is not a count of tags | To do |
 | 21 | `git add -A` swept a large download into a commit | Cleaned up before pushing | Commit by path | In place |
 

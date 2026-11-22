@@ -21,7 +21,7 @@ How it was run, step by step: `../_tools/README.md`.
 | Random sample of 20,000 posts read and sorted | Done for birth to 48 months (2026-11-20): 3,811 on the niche, 8,476 near, 7,713 off. `evidence/2026-11/birth-to-48-months/counts.md`. The first pass stopped at 24 months by mistake (2,471 on the niche); 12,534 posts were read again |
 | Digests of each pattern | Done: 20 for children under 2 (`evidence/2026-11/second-reading/`), 14 for children of 2 and 3 (`evidence/2026-11/age-reread/`) |
 | Findings sections, one per pattern | Done, not reviewed: `findings/2026-11/patterns/` (under 2), `findings/2026-11/patterns-2-3-years/` |
-| Findings page and her words | Written 2026-11-20 for birth to 48 months, not reviewed: `findings/what-hurts-and-what-she-wants.md` (164 findings), `her-words.md` (336 phrases). Built from `_work/2026-11/findings-build-whole-range/`. The earlier page for under 2 only is in `findings/2026-11/` |
+| Findings and her words | Written for birth to 48 months, not reviewed. **Read first:** `findings/what-hurts-and-what-she-wants.md` (the main page: limits, what changes with the child's age, one finding per pattern, who writes, paying, next to the niche; rewritten 2026-11-22 in the form a person can read). **Each pattern in full:** `findings/what-hurts-by-pattern/` (13 pages). `her-words.md`: 336 phrases. The parts they were joined from: `findings/2026-11/parts/`; briefs and numbers: `_work/2026-11/findings-parts/` |
 | Avatar | Not written |
 | Still unread | 97,521 posts (10 April to 24 October), and all replies by people other than the poster (4.19 million downloaded, on disk only) |
 
