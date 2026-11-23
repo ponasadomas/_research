@@ -32,7 +32,7 @@ step is started with one command and can go wrong in fewer ways.
 | 5g | Digests | Find the forms inside each pattern | Yes: 34 | Digest readers | `make_digest_shares.py`, `run_digests.sh`; the brief still names the niche in its text |
 | 5h | Sections | One short page per pattern | Yes: 26 | Section writers | `run_sections.sh`; same remark on the brief |
 | 5i | Findings and her words | A main page a person reads in one sitting, and one page per pattern in full | Yes, twice: first by one writer (unreadable, see the post-mortem), then by 14 | Findings writers | One writer per pattern and one for the parts that cut across; a numbers sheet per writer made by script; `join_findings_parts.py` joins them. Briefs: `baby-development/_work/2026-11/findings-parts/`. To do: make this the `write-findings` skill's own procedure |
-| 5j | Owner reviews | Nothing counts as known until the owner has read it | Not yet | Owner | A line on the page: "Reviewed by the owner: <date>" |
+| 5j | Owner reviews | Nothing counts as known until the owner has read it | Yes, 2026-11-23: the main findings page. The owner's remark: clear, a long read, the counts are small | Owner | A line on the page: "Reviewed by the owner: <date>" |
 | | **After research: the avatar** | Who she is, from the reviewed findings | Not yet | Avatar writer | Skill `write-avatar` |
 
 ### What "on command" needs overall

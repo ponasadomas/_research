@@ -1,7 +1,7 @@
 # baby-development: what hurts, and what do they want?
 
 **Written:** 2026-11-22 from `evidence/2026-11/birth-to-48-months/` and the sections in `findings/2026-11/`.
-**Reviewed by the owner:** not yet
+**Reviewed by the owner:** 2026-11-23 (the main page; the 13 pages in `what-hurts-by-pattern/` were not read)
 
 ## Limits
 
