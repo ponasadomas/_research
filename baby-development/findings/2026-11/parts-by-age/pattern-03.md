@@ -23,6 +23,9 @@ See the Limits of each age's page.
 - The baby cries the moment they are put down, so the parent cannot eat, clean, use the bathroom or look after another child. 15 posts.
 - The baby bites, pinches, scratches or pulls hair, and it is the parent who gets hurt. 13 posts.
 - Smaller forms: a crawling baby who gets into everything dangerous, parents who say that everything became harder once the baby could crawl, and fear of the toddler years. 13 posts.
+- Nine posts in ten name something the parent has already tried, most of it ways to soothe the baby: feeding, carrying and rocking, medicine for gas, reflux or teething, a different car seat, and visits to a doctor. 114 posts.
+- Other people tell these parents that it is a phase, that it gets easier, or give advice that does not work, and parents say that they dread the crying, feel they are failing the baby, and are angry and then ashamed of it.
+- Almost no post names anything bought or paid for: a bath visor in one, and $14 of organic produce in a humorous rant. 2 posts.
 - How this age differs from the two older ages: hard behaviour is the main subject of a much smaller part of the posts here than at either older age. The posts are about a baby in distress whom the parent cannot comfort, and not about a child who breaks a rule: tantrums over a refusal, hurting other children, and fights over meals, which are written about for older children, are absent or only beginning. Parents of a baby do not ask which consequence works. They ask whether a baby can understand a limit at all, and when the crying will end.
 
 **In their words:**
@@ -211,7 +214,7 @@ See the Limits of each age's page.
 
 ### Under 12 months: other people say it is a phase or give advice that does not work, and parents say they dread the crying and feel they are failing
 
-**How many:** 201 of the 420 on-niche posts about hard behaviour for a child under 2 years say what other people told them or did, and 285 say how the parent feels. These were not counted separately for this age.
+**How many:** 201 of the 420 on-niche posts about hard behaviour in the reading of children under 24 months say what other people told them or did, and 285 say how the parent feels. These were not counted separately for this age.
 
 **What it looks like:**
 
@@ -247,6 +250,9 @@ See the Limits of each age's page.
 - The child cries, whines, screams or clings through much of the day, and the parent gets no break. 25 posts.
 - Parents write mainly about themselves: they are worn down, they have yelled or hit, and they want help with their own reactions. 21 posts.
 - Smaller forms: harder behaviour after a move or a new baby, a child who bangs their own head, and fear of what comes next. 19 posts.
+- More than nine posts in ten name something the parent has already tried: saying no, ignoring, time-outs, distraction with toys or a screen, holding the child down, and for some yelling or spanking. 274 posts.
+- Relatives and other parents tell these parents to be stricter, professionals tell them to ignore it or that it is normal, and parents say they are worn out, guilty for not enjoying their child, and ashamed of having yelled or hit.
+- Very few posts name anything bought or paid for: things for care such as nappy covers, a pushchair and a potty, one book about biting, and outings and treats. 7 posts.
 - How this age differs from the other two: compared with a baby under 12 months, hard behaviour is the main subject of a much larger part of the posts. Crying that the parent cannot explain, which fills the posts about babies, is now a small form, and tantrums, hurting other children, fights over meals and a child who runs away, which are absent or only beginning in the first 12 months, are now most of the posts. Compared with a child of 24 to 48 months, parents here still ask whether the child can understand a limit at all: there is no form about a child who understands a rule and refuses it however often it is repeated, and none about the exact words to say, while crying, whining and clinging are still a form of their own.
 
 **In their words:**
@@ -365,7 +371,7 @@ See the Limits of each age's page.
 - 12 to 18 months: "She’s just a baby and I know everything she does is normal and appropriate, the problem is me. How do I cope?" [sr099-0055]
 - Almost 24 months: "I am feeling so low, and I’m not enjoying being a mother." [sr014-0065]
 
-**Do not read this as:** The number does not mean that only 21 parents feel worn down, and two of the 21 posts have the same text, posted twice. These are the posts in which the parent's own state is the main thing they write about. How the parent feels is said in 285 of the 420 on-niche posts about hard behaviour for a child under 2 years, a number that was not counted separately for this age; see the finding "12 to 24 months: relatives say to punish, professionals say to ignore it or that it is normal, and parents say they are worn out, guilty and ashamed".
+**Do not read this as:** The number does not mean that only 21 parents feel worn down, and two of the 21 posts have the same text, posted twice. These are the posts in which the parent's own state is the main thing they write about. How the parent feels is said in 285 of the 420 on-niche posts about hard behaviour in the reading of children under 24 months, a number that was not counted separately for this age; see the finding "12 to 24 months: relatives say to punish, professionals say to ignore it or that it is normal, and parents say they are worn out, guilty and ashamed".
 **Some say the opposite:** Not every parent near the limit has lashed out. A parent of a child of 18 to 24 months writes: "And I’ve stayed patient. Even if she was older I genuinely don’t think she’d even know that I am feeling frustrated and annoyed." [sr112-0014]
 
 ### 12 to 24 months: smaller forms
@@ -435,7 +441,7 @@ See the Limits of each age's page.
 
 ### 12 to 24 months: relatives say to punish, professionals say to ignore it or that it is normal, and parents say they are worn out, guilty and ashamed
 
-**How many:** 201 of the 420 on-niche posts about hard behaviour for a child under 2 years say what other people told them or did, and 285 say how the parent feels. These were not counted separately for this age.
+**How many:** 201 of the 420 on-niche posts about hard behaviour in the reading of children under 24 months say what other people told them or did, and 285 say how the parent feels. These were not counted separately for this age.
 
 **What it looks like:**
 
@@ -471,6 +477,9 @@ See the Limits of each age's page.
 - Parents ask why meltdowns got worse and when they will ease. 38 posts.
 - Parents want to stop reacting in anger, and get no break from the child's demands. 34 posts.
 - Smaller forms, among them a child who screams, whines or says hurtful things, adults who do not agree about how to respond, and habits such as nail-biting. 70 posts.
+- More than nine posts in ten name something the parent has already tried: calm choices, routines, time-outs, holding the child down and spanking. 352 posts.
+- Relatives, partners and professionals reassure the parent, criticise the parent, advise punishment, or report that the child is disrupting things, and parents name guilt, dread, anger and exhaustion next to love for the child.
+- Very few posts name anything bought or paid for: daycare, things for care and safety such as a car seat, a chain lock for the door and nail polish meant to stop nail-biting, books and toys, and treats. 10 posts.
 - How this age differs from the two younger ages: crying with no cause the parent can find, and a baby who cannot be put down, are no longer forms of their own. The child now understands what is asked and refuses it, so parents ask for the exact words to say and for consequences that hold, where parents of younger children ask whether the child can understand a limit at all. What the child says, screens, and other adults who respond differently are written about at this age and are not forms at the younger ages.
 
 **In their words:**
