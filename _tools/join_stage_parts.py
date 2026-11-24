@@ -34,10 +34,14 @@ for g in G:
     gs = slug(g); ddir = f"{fdir}/{dname}/{gs}"; os.makedirs(ddir, exist_ok=True)
     main = f"{fdir}/what-hurts-{gs}.md"
     firsts = {p: findings(P[p][g])[0] for p in names}
+    kept = "**Reviewed by the owner:** not yet"          # a review line already on the page is kept
+    if os.path.exists(main):
+        m = re.search(r"^\*\*Reviewed by the owner:\*\*.*$", open(main, encoding="utf-8").read(), re.M)
+        if m: kept = m.group(0) + ("" if "not yet" in m.group(0) or "joined again" in m.group(0) else " (joined again since; check that nothing changed)")
     order = sorted(names, key=lambda p: (p == "0", -how(firsts[p])))
     page = [f"# baby-development: what hurts, and what do they want? A child {g[0].lower() + g[1:]}", "",
             f"**Written:** {written} from the digests in `evidence/2026-11/`. One of {len(G)} pages, one per age of the child: " + "; ".join(f"`what-hurts-{slug(x)}.md`" for x in G) + ". The page for the whole range is `what-hurts-and-what-she-wants.md`.",
-            "**Reviewed by the owner:** not yet", "", "## Limits", "", og["Limits"], "",
+            kept, "", "## Limits", "", og["Limits"], "",
             f"## What parents of a child {g[0].lower() + g[1:]} write about", ""]
     for f in findings(og[g]): page += [strip(f, g), ""]
     page += [f"## The {len(names)} patterns at this age, one finding each", "", "Largest first. Each pattern has a page of its own for this age, with all its findings.", ""]

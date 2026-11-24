@@ -1,7 +1,7 @@
 # baby-development: what hurts, and what do they want? A child 12 to 24 months
 
 **Written:** 2026-11-24 from the digests in `evidence/2026-11/`. One of 3 pages, one per age of the child: `what-hurts-under-12-months.md`; `what-hurts-12-to-24-months.md`; `what-hurts-24-to-48-months.md`. The page for the whole range is `what-hurts-and-what-she-wants.md`.
-**Reviewed by the owner:** not yet
+**Reviewed by the owner:** 2026-11-24 (this main page; its detail pages in `what-hurts-by-age/12-to-24-months/` were not read)
 
 ## Limits
 
