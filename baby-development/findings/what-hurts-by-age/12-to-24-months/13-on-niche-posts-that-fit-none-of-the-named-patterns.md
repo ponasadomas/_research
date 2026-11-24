@@ -1,4 +1,4 @@
-# baby-development: None of these. A child 12 to 24 months
+# baby-development: On-niche posts that fit none of the named patterns. A child 12 to 24 months
 
 **Written:** 2026-11-24. A detail page of `../../what-hurts-12-to-24-months.md`.
 **Reviewed by the owner:** not yet
@@ -7,7 +7,7 @@
 
 See "Limits" in `../../what-hurts-12-to-24-months.md`, the main page for this age. This page holds one pattern at one age in full.
 
-## None of these
+## On-niche posts that fit none of the named patterns
 
 ### The on-niche posts that fit none of the twelve patterns are about taking the pacifier away, a child who now refuses food, cuddles the child no longer wants, and many single subjects
 

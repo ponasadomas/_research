@@ -1,4 +1,4 @@
-# baby-development: None of these. A child under 12 months
+# baby-development: On-niche posts that fit none of the named patterns. A child under 12 months
 
 **Written:** 2026-11-24. A detail page of `../../what-hurts-under-12-months.md`.
 **Reviewed by the owner:** not yet
@@ -7,7 +7,7 @@
 
 See "Limits" in `../../what-hurts-under-12-months.md`, the main page for this age. This page holds one pattern at one age in full.
 
-## None of these
+## On-niche posts that fit none of the named patterns
 
 ### The on-niche posts that fit none of the twelve patterns are about a baby who cries or cannot be put down, what the baby will be like later, falls, and the pacifier and the thumb
 

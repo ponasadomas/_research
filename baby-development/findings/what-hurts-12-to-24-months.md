@@ -614,4 +614,4 @@ Largest first. Each pattern has a page of its own for this age, with all its fin
 
 **Do not read this as:** The 32 posts are not a thirteenth subject of their own. They are what was left over after the twelve named patterns, and they have little in common with each other. Each number in the list is a handful of posts tagged by one reader. It shows that parents of a child of this age write about the subject, and it does not show how common the subject is.
 
-**In full:** `what-hurts-by-age/12-to-24-months/13-none-of-these.md`
+**In full:** `what-hurts-by-age/12-to-24-months/13-on-niche-posts-that-fit-none-of-the-named-patterns.md`

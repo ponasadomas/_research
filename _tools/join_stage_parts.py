@@ -26,6 +26,7 @@ def strip(f, g):
 def how(f):
     m = re.search(r"^\*\*How many:\*\* (\d[\d,]*) of", f, re.M); return int(m.group(1).replace(",", "")) if m else 0
 names = {r[0]: r[1] for r in (l.split("\t") for l in open(tsv).read().split("\n")[1:] if l.strip())}
+if "0" in names: names["0"] = "On-niche posts that fit none of the named patterns"
 ohead, og = groups(open(f"{parts}/opening.md", encoding="utf-8").read())
 written = re.search(r"^\*\*Written:\*\* (\S+)", ohead, re.M).group(1)
 P = {p: groups(open(f"{parts}/pattern-{int(p):02d}.md", encoding="utf-8").read())[1] for p in names}

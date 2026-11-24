@@ -570,4 +570,4 @@ Largest first. Each pattern has a page of its own for this age, with all its fin
 
 **Do not read this as:** The 54 posts are not a thirteenth subject of their own; they are what was left over after the twelve named patterns. The five numbers at the top of the list come from the findings for a child of 2 and 3 years in the part "On-niche posts that fit none of the twelve patterns", where they are out of 56 posts. Two of those 56 are about babies and are counted on this page under 12 months, which is why this age has 54: a girl of 9.5 weeks, among the 8 posts about the body and safety, and a newborn of 18 days with colic, among the 16 posts of the smaller forms. The detail of each of the five is in that part. The number of posts that name something tried, 46, comes from the readers' record of each post; that part gives the digest reader's count, which is 41 of the 56 posts.
 
-**In full:** `what-hurts-by-age/24-to-48-months/13-none-of-these.md`
+**In full:** `what-hurts-by-age/24-to-48-months/13-on-niche-posts-that-fit-none-of-the-named-patterns.md`
