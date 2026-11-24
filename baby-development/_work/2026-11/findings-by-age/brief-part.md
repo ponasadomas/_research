@@ -1,0 +1,191 @@
+# Brief: one pattern's findings, split by the child's age
+
+You write the findings for **one pattern**, separately for three ages of the child. Your
+prompt names the pattern number P (two digits: PP). Working directory: `~/GitHub/_research`.
+Other writers write the other patterns at the same time. Write only the one file named
+under "Your output". No network. Do not use git. Do not spawn other agents. Never modify
+any other file.
+
+## Why
+
+The owner will have one avatar (a portrait of the buyer) written for each of three ages,
+because the reviewed findings show that parents of a baby under 12 months, of a child of
+12 to 24 months and of a child of 24 to 48 months write about different things. The
+existing findings mix the first two into "under 2 years". You separate them. The copy
+that follows is shown to a parent who has already said how old the child is.
+
+## Who reads it
+
+**The owner, a person, who has not seen the evidence and reads this to decide what to do.**
+Write so that every finding can be read alone and understood at once.
+
+## Read first
+
+1. `~/GitHub/_home/.agents/skills/write-findings/FINDINGS-FORMAT.md`: the form and its rules. Whole.
+2. `~/GitHub/_research/README.md`: "Research never censors" and "Conventions".
+3. `~/GitHub/_research/glossary.md`: the words to use.
+4. `baby-development/_work/2026-11/findings-by-age/numbers-PP.md`: your numbers. Whole. Use them as they are.
+5. `baby-development/findings/2026-11/parts/pattern-PP.md`: the pattern's findings as they
+   stand (under 2 years; at 2 and 3 years). Whole, with the Read tool. Its wording was
+   approved by the owner; keep to its level of plainness.
+6. Every digest form named in a row of your numbers sheet for "Under 12 months" and
+   "12 to 24 months". A row `second-reading/05.03` is the third `###` form in the
+   "yes posts" part of `baby-development/evidence/2026-11/second-reading/digest-05.md`.
+   Read those digests' "yes posts" and "across the yes posts" parts whole, with the Read
+   tool, not through a script that shortens lines.
+
+Open nothing in `findings/2026-10/`, `evidence/2026-10/`, `quotes/2026-10/`, `_work/2026-10/`.
+Quote records are in `baby-development/quotes/reddit-sr*.jsonl` and `reddit-ar*.jsonl`
+(each has `id`, `post_id`, `quote`); a quote may be any word-for-word part of the record
+with that id. The child's age for a post is the `stage` column of
+`baby-development/evidence/2026-11/birth-to-48-months/posts.tsv`.
+
+## Background
+
+The niche: the development of a child from birth to 48 months (up to the fourth birthday).
+A random sample of 20,000 Reddit posts (twelve parenting subreddits, 1 April to 24 October
+2026, no keyword) was read; 3,811 are on the niche, each with one main pattern. By the
+child's age: 1,350 under 12 months, 1,094 at 12 to 24 months, 1,316 at 24 to 48 months, 51
+with no age stated (left out here). Digest readers sorted each pattern's posts into forms;
+every form lists its posts, so a script counted each form per age. Most writers do not say
+they are a mother: write "parents", not "she" or "mothers". A count is a number of posts
+tagged by one reader; small differences mean nothing.
+
+Two things were not counted per age and must never be estimated: how many posts say what
+other people told them, and how many say how the parent feels. For those you choose
+quotes from the right age and describe them; you give no number of your own.
+
+## What to write
+
+Three groups, `## Under 12 months`, `## 12 to 24 months`, `## 24 to 48 months`. Every
+finding's heading starts with its group's name and a colon.
+
+### In `## Under 12 months` and in `## 12 to 24 months`, in this order
+
+1. **The pattern at this age, as a whole.** This finding is copied to the age's main page
+   and must stand alone there. Heading: `<age>: <one plain claim about this pattern at this
+   age>`. `What "<pattern's full name>" covers` (one or two sentences). `How many:` the
+   first line of the age in your numbers sheet (out of all on-niche posts of the age).
+   `What it looks like:` one bullet per finding you write under 2 below, largest first:
+   what the parents describe or ask, then its number of posts. Then one bullet saying how
+   this age differs from the other two, in words, without numbers of the other ages.
+   `In their words:` two or three quotes from this age. The closing line.
+2. **The forms at this age.** Join rows of the sheet that say the same kind of thing and
+   add their "Posts at this age"; 2 to 6 findings, fewer when the age has few posts.
+   `How many: <N> of the <pattern's posts at this age> on-niche posts about this for a
+   child of this age (<share>%)`. Every row of the age goes into exactly one finding.
+   Rows too small to stand alone go into one last finding, `<age>: smaller forms`, whose
+   "What it looks like" lists each as a bullet: the claim, then its posts at this age.
+   The `How many` numbers of these findings sum to the pattern's posts at this age.
+   A form's posts at the other ages are not yours here: describe only what the posts of
+   this age say. Where the digest's summary of a form mixes ages, rely on the quotes from
+   this age (last column of the sheet) and on the quote records of the same posts.
+   With fewer than 10 posts at this age: one finding only, besides finding 1, listing
+   each row as a bullet.
+3. **What they already tried.** `How many:` from the sheet (the reader's column).
+4. **What they paid for.** `How many:` from the sheet; say what kinds of thing, from the
+   list. With none: skip this finding and say so in finding 1.
+5. **What other people told them, and how they feel.** Not counted per age. Use this
+   `How many` line, with the pattern's posts under 2 years and the two tag counts taken
+   from the "Both ages" findings of the existing part or from the digests' tag tables
+   (sum the second-reading digests of the pattern): `**How many:** <n> of the <N> on-niche
+   posts about this for a child under 2 years say what other people told them or did, and
+   <m> say how the parent feels. These were not counted separately for this age.` Then
+   describe what the quotes from this age say (the sheet's last part lists their ids).
+   Skip this finding when the sheet lists no such quote from this age.
+
+### In `## 24 to 48 months`
+
+One finding only: **the pattern at this age, as a whole**, built as finding 1 above, from
+the "At 2 and 3 years" findings of the existing part (its "What it looks like" bullets
+are those findings, with their counts as they stand there) and the first line of the age
+in your numbers sheet. Its detail stays in the existing part; do not rewrite it.
+
+## Rules, besides those in FINDINGS-FORMAT.md
+
+- **A quote under an age's heading comes from a post about a child of that age.** The
+  checker tests this. A 20-month-old's tantrum on the "Under 12 months" page is the worst
+  mistake this part can make.
+- Never compare a form's count at 12 to 24 months with a form's count at 24 to 48 months:
+  those come from two readings whose forms were worded by different digest readers. Under
+  12 months and 12 to 24 months come from one reading and may be compared.
+- Always the pattern's full name, and other patterns' full names. No shorthand.
+- Every age with its unit, every time. Write ages plainly: "a baby of 7 months", not
+  `baby_6_9_months`.
+- "What it looks like": plain sentences as bullets. Concrete: what the child does, what
+  the parent asks. No abstractions.
+- "In their words": two to four quotes, whole sentences, never fragments. Say the child's
+  age before a quote where it helps. Choose quotes for what they say, never for or against
+  their subject. Prefer the quotes with the most force: the sentence a parent would
+  recognise as their own worst moment or their own exact question.
+- Closing: "Do not read this as:" when the number is easy to read too much into; "Some
+  say the opposite:" with a quote from the same age when posts contradict the finding;
+  both when both hold; otherwise the fixed line. Full sentences that say what is meant.
+- A post the digest marks as promotional, fictional, AI-assisted or second-hand keeps
+  that label where you quote it.
+- No word limit. Do not shorten sentences to save room.
+- State only what the digests and the quote records say.
+
+## Your output
+
+`baby-development/findings/2026-11/parts-by-age/pattern-PP.md`, in this layout:
+
+```
+# baby-development: <pattern's full name>, by the child's age
+
+**Written:** <today> from the digests in `evidence/2026-11/` and `findings/2026-11/parts/pattern-PP.md`.
+**Reviewed by the owner:** not yet
+
+## Limits
+
+See the Limits of each age's page.
+
+## Under 12 months
+
+### Under 12 months: <finding>
+...
+
+## 12 to 24 months
+
+### 12 to 24 months: <finding>
+...
+
+## 24 to 48 months
+
+### 24 to 48 months: <finding>
+...
+
+## Coverage
+
+<details>
+<summary>Every form of the digests with posts under 24 months, and where it went</summary>
+
+| Row | Age | Posts | Went to |
+|---|---|---|---|
+| second-reading/05.03 | Under 12 months | 7 | Under 12 months: <the finding's heading, exactly> |
+
+</details>
+```
+
+The Coverage table has one line for every row of your numbers sheet under "Under 12
+months" and one for every row under "12 to 24 months", with the row's "Posts at this
+age". Build it by script and fill in the last column.
+
+## Check before you finish (both must print OK)
+
+Run from `~/GitHub/_research`:
+
+```
+python3 -I ~/GitHub/_home/.agents/skills/write-findings/check_findings.py baby-development/findings/2026-11/parts-by-age/pattern-PP.md --quotes baby-development/quotes
+python3 -I _tools/verify_stage_part.py baby-development/findings/2026-11/parts-by-age/pattern-PP.md P baby-development/_work/2026-11/forms-by-age.tsv baby-development/evidence/2026-11/birth-to-48-months/posts.tsv baby-development/quotes @baby-development/_work/2026-11/age-groups.txt "Under 12 months" "12 to 24 months"
+```
+
+If a checker rejects something that is right, do not work around it: say so in your
+report. Then read your part once from top to bottom as the owner would, and fix every
+sentence a person could not understand without having seen the digests.
+
+## Report back (short)
+
+The checkers' output lines, the number of findings per age, which rows you joined and
+were unsure about, where a digest's form mixed ages so that you had to rely on the quotes,
+and anything that looked wrong.
