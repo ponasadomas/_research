@@ -85,6 +85,9 @@ See the post-mortem in `../research-steps.md`. Words are used as in `../glossary
 | `count_patterns.py` | Merge a reading and count posts per pattern |
 | `make_digest_shares.py`, `run_digests.sh`, `verify_digest.py` | Digests: cut shares, run, check |
 | `run_sections.sh`, `verify_section.py`, `expand_clipped_quotes.py` | Findings sections: run, check counts, widen clipped quotes |
+| `verify_part.py`, `join_findings_parts.py` | Findings by several writers: check one pattern's part; join the parts into a main page and a detail page per pattern |
+| `count_forms_by_stage.py`, `make_stage_numbers.py`, `make_stage_opening_numbers.py` | Findings per group of stages: count each digest form per group from its post list (no post read again); numbers sheets per pattern and for the opening |
+| `verify_stage_part.py`, `join_stage_parts.py` | Findings per group of stages: check a part (every form placed once, sums, each quote from a post of its group); join into one main page per group with detail pages |
 | `verify_quotes.py`, `check_ids.py` | Any quotes file: word for word against its source; no id used twice |
 
 A niche's own `_tools/` holds only what is particular to that niche.
