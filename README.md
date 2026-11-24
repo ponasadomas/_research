@@ -107,7 +107,7 @@ none is enough alone.
 | 2 | Quotes | The sentences worth keeping, cut out of that material, one record each with an id | `quotes/` | everything |
 | 3 | Evidence file | All the quotes sorted into patterns and counted | `evidence/` | as long as it needs |
 | 4 | Findings | The short version of an evidence file: each pattern with its count, its best quotes and what cuts against it. `her-words.md` is made alongside: her phrases, copied out for copy | `findings/`, `her-words.md` | short: a person reads a page in one sitting |
-| 5 | Avatar | The centre of the findings, written as one person | `~/GitHub/_home/library/avatars/<niche>/avatar.md` | about a page |
+| 5 | Avatar | The centre of the findings, written as one person | `~/GitHub/_home/library/avatars/<niche>/` | her story, then "For writers"; no length rule |
 
 Steps 1 to 4 are what they wrote, so they are research and live here. Step 5 is what we
 made from it, so it lives in `_home`. Name each step for what it is.
