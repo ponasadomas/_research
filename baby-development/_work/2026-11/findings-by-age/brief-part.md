@@ -31,8 +31,9 @@ Write so that every finding can be read alone and understood at once.
 6. Every digest form named in a row of your numbers sheet for "Under 12 months" and
    "12 to 24 months". A row `second-reading/05.03` is the third `###` form in the
    "yes posts" part of `baby-development/evidence/2026-11/second-reading/digest-05.md`.
-   Read those digests' "yes posts" and "across the yes posts" parts whole, with the Read
-   tool, not through a script that shortens lines.
+   Read the second-reading digests' "yes posts" and "across the yes posts" parts whole,
+   with the Read tool, not through a script that shortens lines. For a row from
+   `age-reread/`, read only that one form.
 
 Open nothing in `findings/2026-10/`, `evidence/2026-10/`, `quotes/2026-10/`, `_work/2026-10/`.
 Quote records are in `baby-development/quotes/reddit-sr*.jsonl` and `reddit-ar*.jsonl`
@@ -67,11 +68,15 @@ finding's heading starts with its group's name and a colon.
    age>`. `What "<pattern's full name>" covers` (one or two sentences). `How many:` the
    first line of the age in your numbers sheet (out of all on-niche posts of the age).
    `What it looks like:` one bullet per finding you write under 2 below, largest first:
-   what the parents describe or ask, then its number of posts. Then one bullet saying how
-   this age differs from the other two, in words, without numbers of the other ages.
+   what the parents describe or ask, then its number of posts. Then one bullet on what
+   they have already tried (with the count from the sheet), one on what other people tell
+   them and how they say they feel (in words, no number), and one on paying (the count
+   from the sheet). Then one bullet saying how this age differs from the other two, in
+   words, without numbers of the other ages.
    `In their words:` two or three quotes from this age. The closing line.
 2. **The forms at this age.** Join rows of the sheet that say the same kind of thing and
-   add their "Posts at this age"; 2 to 6 findings, fewer when the age has few posts.
+   add their "Posts at this age"; 2 to 6 findings, fewer when the age has few posts,
+   largest first; "smaller forms" comes after them and does not count toward the six.
    `How many: <N> of the <pattern's posts at this age> on-niche posts about this for a
    child of this age (<share>%)`. Every row of the age goes into exactly one finding.
    Rows too small to stand alone go into one last finding, `<age>: smaller forms`, whose
@@ -87,19 +92,23 @@ finding's heading starts with its group's name and a colon.
    list. With none: skip this finding and say so in finding 1.
 5. **What other people told them, and how they feel.** Not counted per age. Use this
    `How many` line, with the pattern's posts under 2 years and the two tag counts taken
-   from the "Both ages" findings of the existing part or from the digests' tag tables
-   (sum the second-reading digests of the pattern): `**How many:** <n> of the <N> on-niche
-   posts about this for a child under 2 years say what other people told them or did, and
-   <m> say how the parent feels. These were not counted separately for this age.` Then
-   describe what the quotes from this age say (the sheet's last part lists their ids).
-   Skip this finding when the sheet lists no such quote from this age.
+   from the digests' tag tables (sum the second-reading digests of the pattern):
+   `**How many:** <n> of the <N> on-niche posts about this in the reading of children
+   under 24 months say what other people told them or did, and <m> say how the parent
+   feels. These were not counted separately for this age.` (N is the pattern's posts in
+   that reading; it holds a few posts with no age stated.) Then describe what the quotes
+   from this age say. The sheet's last part lists the digests' quotes of this kind by
+   age; you may also use any quote record of this pattern's posts of this age. Skip this
+   finding only when you find no such quote from this age.
 
 ### In `## 24 to 48 months`
 
 One finding only: **the pattern at this age, as a whole**, built as finding 1 above, from
-the "At 2 and 3 years" findings of the existing part (its "What it looks like" bullets
-are those findings, with their counts as they stand there) and the first line of the age
-in your numbers sheet. Its detail stays in the existing part; do not rewrite it.
+the "At 2 and 3 years" and "Both ages" findings of the existing part (its "What it
+looks like" bullets are the "At 2 and 3 years" findings, with their counts as they stand
+there, then the bullets on tried, told and feeling, and paying, with this age's counts
+from your numbers sheet for tried and paying) and the first line of the age in your
+numbers sheet. Its detail stays in the existing part; do not rewrite it.
 
 ## Rules, besides those in FINDINGS-FORMAT.md
 
@@ -111,7 +120,10 @@ in your numbers sheet. Its detail stays in the existing part; do not rewrite it.
   12 months and 12 to 24 months come from one reading and may be compared.
 - Always the pattern's full name, and other patterns' full names. No shorthand.
 - Every age with its unit, every time. Write ages plainly: "a baby of 7 months", not
-  `baby_6_9_months`.
+  `baby_6_9_months`. Give the exact age when the quote record states it, otherwise the
+  band ("12 to 18 months").
+- Do not quote a post whose own words put the child outside the age it is tagged with,
+  or a later reply that speaks about a later age.
 - "What it looks like": plain sentences as bullets. Concrete: what the child does, what
   the parent asks. No abstractions.
 - "In their words": two to four quotes, whole sentences, never fragments. Say the child's
