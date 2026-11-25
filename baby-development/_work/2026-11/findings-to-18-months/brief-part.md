@@ -134,6 +134,16 @@ finding's heading starts with its group's name and a colon.
   both when both hold; otherwise the fixed line. Full sentences that say what is meant.
 - A post the digest marks as promotional, fictional, AI-assisted or second-hand keeps
   that label where you quote it.
+- Finding 5's fixed line speaks of "children under 24 months" because that is what was
+  counted; that is right, and it is the only place where older children are mentioned.
+- Paying: count and name only the posts in your sheet (the reader's column). The digests'
+  "bought" quotes partly come from other posts; do not add them to the count.
+- In "smaller forms", rows that say the same kind of thing may share one bullet, with
+  their posts added.
+- You may use the `about`, `wants` and `already_did` columns of `posts.tsv` to find the
+  posts of a form at an age. Read a quote record whole before you quote from it.
+- A text posted in two subreddits is counted twice: say so where you notice it, and quote
+  it once.
 - No word limit. Do not shorten sentences to save room.
 - State only what the digests and the quote records say.
 
