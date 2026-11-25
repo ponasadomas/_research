@@ -92,6 +92,10 @@ finding's heading starts with its group's name and a colon.
    this age (last column of the sheet) and on the quote records of the same posts.
    With fewer than 10 posts at this age: one finding only, besides finding 1, listing
    each row as a bullet.
+   With no post at this age: the group holds finding 1 only. Its heading says that no
+   on-niche post about a child of this age is mainly about this pattern; its `How many`
+   is `0 of the <on-niche posts of the age>`; "What it looks like" says in one bullet at
+   which age the pattern begins; no quotes.
 3. **What they already tried.** `How many:` from the sheet (the reader's column).
 4. **What they paid for.** `How many:` from the sheet; say what kinds of thing, from the
    list. With none: skip this finding and say so in finding 1.
