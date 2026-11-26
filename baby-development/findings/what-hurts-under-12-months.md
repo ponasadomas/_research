@@ -2,6 +2,7 @@
 
 **Written:** 2026-11-24 from the digests in `evidence/2026-11/`. One of 3 pages, one per age of the child: `what-hurts-under-12-months.md`; `what-hurts-12-to-24-months.md`; `what-hurts-24-to-48-months.md`. The page for the whole range is `what-hurts-and-what-she-wants.md`.
 **Reviewed by the owner:** not yet
+**Replaced on 2026-11-26** by two pages cut at the quiz intervals: `what-hurts-birth-to-3-months.md` and `what-hurts-4-to-11-months.md`. This page is kept as it was.
 
 ## Limits
 
