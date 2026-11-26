@@ -1,7 +1,7 @@
 # baby-development: what hurts, and what do they want? A child 4 to 11 months
 
 **Written:** 2026-11-25 from the digests in `evidence/2026-11/`. One of 3 pages, one per age of the child: `what-hurts-birth-to-3-months.md`; `what-hurts-4-to-11-months.md`; `what-hurts-12-to-18-months.md`. The page for the whole range is `what-hurts-and-what-she-wants.md`.
-**Reviewed by the owner:** not yet
+**Reviewed by the owner:** 2026-11-26. Read by the owner; found readable and plausible; the data was not checked by the owner.
 
 ## Limits
 
