@@ -7,7 +7,7 @@ candidate product and so shaped what was selected and read.
 
 The definition agreed with the owner, copied from `~/GitHub/_home/library/niches.md`:
 
-- **Subject:** The development of a child from birth to 48 months.
+- **Subject:** The development of a child from birth to 18 months (owner, 2026-11-26). The reading of November 2026 was done for birth to 48 months, the range set on 2026-11-20; its posts about older children are kept.
 
 Who she is and what her problem is are not part of the definition: the research finds them.
 
