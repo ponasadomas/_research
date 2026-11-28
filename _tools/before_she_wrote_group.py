@@ -1,5 +1,5 @@
 import csv,glob,re,sys,collections
-W="baby-development/_work/2026-11/before-she-wrote"
+W=[a for a in sys.argv[1:] if not a.startswith("-")][0]  # the folder with out/reader-*.tsv
 rules=[
 ("no event: worry that has gone on", r"^no event: ongoing"),
 ("no event: plain question or sharing", r"^no event"),
@@ -24,7 +24,7 @@ for r in rows:
         if re.search(p,b): g=name; break
     r["group"]=g; cnt[g]+=1; per[g][r["reader"]]+=1; ex[g].append(r)
 for g,n in cnt.most_common():
-    print(n, g, [per[g][str(i)] for i in range(1,7)])
+    print(n, g, [per[g][str(i)] for i in range(1,len(per[g])+2)])
 if "-v" in sys.argv:
     for g in cnt:
         if g.startswith("no event"): continue
