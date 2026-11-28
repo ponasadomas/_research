@@ -1,7 +1,7 @@
 # baby-development: around the niche. A baby from birth to 3 months
 
 **Written:** 2026-11-28 from six readers' notes on the 935 posts about a baby of this age that are near the niche, not on it.
-**Reviewed by the owner:** not yet.
+**Reviewed by the owner:** not read. The owner chose not to read it (2026-11-28: "why would i read findings again?"), since they cannot judge the data; it is used for the avatar on their yes to the fix. Checked by script only.
 
 ## Limits
 
